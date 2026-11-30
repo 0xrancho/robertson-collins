@@ -1,0 +1,491 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Robertson Heritage: the family tree</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="family-chart.css">
+<link href="https://fonts.googleapis.com/css2?family=Libre+Caslon+Text:wght@400;700&family=Source+Sans+3:wght@400;600;700&display=swap" rel="stylesheet">
+<style>
+/* VOICE: careful archivist — calm, exact, every link labelled by how sure we are.
+   IDEA: a pedigree chart pinned to a research desk; proven ties inked solid, guesses pencilled dashed.
+   PICTURE: the tree itself, Revolutionary generation at the top, Freeman at the foot.
+   COLOUR and TYPE: white / deep ink; three path hues (A blue, B violet, C green); Libre Caslon titles, Source Sans body.
+   LAYOUT: title, tree full width, three path columns, then the record log and key. */
+:root{color-scheme:light dark;--bg:light-dark(#ffffff,#10161d);--ink:light-dark(#17202a,#e8edf2);--soft:light-dark(#5b6773,#9aa7b4);
+ --card:light-dark(#f4f6f8,#1a232d);--line:light-dark(#2b3640,#c3ccd5);--a:light-dark(#2160b0,#7fb2f0);--b:light-dark(#7a3fa6,#c69cf0);--c:light-dark(#18805a,#6fd3a6);--d:light-dark(#b5541c,#f0a070);
+ --rule:color-mix(in srgb,var(--ink) 15%,transparent)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 "Source Sans 3",system-ui,sans-serif;overflow-x:clip}
+.band{padding:clamp(24px,4vw,56px) max(5vw,16px);max-width:1340px;margin:0 auto}
+h1,h2,h3{font-family:"Libre Caslon Text",Georgia,serif;font-weight:700;line-height:1.08;text-wrap:balance;margin:0}
+h1{font-size:clamp(30px,4.2vw,46px)}h2{font-size:24px;margin-bottom:6px}h3{font-size:20px;margin-bottom:8px}
+a{color:var(--d)}
+.lede{max-width:70ch;color:var(--soft);margin:12px 0 0}
+.tree{overflow-x:auto;margin-top:22px;border-top:1px solid var(--rule);padding-top:10px}
+.tree svg{display:block;width:100%;min-width:940px;height:auto;color:var(--line)}
+#tree{min-width:2100px}
+.box{fill:var(--card);stroke:color-mix(in srgb,var(--ink) 30%,transparent);stroke-width:1}
+.box.unsure{stroke-dasharray:5 4}
+.box.pa{stroke:var(--a);stroke-width:2.5}.box.pb{stroke:var(--b);stroke-width:2.5}.box.pc{stroke:var(--c);stroke-width:2.5}.box.pd{stroke:var(--d);stroke-width:2.5}
+.nm{fill:var(--ink);font-weight:700;font-size:14px}.dt{fill:var(--ink);font-size:12px}.nt{fill:var(--soft);font-size:11.5px}
+.ln{fill:none;stroke:currentColor;stroke-width:1.6}.ln.q{stroke-dasharray:6 5}
+.qb{fill:var(--bg);stroke:currentColor;stroke-width:1.4}.qt{fill:var(--ink);font-size:12px;font-weight:700}
+.tag{font-size:12px;font-weight:700;fill:#fff}.ta{fill:var(--a)}.tb{fill:var(--b)}.tc{fill:var(--c)}.td{fill:var(--d)}
+.gen{fill:var(--soft);font-size:11.5px}
+figcaption{color:var(--soft);font-size:14px;margin-top:8px}
+.paths{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:20px;margin-top:8px}
+.path{border-top:4px solid var(--k);padding-top:12px}
+.path h2 span{color:var(--k)}
+.path dl{margin:10px 0 0}.path dt{font-weight:700;font-size:13px;color:var(--soft);margin-top:10px}.path dd{margin:2px 0 0}
+q{font-style:italic}
+.log{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:28px;border-top:1px solid var(--rule);padding-top:20px}
+.log ul{margin:0;padding-left:1.1em}.log li{margin:4px 0}
+.log li b{font-weight:600}
+th,td{padding:8px 10px;border-bottom:1px solid var(--rule);vertical-align:top}th{font-size:13px;color:var(--soft)}
+@media(max-width:600px){table{font-size:14px}.stack thead{display:none}.stack tr{display:grid;padding-block:10px}.stack td{display:flow-root;border:0;padding:3px 0;padding-inline-start:8.5em}.stack td::before{content:attr(data-l);float:inline-start;width:8em;margin-inline-start:-8.5em;color:var(--soft);font-size:13px}}
+.key{display:flex;flex-wrap:wrap;gap:10px 28px;font-size:14px;color:var(--soft)}
+.key svg{vertical-align:middle;margin-right:6px}
+@media(max-width:860px){.paths,.log{grid-template-columns:minmax(0,1fr)}}
+</style>
+</head>
+<body>
+<header class="band">
+<h1>Four possible routes from Ira Bridges to a Revolutionary ancestor</h1>
+<p class="lede">Ira C. Bridges (1825–1912) wrote down both his father's and his mother's people in his 1895 journal. This chart follows both lines up from Freeman Robertson. Solid lines are proven by records or by Ira's own account; a dashed line with a question mark is a connection we haven't proven yet. The four outlined people are the routes we're trying to prove. Thomas Bridges (D) is the first with Revolutionary service in the records; what remains is proving he is our Thomas and Shadrack's father. Floyd Robertson's line branches off to the right of the tree (scroll sideways); Lydia Hiatt's line is drawn just below it.</p>
+<p class="jump" style="margin:14px 0 0;display:flex;flex-wrap:wrap;gap:8px 18px;font-weight:600"><a href="#explore">Explore (interactive) ↓</a><a href="#tree">Full tree with records ↓</a><a href="#hiatt">Lydia Hiatt's line ↓</a><a href="#routes">The four routes ↓</a></p>
+</header>
+
+<section class="band" id="explore" style="max-width:none;padding-top:8px">
+<h2>Explore the tree</h2>
+<p class="lede" style="margin-bottom:12px">Click anyone to put them at the centre: their ancestors and descendants re-arrange around them, and the panel shows their dates, the records behind them and how sure we are. Press <b>Evidence</b> to slide out every source for that person: what it says, where the original is, and a saved image when the original sits behind a website login. Hover a card to light up the path back to the person in focus. Drag to pan, scroll or pinch to zoom.</p>
+<div class="xwrap">
+  <div id="FamilyChart" class="f3 xchart"></div>
+  <aside class="xinfo" id="xinfo" aria-live="polite"></aside>
+</div>
+<p class="xjump" id="xjump"></p>
+</section>
+<style>
+.xwrap{display:grid;grid-template-columns:minmax(0,1fr) 320px;gap:14px}
+.xchart{height:clamp(520px,72vh,820px);background:#0e1a24;border-radius:10px;color:#fff;overflow:hidden}
+.xinfo{background:var(--card);border-radius:10px;padding:16px 18px;font-size:14.5px;line-height:1.5;max-height:clamp(520px,72vh,820px);overflow:auto}
+.xinfo h3{margin:0 0 4px;font-size:20px}.xinfo .d{font-weight:600;margin:0 0 10px}
+.xinfo ul{margin:6px 0 0;padding-left:1.1em}.xinfo li{margin:3px 0}
+.xinfo .tag{display:inline-block;font-weight:700;font-size:12px;color:#fff;border-radius:999px;padding:2px 9px;margin:0 6px 8px 0}
+.xjump{display:flex;flex-wrap:wrap;gap:8px;margin-top:12px}
+.xjump button{font:inherit;font-size:14px;border:1px solid color-mix(in srgb,var(--ink) 25%,transparent);background:var(--card);color:var(--ink);border-radius:999px;padding:8px 14px;min-height:40px;cursor:pointer}
+.xjump button:focus-visible{outline:2px solid var(--d);outline-offset:2px}
+@media(max-width:860px){.xwrap{grid-template-columns:minmax(0,1fr)}.xinfo{max-height:none}}
+</style>
+<style>
+.evbtn{font:inherit;font-weight:700;font-size:14.5px;margin-top:14px;border:0;border-radius:999px;padding:10px 16px;min-height:42px;background:var(--d);color:#fff;cursor:pointer}
+.evbtn:focus-visible,.evx:focus-visible{outline:2px solid var(--ink);outline-offset:2px}
+.evdrawer{position:fixed;top:0;right:0;height:100dvh;width:min(560px,100vw);background:var(--bg);color:var(--ink);box-shadow:-12px 0 40px rgb(0 0 0/.28);transform:translateX(105%);transition:transform .32s ease;z-index:50;display:flex;flex-direction:column}
+.evdrawer.open{transform:none}
+.evhead{display:flex;align-items:flex-start;gap:12px;padding:18px 20px 12px;border-bottom:1px solid var(--rule)}
+.evhead h2{font-size:22px;flex:1}.evhead p{margin:4px 0 0;color:var(--soft);font-size:14px}
+.evx{font:inherit;font-size:22px;line-height:1;border:0;background:var(--card);color:var(--ink);border-radius:999px;width:42px;height:42px;cursor:pointer;flex:none}
+.evbody{overflow:auto;padding:6px 20px 40px;flex:1}
+.ev{border-bottom:1px solid var(--rule);padding:16px 0}
+.ev h3{font-size:17px;margin:4px 0 4px;line-height:1.25}
+.ev .meta{color:var(--soft);font-size:13.5px;margin:0 0 6px}
+.ev p{margin:6px 0;font-size:14.5px}
+.ev blockquote{margin:8px 0;padding:6px 12px;border-left:3px solid var(--d);font-style:italic;font-size:14.5px;background:var(--card)}
+.ev .cite{font:12.5px/1.45 ui-monospace,Menlo,monospace;color:var(--soft);overflow-wrap:anywhere}
+.ev .acc{font-size:13.5px;font-weight:600}
+.ev img{display:block;width:100%;max-height:340px;object-fit:cover;object-position:top;border-radius:6px;margin-top:8px;border:1px solid var(--rule);background:var(--card)}
+.chip{display:inline-block;font-size:12px;font-weight:700;border-radius:999px;padding:2px 9px;color:#fff;margin-right:6px}
+.chip.Proven{background:#18805a}.chip.Likely{background:#2160b0}.chip.Weak{background:#9a6a00}
+.evscrim{position:fixed;inset:0;background:rgb(0 0 0/.35);opacity:0;pointer-events:none;transition:opacity .3s;z-index:49}
+.evscrim.open{opacity:1;pointer-events:auto}
+@media (prefers-reduced-motion:reduce){.evdrawer,.evscrim{transition:none}}
+</style>
+<div class="evscrim" id="evscrim"></div>
+<aside class="evdrawer" id="evdrawer" role="dialog" aria-modal="true" aria-labelledby="evtitle" aria-hidden="true">
+ <div class="evhead"><div style="flex:1"><h2 id="evtitle">Evidence</h2><p id="evsub"></p></div><button class="evx" id="evx" type="button" aria-label="Close evidence">×</button></div>
+ <div class="evbody" id="evbody"></div>
+</aside>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/d3/7.9.0/d3.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/family-chart@0.9.0/dist/family-chart.min.js"></script>
+<script>
+{
+// id, first, last, gender, dates, status, records[], parents[], spouses[], route
+const ROUTE={A:'#2160b0',B:'#7a3fa6',C:'#18805a',D:'#b5541c',E:'#a8326e'};
+const people=[
+ ['richard','Richard','Bridgers','M','b. ? · d. ?','Likely Thomas\'s father',['Granville NC tax list, 1759','Johnston/Wake deeds 1765; gifts to Thomas and James 1768–69'],[],[]],
+ ['thomas','Thomas','Bridges','M','b. by 1743 · d. by 1790, Wilkes Co. GA','Route D — Wake militia 1776',['Wake Regiment, Feb 1776: rifle lost "in making his Escape from the Tories" (NC Army Accounts)','Supplied a gun 1779 and corn 1780 to the army','Wilkes Co. GA estate 1790; settled 1800, heirs unnamed','Link to Richard: Likely · link to Shadrack: Weak'],['richard'],['susannah'],'D'],
+ ['susannah','Susannah','Bridges','F','b. ? · d. 1815–1823','Thomas\'s widow',['Estate administration 1790; sued Humphrey Tompkins 1815','Own estate contested 1823 (heirs not named)'],[],['thomas']],
+ ['benjamin','Benjamin','Bridges','M','b. c.1754 · d. by 1834, Caldwell Co. KY','Route A — "my fathers unkle" (Ira)',['Pension S35199: 3rd NC Continentals, Brandywine, Germantown','NC Continental account no. 198; NC grant 1793, Smith Co. TN','Brother of Shadrack: unproven'],['thomas','susannah'],[],'A'],
+ ['shadrack','Shadrack','Bridges','M','b. c.1766 NC · d. 1844–45, Macoupin Co. IL','Ira\'s grandfather',['Wilkes GA poll tax 1787; Jackson Co. TN grants 1814–27','Macoupin probate index 1844 (will; executor Joel Hubbard)','Son of Thomas: Weak'],['thomas','susannah'],['winnifred']],
+ ['winnifred','Winnifred','Wiggins','F','b. ? · d. by 1835?','Shadrack\'s wife (trees)',['Name from family trees only'],[],['shadrack']],
+ ['allen','Allen J.','Bridges','M','b. 29 Dec 1756, Wake NC · d. 2 Aug 1846, Greene Co. IL','Route C — pension W8159',['Pension W8159; served with his father','Oglethorpe GA 1798; Smith Co. TN 1820–27; son Stephen (1827)','Brother of Shadrack: unproven'],['thomas','susannah'],[],'C'],
+ ['fleming','Fleming','Bridges','M','b. c.1807–12 GA · d. 1881, Kane IL','Likely Allen\'s son',['Father of G. W. (G. W.\'s death certificate, 1925)','Beside Allen in 1830 Greene Co. census; adjoining land 1835–37'],['allen'],[]],
+ ['gw','Green Wood','Bridges','M','b. 1838 · d. 1925, Kane IL','Wrote to Ira, 1896',['"not one of Buck Bridges boys" (Ira\'s diary, 18 Apr 1896)','Civil War: 122nd and 33rd Illinois Infantry'],['fleming'],[]],
+ ['john','John','Bridges','M','b. 1797 NC · d. 1844, McDonough Co. IL','Ira\'s father',['Ira\'s journal 1895; Ira\'s obituary 1912','Will 17 May 1844 (abstract) names Margaret and Ira'],['shadrack','winnifred'],['margaretv']],
+ ['middy','Middy','Hubbard','F','b. c.1806 TN','Shadrack\'s daughter — proven',['1850 Macoupin census, wife of Joel Hubbard; a preacher'],['shadrack','winnifred'],[]],
+ ['archibald','Archibald W.','Bridges','M','b. c.1802 NC · d. 1862, Greene Co. IL','Likely Shadrack\'s son',['1824 note with John and Shadrach; m. Dorlisca Eldred'],['shadrack','winnifred'],[]],
+ ['elizabeth','Elizabeth','Carr','F','b. c.1799 NC','Likely Shadrack\'s daughter',['1850 census beside the Hubbards; son Archibald Carr'],['shadrack','winnifred'],[]],
+ ['wineford','Wineford','Eldred','F','b. c.1813 TN','Likely Shadrack\'s daughter',['m. Silas Eldred, Greene Co., 1830'],['shadrack','winnifred'],[]],
+ ['samuel','Samuel','Vance Sr.','M','b. ? · d. ?','Route B',['Son Samuel\'s pension 1834: ran the Otter Point storehouses','No will or estate exists (Harford MD, Bucks PA)','Father of James: Weak'],[],[],'B'],
+ ['jamesv','James','Vance Sr.','M','b. c.1764 · d. 1835, McDonough Co. IL','Ira\'s grandfather',['"my maternal grandfather, James Vance" (Ira, 1907)','Will 24 Jul 1835 names wife and 7 children','Commissioner and JP, 1830'],['samuel'],['reno']],
+ ['reno','Margaret','Reno','F','b. ? · d. ?','James\'s wife (Likely)',['"Wife Margaret" in will, 1835; maiden name from trees'],[],['jamesv']],
+ ['margaretv','Margaret','Vance','F','b. ? · d. ?','Ira\'s mother',['Ira\'s journal 1895; history 1907','Not named in her father\'s 1835 will (her husband witnessed it)'],['jamesv','reno'],['john']],
+ ['ira','Ira C.','Bridges','M','b. 20 Aug 1825 · d. 12 Sep 1912, Industry IL','Wrote the journal',['Obituary, Macomb Daily Journal, 13 Sep 1912','Journal 1895–98 (253 pages); a second book exists','Reminiscences, McDonough County history, 1907'],['john','margaretv'],['lydia']],
+ ['lydia','Lydia Leticia','Hiatt','F','b. 5 Feb 1833 NC · d. 10 Aug 1903','Ira\'s wife',['1850 census, Schuyler Co. IL, age 17','m. Ira 20 Feb 1853'],['isaach','sarahm'],['ira']],
+ ['george','George W.','Bridges','M','','Ira\'s son',['Alderman 1895; plasterer with Ira'],['ira','lydia'],[]],
+ ['grant','Grant','Bridges','M','','Ira\'s son',['Galesburg in 1912'],['ira','lydia'],[]],
+ ['newton','Isaac Newton','Bridges','M','b. 4 Mar 1860','Ira\'s son',['To California 1889; Modesto in 1912'],['ira','lydia'],[]],
+ ['sudieb','Sudie','Bridges','F','d. 23 Nov 1893','Ira\'s daughter',['m. William Evans; died 1893 (diary)'],['ira','lydia'],[]],
+ ['minnie','Minnie Mae','Bridges','F','b. 1862 · d. 1935','Freeman\'s grandmother',['FamilySearch KGP8-B27 (tree)'],['ira','lydia'],['zach']],
+ ['zach','Zachary Taylor','Allison','M','b. ? · d. ?','Minnie\'s husband',['Named throughout Ira\'s diary'],[],['minnie']],
+ ['sudie','Sudie Bernice','Allison','F','b. 1889 · d. 1987','Freeman\'s mother',['FamilySearch 2ZS7-LS7 (tree)'],['zach','minnie'],['floyd']],
+ ['floyd','Floyd Randolph','Robertson','M','b. Apr 1887 · d. 1974','Freeman\'s father',['1900 census, Beverly twp (son of Willis)'],['willis','julia'],['sudie']],
+ ['freeman','Freeman Gailard','Robertson','M','b. 2 Dec 1909 · d. 26 Jan 1989','Start here',['Census 1910, 1920 (son of Floyd)','Muriel\'s obituaries, 2015'],['floyd','sudie'],['muriel']],
+ ['muriel','Muriel E.','Frazier','F','b. 25 Mar 1914 · d. 2 Jul 2015','Freeman\'s wife',['Her obituaries, 2015'],[],['freeman']],
+ ['willis','Willis Grant','Robertson','M','b. 1867 · d. 1907','',['Marriage register 1886, Pittsfield (father James)','1870, 1880, 1900 census'],['jamesc','emma'],['julia']],
+ ['julia','Julia A.','Predmore','F','b. ? · d. ?','',['Marriage register 1886 (parents named)'],['joseph','garoutte'],['willis']],
+ ['jamesc','James C.','Robertson','M','b. c.1827 NY · d. 1913 NE?','',['Census 1850–1910 ("James C.", not "K.")','Son of John B.: Likely'],['johnb','cath'],['emma']],
+ ['emma','Emma Matilda','Richardson','F','b. ? · d. ?','',['Maiden name, marriage register 1886'],['richardson'],['jamesc']],
+ ['joseph','Joseph','Predmore','M','b. c.1827 New Jersey','Julia\'s father — proven',['Marriage register 1886; 1870 and 1880 census (Julia, daughter)','Son of Ephraim: Likely (1850 Clermont Co. OH household)'],['ephraim','marybrown'],['garoutte']],
+ ['garoutte','Sarah Ann','Garoutte','F','b. 1829 New Jersey','Julia\'s mother — proven',['1870, 1880 census (Julia, daughter)','Grandfather Michael\'s estate, Clinton Co. OH: receipt 22 Feb 1856 signed by Joseph and Sarah Ann Predmore','Daughter of John Wesley Garoutte: Likely (strong)'],['jwgaroutte'],['joseph']],
+ ['ephraim','Ephraim','Predmore','M','b. 1786 · d. 1859','Likely Joseph\'s father',['1850 census, Clermont Co. OH (Joseph, 23, in household)'],['benpredmore'],['marybrown']],
+ ['marybrown','Mary','Brown','F','b. ? · d. ?','Ephraim\'s wife (trees)',['Family trees'],[],['ephraim']],
+ ['benpredmore','Benjamin','Predmore','M','b. 1752 · d. 1822, Waretown NJ','Weak: trees only',['Not in Stryker\'s NJ register (only Daniel, John, William Pridmore)'],[],[]],
+ ['jwgaroutte','John Wesley','Garoutte','M','d. before 1853','Sarah Ann\'s father',['"Children of my son John Wesley Garouth deceased" (father\'s will, 1853)'],['michaeljr'],[]],
+ ['michaeljr','Michael','Garoutte Jr.','M','b. 1784 · d. 1853, Clinton Co. OH','Proven: father of John Wesley',['Will 1853, Clinton Co. OH (Will Record pp. 54–55)','Son of Michael Sr.: Likely (single immigrant family)'],['michaelsr'],[]],
+ ['michaelsr','Michael Antoine','Garoutte Sr.','M','b. 1750 · d. 1829, Pleasant Mills NJ','Route E — claimed Revolutionary sea service',['Claimed service as lieutenant, brig Enterprise and sloop Race Horse','Pension claim rejected 3 Jul 1822, "not on the Continental establishment" (NARA Rej. 3931)','DAR A044121 and SAR P-164321, both marked "no proof of service"'],[],[],'E'],
+ ['johnb','John B.','Robertson','M','b. 10 Jun 1790 NY · d. 24 Sep 1882, Beverly IL','',['Census 1850–80; Adams Co. history 1879','To Adams Co. 1834; postmaster 1837','"Barnett" middle name: trees only'],['wrob','arob'],['cath']],
+ ['cath','Catharine','Conrey','F','b. ? (mother b. CT)','',['Daughter\'s death certificate, 1911','"Wife Catharine" in NYC deeds, 1820'],['abraham','deborah'],['johnb']],
+ ['richardson','James','Richardson Sr.','M','b. ? · d. ?','',['Beverly pioneer, 1835; wife born in England'],[],[]],
+ ['wrob','William','Robertson','M','b. ? · d. ?','Father of John B.? (Weak)',['Grocer, 226 Greenwich St, NYC','Deeds with John B., 8 Feb 1820'],[],['arob']],
+ ['arob','Ann','Robertson','F','b. ? · d. ?','',['Wife of William (deeds, 1820)'],[],['wrob']],
+ ['abraham','Abraham','Conrey','M','b. ? · d. ?','NYC shoemaker; Likely Catharine\'s father',['NYC deed 5 May 1819 with wife Deborah','"one of the children and heirs at law of William Conrey" (Liber 137, 1819)'],['wconrey'],['deborah']],
+ ['deborah','Deborah','(Ferris?)','F','b. c.1778 Connecticut','Catharine\'s mother (Likely)',['Deed 1819; 1850 mortality schedule (index)','Maiden name Ferris: trees only'],[],['abraham']],
+ ['wconrey','William','Conrey','M','d. before May 1819, New York City','Proven: Abraham\'s father',['Seven heirs named in 1819 deeds','No Revolutionary service found yet'],[],[]],
+ ['isaach','Isaac','Hiatt','M','b. 4 Sep 1801 NC · d. c.1846–50 IL','Lydia\'s father (Likely)',['Siblings\' death records; Stokes NC 1835; Schuyler IL 1840'],['enos','lsullen'],['sarahm']],
+ ['sarahm','Sarah','Manlove','F','b. c.1806 NC · d. 18 Feb 1892','Lydia\'s mother (Likely, strong)',['1850 census: Lydia in her household','Died at Ira\'s house (diary)'],['wmanlove','nancy'],['isaach']],
+ ['lewis','Lewis','Hiatt','M','d. 3 Jun 1895','Lydia\'s brother (Likely)',['"L. S. Hiatt Died today" (Ira\'s diary)'],['isaach','sarahm'],[]],
+ ['enos','Enos','Hiatt','M','b. 1774 Guilford NC · d. 1846 IA','',['Deed from Isaac Sr., 26 Mar 1803'],['isaacsr','martha'],['lsullen']],
+ ['lsullen','Lydia','Sullen','F','b. ? · d. ?','Parents unknown',['Marriage bond 1799 (index only)'],[],['enos']],
+ ['wmanlove','William','Manlove','M','b. c.1730 DE · d. by Aug 1809, Guilford NC','No Revolutionary service found',['Guilford estate 1809 (Nancy, executrix)','1757 French and Indian War muster, Kent Co. DE'],[],['nancy']],
+ ['nancy','Nancy','Manlove','F','b. 1775 or earlier','',['Executrix 1809; census 1820, 1830'],[],['wmanlove']],
+ ['isaacsr','Isaac','Hiatt Sr.','M','b. c.1751 VA · d. 1824–26 Guilford NC','No service found (tax lists lost)',['Deed 1776: "Isaac Hiatt and Martha his Wife"'],['whiatt','alice'],['martha']],
+ ['martha','Martha','Hiatt','F','b. 1750s','Maiden name unknown',['Deed 1776'],[],['isaacsr']],
+ ['whiatt','William','Hiatt','M','b. 1696 England? · d. 1767, Frederick Co. VA','',['Will 1763, proved 1767, names son Isaac'],[],['alice']],
+ ['alice','Alice','(Lowden?)','F','b. c.1728?','Isaac\'s mother? (Weak)',['"Olies", wife in will 1763'],[],['whiatt']]
+];
+const byId={}; const data=people.map(([id,f,l,g,dates,status,rec,parents,spouses,route])=>{
+ const o={id,data:{"first name":f,"last name":l,gender:g,dates,status,route:route||'',rec},rels:{parents:[...parents],spouses:[...spouses],children:[]}}; byId[id]=o; return o;});
+for(const o of data){for(const p of o.rels.parents){if(byId[p]&&!byId[p].rels.children.includes(o.id))byId[p].rels.children.push(o.id)}
+ for(const s of o.rels.spouses){if(byId[s]&&!byId[s].rels.spouses.includes(o.id))byId[s].rels.spouses.push(o.id)}}
+const esc=s=>String(s??'').replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
+const info=document.getElementById('xinfo');
+function show(id){const o=byId[id]; if(!o)return; const d=o.data;
+ const ps=o.rels.parents.map(p=>byId[p]).filter(Boolean).map(p=>p.data["first name"]+' '+p.data["last name"]).join(' and ');
+ info.innerHTML=`${d.route?`<span class="tag" style="background:${ROUTE[d.route]}">Route ${esc(d.route)}</span>`:''}<h3>${esc(d["first name"]+' '+d["last name"])}</h3>`+
+  `<p class="d">${esc(d.dates||'Dates unknown')}</p>${d.status?`<p>${esc(d.status)}</p>`:''}`+
+  (ps?`<p><b>Parents:</b> ${esc(ps)}</p>`:'')+`<p style="margin-bottom:0"><b>Records</b></p><ul>${d.rec.map(r=>`<li>${esc(r)}</li>`).join('')}</ul>`+
+  `<button class="evbtn" type="button" id="evopen">Evidence${EV[id]?` (${EV[id].length})`:''} →</button>`;
+ current=id; document.getElementById('evopen').addEventListener('click',()=>openEv(id));
+ if(drawer.classList.contains('open')) renderEv(id);}
+let EV={}, current='freeman';
+const drawer=document.getElementById('evdrawer'), scrim=document.getElementById('evscrim'), evbody=document.getElementById('evbody');
+const ACC={free:'Open to anyone',login:'Needs a free FamilySearch (or archive) account to view online. A saved copy is shown below.',offline:'Not online. Held at the archive named above.','tree-only':'Comes from family trees only. No record found yet.'};
+function renderEv(id){const o=byId[id]; const list=(EV[id]||[]).slice().sort((a,b)=>String(a.date||'9999').localeCompare(String(b.date||'9999')));
+ document.getElementById('evtitle').textContent='Evidence: '+o.data["first name"]+' '+o.data["last name"];
+ document.getElementById('evsub').textContent=list.length?list.length+' record'+(list.length>1?'s':'')+', oldest first. Each says how sure we are and where the original is.':'';
+ evbody.innerHTML=list.length?list.map(e=>`<article class="ev">${e.confidence?`<span class="chip ${esc(e.confidence)}">${esc(e.confidence)}</span>`:''}<h3>${esc(e.title)}</h3>`+
+  `<p class="meta">${esc([e.date,e.repository].filter(Boolean).join(' · '))}</p>${e.claim?`<p>${esc(e.claim)}</p>`:''}`+
+  (e.transcript?`<blockquote>${esc(e.transcript)}</blockquote>`:'')+
+  (e.citation?`<p class="cite">${esc(e.citation)}</p>`:'')+
+  `<p class="acc">${e.access==='login'?'🔒 ':''}${esc(e.access==='offline'&&e.image?'Not online. A photo of the original is shown below.':e.access==='login'&&!e.image?'Needs a free FamilySearch (or archive) account to view online. No saved copy yet.':(ACC[e.access]||''))}${e.url?` <a href="${esc(e.url)}" target="_blank" rel="noopener">Open the source ↗</a>`:''}</p>`+
+  (e.image?`<a href="${esc(e.image)}" target="_blank" rel="noopener"><img loading="lazy" src="${esc(e.image)}" alt="Saved image: ${esc(e.title)}"></a><p class="cite">Saved copy: ${esc(e.image)}</p>`:'')+
+  `</article>`).join(''):'<p>No records are attached to this person yet.</p>';}
+let lastFocus=null;
+function openEv(id){lastFocus=document.activeElement; renderEv(id); drawer.classList.add('open'); scrim.classList.add('open'); drawer.setAttribute('aria-hidden','false'); evbody.scrollTop=0; document.getElementById('evx').focus();}
+function closeEv(){drawer.classList.remove('open'); scrim.classList.remove('open'); drawer.setAttribute('aria-hidden','true'); if(lastFocus&&lastFocus.focus)lastFocus.focus();}
+document.getElementById('evx').addEventListener('click',closeEv); scrim.addEventListener('click',closeEv);
+document.addEventListener('keydown',e=>{if(e.key==='Escape'&&drawer.classList.contains('open'))closeEv();});
+fetch('evidence.json').then(r=>r.ok?r.json():{}).then(j=>{EV=j||{}; show(current);}).catch(()=>{});
+const jump=document.getElementById('xjump');
+let chart=null;
+function focus(id){ if(!chart)return; chart.updateMainId(id); chart.updateTree({}); show(id); }
+[['freeman','Freeman'],['ira','Ira'],['thomas','Thomas (route D)'],['benjamin','Benjamin (A)'],['allen','Allen (C)'],['samuel','Samuel Vance (B)'],['johnb','John B. Robertson'],['michaelsr','Garoutte (E)'],['lydia','Lydia Hiatt']].forEach(([id,label])=>{
+ const b=document.createElement('button'); b.type='button'; b.textContent=label; b.addEventListener('click',()=>focus(id)); jump.appendChild(b);});
+try{
+ if(!window.f3||!window.d3) throw new Error('libraries not loaded');
+ chart=f3.createChart('#FamilyChart',data).setTransitionTime(900).setCardXSpacing(260).setCardYSpacing(150).setShowSiblingsOfMain(true).setAncestryDepth(3).setProgenyDepth(2).setSingleParentEmptyCard(false);
+ const card=chart.setCardHtml().setCardDisplay([["first name","last name"],["dates"],["status"]]).setMiniTree(true).setOnHoverPathToMain();
+ card.setOnCardClick((e,d)=>{ show(d.data.id); card.onCardClickDefault(e,d); });
+ chart.updateMainId('freeman'); chart.updateTree({initial:true}); show('freeman');
+}catch(err){ document.getElementById('FamilyChart').innerHTML='<p style="padding:20px">The interactive tree could not load here ('+esc(err.message)+'). The full static tree is just below.</p>'; show('freeman'); }
+}
+</script>
+
+
+<section class="band" style="padding-top:0;max-width:none">
+<figure style="margin:0">
+<div class="tree"><svg id="tree" viewBox="0 0 2540 1270" role="img" aria-label="Pedigree from Freeman Robertson up through Ira C. Bridges to the Bridges and Vance lines, with Richard Bridgers of North Carolina above Thomas. Benjamin Bridges, Allen J. Bridges and Samuel Vance Sr. are the three unproven routes to Revolutionary War service."></svg></div>
+<figcaption>Read upward from Freeman. On the left, his mother Sudie's side: the Bridges line (left) and the Vance line (centre). On the right, his father Floyd's Robertson line. Scroll sideways to see it all.</figcaption>
+</figure>
+</section>
+
+
+
+<section class="band" id="hiatt" style="padding-top:0">
+<h2>Lydia Hiatt's line</h2>
+<p class="lede">Ira's wife Lydia's ancestors. They were Quakers, so few men served; no Revolutionary service is proven on this side yet. William Manlove's only confirmed service is a 1757 French and Indian War muster.</p>
+<figure style="margin:0"><div class="tree"><svg id="hia" role="img" aria-label="Pedigree of Lydia Leticia Hiatt back five generations"></svg></div></figure>
+</section>
+
+<section class="band" id="routes">
+<div class="paths">
+<article class="path" style="--k:var(--a)">
+<h2><span>A</span> · Benjamin Bridges</h2>
+<p>The route Ira named himself: <q>my fathers unkle Benjamin Bridges Surved in the Revolutionary ware.</q> Benjamin would be Shadrack's brother.</p>
+<dl>
+<dt>Status</dt><dd>Weak. The only North Carolina pensioner of that name (S35199, died by 1834 in Caldwell Co., Kentucky) has a file naming no parents and no birthplace.</dd>
+<dt>Found in the books</dt><dd>North Carolina grant No. 1855 (20 May 1793) gave "Benjamin Bridges a private in the Continental line" 274 acres on Smith's Fork, in what became Smith Co., Tennessee, next to Shadrack's Jackson Co. "Benjamin Bridges of Smith" sold part of it in 1806, signing by mark. That he is the pensioner (Capt. Jacob Turner's company, 3rd NC, Brandywine and Germantown; wife Frances Ann, daughter Polly) is Likely: no conflict, but the pension never mentions Tennessee. A different Benjamin lived in Oglethorpe Co., Georgia in 1804.</dd>
+<dt>Thomas's estate</dt><dd>Settled in 1800 (<q>Rec[eip]ts in full for the Legatees</q>), but the legatees aren't named. No Oglethorpe deed from 1794 to 1823 is by "heirs of Thomas Bridges". A Shadrach Bridges paid poll tax in Wilkes in 1787.</dd>
+<dt>Next</dt><dd>Wilkes Co. court minutes, deeds and tax lists; Oglethorpe probate and tax books; Rowan and Wake Co., North Carolina.</dd>
+</dl>
+</article>
+<article class="path" style="--k:var(--b)">
+<h2><span>B</span> · Samuel Vance Sr.</h2>
+<p>Through Ira's mother. Her father, James Vance Sr., is named by Ira in the 1907 county history: <q>my maternal grandfather, James Vance</q>.</p>
+<dl>
+<dt>Status</dt><dd>James → Samuel is Weak. Two compiled genealogies (1992, 2015) say so; neither cites a source. Samuel Jr.'s pension (R10836) says his father ran the public storehouses at Otter Point and mentions an unnamed younger brother.</dd>
+<dt>Ruled out</dt><dd>Read from the county indexes: Harford Co., Maryland has no Samuel Vance will (1774–1900) or administration (1777–1840), and Bucks Co., Pennsylvania has no Vance estate or orphans' court case. The will that would settle it doesn't exist.</dd>
+<dt>James's own will (1835)</dt><dd>Names his wife Margaret and seven children. It doesn't name Ira's mother Margaret, but her husband John Bridges witnessed it, which may explain her absence.</dd>
+<dt>Next</dt><dd>Harford Co. deeds (on MDLandRec, which needs its own account); Bucks Co. deeds and church registers.</dd>
+</dl>
+</article>
+<article class="path" style="--k:var(--c)">
+<h2><span>C</span> · Allen J. Bridges</h2>
+<p>Pension W8159: born 1756 in Wake Co., North Carolina, died 1846 in Greene Co., Illinois. He served with his father.</p>
+<dl>
+<dt>Status</dt><dd>Weak as Shadrack's brother. His pension file names no relatives. His 1846 estate was $32.87, so no heirs were ever named.</dd>
+<dt>For</dt><dd>His sworn moves match Shadrack's. He is "Allen Jones Bridges", who bought land in Oglethorpe Co., Georgia in 1798. He is Likely the Allen J. Bridges of Smith Co., Tennessee, 1820–27, beside Shadrack's Jackson Co., who in 1827 gave everything to "my … Son Stephen Bridges". He is listed near Shadrack in the 1830 Greene Co. census.</dd>
+<dt>Against</dt><dd>Not in Jackson Co., Tennessee with Shadrack in 1820. In Greene Co., Illinois his deeds sit with a separate Bridges cluster (Willis, Elisha), not with Shadrack's family.</dd>
+<dt>North Carolina</dt><dd>Richard Bridgers of Johnston/Wake (above Thomas on the tree) is the best candidate for the family's head. Thomas and James are Likely his sons. Allen, born 1756 in Wake, would fit as a younger son, but no record yet shows it.</dd>
+<dt>Next</dt><dd>Wake Co. court minutes 1777–1800 (not filmed: Haun's abstracts or the NC State Archives).</dd>
+</dl>
+</article>
+<article class="path" style="--k:var(--d)">
+<h2><span>D</span> · Thomas Bridges</h2>
+<p>Shadrack's likely father, and now a Revolutionary ancestor in his own right. In the Wake Regiment's account for the February 1776 expedition "against the Insurgents" (Col. John Hinton): <q>Thomas Bridgers for 1 Rifle Gun lost in making his Escape from the Tories</q>, and money <q>lost Swimming a River when chased by the Tories</q>.</p>
+<dl>
+<dt>Service found</dt><dd>Militia, Wake Regiment, Feb 1776 (NC Army Accounts vol. "1-6" pp. 289–294; vol. VIII p. 68). Supplies: a gun, £13, allowed Oct 1779 and paid by the Hillsborough District treasurer 1782; corn, £120, Nov 1780. Proven for a Thomas Bridgers of Wake.</dd>
+<dt>Wake Thomas = Wilkes Thomas</dt><dd>Likely, and stronger. In January 1787 the Wilkes Co. land court wrote him "Thomas Bridgers", the North Carolina spelling, granting 250 acres on his headright; every other Bridges in that book is "Bridges". A David Bridges living on the Bohannon tract in Wake in 1778 (the land Richard split between Thomas and James) died in Wilkes by 1790 with land on Thomas's Beaverdam Creek. The 1787 Wilkes tax list has Thomas directly under Wiseman Bridges. No record yet says "late of Wake".</dd>
+<dt>Shadrack as his son</dt><dd>Weak. In 1787 Shadrack paid only a poll tax, in a different militia district, and nothing read so far pairs him with Thomas or his estate. A "Thomas Bridges" drawn for a jury in May 1790, after the estate opened, was probably a grown son.</dd>
+<dt>Next</dt><dd>The 1800 receipts "in full for the legatees" (Georgia Archives, Wilkes loose estate papers), and the locked Wilkes deed and ordinary films, which a FamilySearch center can open.</dd>
+</dl>
+</article>
+</div>
+</section>
+
+<section class="band">
+<div class="log">
+<div>
+<h3>Read page by page, from the images</h3>
+<ul>
+<li><b>Ira's journal</b>: the memoir (pages 1–100) and the diary (pages 101–253, Feb 1895 – 31 Dec 1898), all transcribed; the book ends "See Second Book".</li>
+<li><b>Revolutionary pensions</b>: Benjamin (S35199), Allen (W8159), Samuel Vance Jr. (R10836)</li>
+<li><b>Wilkes Co., Georgia</b>: court minutes for Thomas's estate; the 1800 land grant</li>
+<li><b>Oglethorpe Co., Georgia</b>: deed books B–H, both indexes line by line (1794–1823)</li>
+<li><b>Jackson Co., Tennessee</b>: Shadrack's land grants (1814–27); all 934 pages of chancery files (39 cases), with no Bridges or Vance</li>
+<li><b>Greene Co., Illinois</b>: deed indexes (1821–64); Allen's and Archibald's estates</li>
+<li><b>Macoupin Co., Illinois</b>: probate index (Shadrack's will, executor Joel Hubbard); Joel Hubbard's will</li>
+<li><b>McDonough Co., Illinois</b>: will abstracts for James Vance (1835) and John Bridges (1844)</li>
+<li><b>Harford Co., Maryland and Bucks Co., Pennsylvania</b>: will, estate and orphans' court indexes</li>
+<li><b>1850 census</b>: Greene, Macoupin and McDonough counties</li>
+<li><b>Smith Co., Tennessee</b>: will-book indexes; Benjamin's 1793 grant and 1806 deed; Allen's deeds 1820–27</li>
+<li><b>Oglethorpe Co., Georgia</b>: estates of Humphrey Tompkins and Susanna Bridges (heirs not named); Nathaniel Bridges's will</li>
+<li><b>North Carolina</b>: Johnston and Wake deeds and indexes; Wake minutes 1771–76; Rowan deed indexes; Granville 1759 tax list; Guilford minutes 1781–85</li>
+<li><b>Delaware Archives: Military</b>, vols. I–III, for William Manlove</li>
+<li><b>NC Revolutionary Army Accounts</b> (online): one Continental Benjamin Bridges, account 198; a Thomas Bridges supplied a gun at Halifax, 1779</li>
+<li><b>Robertson</b>: Adams Co. census 1850–1910, marriage register 1886, county history 1879, NYC deeds 1820</li>
+</ul>
+</div>
+<div>
+<h3>Not read yet</h3>
+<ul>
+<li><b>Wake Co. court minutes 1777–1800</b>: not filmed; Haun's printed abstracts or the NC State Archives</li>
+<li><b>Ira's second book</b> (from 1899): in no archive catalog searched; enquiries drafted to the McDonough County Genealogical Society, WIU Archives and the McDonough County Historical Society</li>
+<li>Smith Co., Tennessee court minutes and deed books C–E, page by page</li>
+<li>Wilkes Co. deeds, tax lists and minutes</li>
+<li><b>Locked to FamilySearch centers</b>: Oglethorpe Court of Ordinary minutes 1800–30 (Susanna's heirs)</li>
+<li><b>Not online</b>: Guilford tax lists 1779–90 (probably lost)</li>
+<li><b>Shadrack's will</b>: Macoupin Order Book 3, p. 20, on a film FamilySearch restricts to its centers and affiliate libraries</li>
+<li>Harford Co. deeds, on MDLandRec</li>
+</ul>
+<h3 style="margin-top:18px">Shadrack's children</h3>
+<ul>
+<li><b>John</b> (1797–1844), Ira's father: proven</li>
+<li><b>Middy Hubbard</b>, wife of Joel, a preacher: proven</li>
+<li><b>Archibald W.</b> (c.1802–1862, Greene Co., m. Dorlisca Eldred): likely</li>
+<li><b>Elizabeth Carr</b> (c.1799, wife of James): likely</li>
+<li><b>Wineford Eldred</b> (wife of Silas): likely</li>
+</ul>
+<h3 style="margin-top:18px">Other kin named in Ira's journal</h3>
+<ul>
+<li><b>"Sister Margarett"</b>, one of Ira's fourteen sisters (obituary: "fourteen sisters and no brothers"); her married name is not yet known. The "Newton" of the diary letters is Ira's son <b>Isaac Newton Bridges</b>, in California from 1889 (Modesto in 1912).</li>
+<li><b>Robert Smithers</b>, Ira's brother-in-law, 1825–1895</li>
+<li><b>Tom Bridges</b>, John's cousin, Industry Twp. (m. 1831, d. by 1850). <b>Served 20 Jun – 4 Jul 1831</b> as a private in Capt. William Edmonston's Mounted Volunteer Rangers, enrolled at Macomb, beside a James Vance (Whitney, <i>The Black Hawk War 1831–1832</i>, pp. 110–111). His "cowhiding Old Blackhawk" is most likely a flogging of a Sauk or Fox hunter c. 1830–31; Black Hawk himself was not in McDonough County.</li>
+<li><b>G. W. (Green Wood) Bridges of Kane</b>, 1838–1925, who wrote to Ira in 1896 that he was "not one of Buck Bridges boys". His father was <b>Fleming Bridges</b> (b. Georgia c.1807–12, d. 1881; proven by G. W.’s 1925 death certificate), Likely a son of Allen J. Bridges (route C).</li>
+<li><b>Lewis (Louis) Hiatt</b>, likely Lydia's brother, d. 3 June 1895</li>
+<li><b>Isaac Vance</b> and <b>W. P. Vance of Utah</b>, Ira's correspondents, likely Vance cousins</li>
+</ul>
+</div>
+</div>
+</section>
+
+
+
+<footer class="band" style="padding-top:0">
+<div class="key">
+<span><svg width="44" height="10"><line x1="0" y1="5" x2="44" y2="5" stroke="currentColor" stroke-width="1.6"/></svg>Proven, or Ira's first-hand account backed by records</span>
+<span><svg width="44" height="10"><line x1="0" y1="5" x2="44" y2="5" stroke="currentColor" stroke-width="1.6" stroke-dasharray="6 5"/></svg>Not yet proven</span>
+<span>Under each name: <b>b.</b> and <b>d.</b>, then ▸ the records that show them, each with its own date. "(tree)" means only a family tree says so.</span>
+<span><svg width="20" height="20"><circle cx="10" cy="10" r="8" fill="none" stroke="currentColor" stroke-width="1.4"/><text x="10" y="14" text-anchor="middle" font-size="12" font-weight="700" fill="currentColor">?</text></svg>The uncertain connection</span>
+</div>
+<p class="lede" style="font-size:14px">Full citations, transcriptions and images are in the research notes. Updated 28 Nov 2026 (third revision).</p>
+</footer>
+
+<script>
+{
+for(const c of document.querySelectorAll('.stack td')){let i=0,p=c;while(p=p.previousElementSibling)i++;c.dataset.l=c.closest('table').rows[0].cells[i].textContent}
+const W=224,R=[230,400,590,770,920,1060,1200],R0=70;
+const N={
+ richard:{x:385,y:R0,n:"Richard Bridgers",l:["b. ?","d. ?","▸ Granville NC tax list, 1759","▸ Deeds 1765; gifts to sons 1768–69"],u:1},
+ thomas:{x:385,y:R[0],n:"Thomas Bridges",l:["b. by 1743 (taxable 1759)","d. by 4 Mar 1790, Wilkes Co. GA","▸ Wake militia Feb 1776 (Army Accts)","▸ Gun 1779, corn 1780 for the army","▸ Wilkes estate 1790; settled 1800"],u:1,p:"d"},
+ samuel:{x:880,y:R[0],n:"Samuel Vance Sr.",l:["b. ?","d. ?","▸ Son Samuel's pension, 1834","▸ No will or estate found (MD, PA)"],p:"b"},
+ benjamin:{x:140,y:R[1],n:"Benjamin Bridges",l:["b. c.1754 (age 66 in 1820)","d. by 20 Jan 1834, Caldwell Co. KY","▸ Pension S35199, 1818 and 1820","▸ NC grant 1793; Smith TN deed 1806"],p:"a"},
+ shadrack:{x:385,y:R[1],n:"Shadrack Bridges",l:["b. c.1766 NC (tree)","d. 1844–45, Macoupin Co. IL","▸ Wilkes poll tax 1787; TN 1814–27","▸ Probate index 1844 (will, Hubbard)"]},
+ allen:{x:630,y:R[1],n:"Allen J. Bridges",l:["b. 29 Dec 1756, Wake Co. NC","d. 2 Aug 1846, Greene Co. IL","▸ Pension W8159, 1834; widow 1853","▸ Oglethorpe 1798; Smith TN 1820–27"],p:"c"},
+ james:{x:880,y:R[1],n:"James Vance Sr.",l:["b. c.1764 (45+ in 1820)","d. 1835, McDonough Co. IL","▸ Census 1820, Jackson Co. TN","▸ Will 24 Jul 1835 (1936 abstract)"]},
+ reno:{x:1125,y:R[1],n:"Margaret Reno (Reneau)",l:["b. ? · d. ?","▸ \"Wife Margaret\" in will, 1835","▸ Maiden name from trees only"],u:1},
+ others:{x:150,y:R[2]+12,n:"Shadrack's other children",l:["Middy Hubbard — 1850 census","Archibald W. c.1802–62 — likely","Elizabeth Carr c.1799 — likely","Wineford Eldred c.1813 — likely","(1850 census; deeds; probate)"]},
+ john:{x:470,y:R[2],n:"John Bridges",l:["b. 1797 NC (tree)","d. 1844, McDonough Co. IL","▸ Ira's journal, 1895","▸ Will 17 May 1844 (abstract)"]},
+ margaret:{x:900,y:R[2],n:"Margaret Vance",l:["b. ? · d. ?","▸ Ira's journal 1895; history 1907","▸ \"Wife Margaret\" in John's will 1844","▸ Not named in James's will 1835"]},
+ ira:{x:685,y:R[3],n:"Ira C. Bridges",l:["b. 20 Aug 1825, Morgan Co. IL","d. 12 Sep 1912, Industry IL","▸ Obituary, Macomb Journal 13 Sep 1912","▸ His journal 1895; history sketch 1907"]},
+ lydia:{x:935,y:R[3],n:"Lydia Leticia Hiatt",l:["b. 5 Feb 1833 NC (diary)","d. 10 Aug 1903 (Ira's obituary)","▸ 1850 census, Schuyler IL, age 17","▸ m. Ira 20 Feb 1853 (obituary)"]},
+ minnie:{x:685,y:R[4],n:"Minnie Mae Bridges",l:["b. 1862 · d. 1935 (tree)","▸ FamilySearch KGP8-B27"]},
+ zach:{x:935,y:R[4],n:"Zachary Taylor Allison",l:["b. ? · d. ?","▸ Husband of Minnie (tree; diary)"]},
+ sudie:{x:685,y:R[5],n:"Sudie Bernice Allison",l:["b. 1889 McDonough Co. · d. 1987","▸ FamilySearch 2ZS7-LS7 (tree)"]},
+ floyd:{x:935,y:R[5],n:"Floyd Randolph Robertson",l:["b. 1887 · d. 1974 (tree)","▸ His parents branch to the right →"]},
+ freeman:{x:685,y:R[6],n:"Freeman Gailard Robertson",l:["b. 2 Dec 1909 · d. 26 Jan 1989","▸ Muriel's obituaries, 2015"]},
+ muriel:{x:935,y:R[6],n:"Muriel E. Frazier",l:["b. 25 Mar 1914 · d. 2 Jul 2015","▸ Her obituaries, 2015"]},
+
+ willis:{x:1700,y:R[4],n:"Willis Grant Robertson",l:["b. 1867 · d. 1907","▸ 1900 census, Beverly twp","▸ Marriage register 1886, Pittsfield"]},
+ julia:{x:2290,y:R[4],n:"Julia A. Predmore",l:["b. ? · d. ?","▸ 1900 census (wife of Willis)","▸ Marriage register 1886 (parents)"]},
+ jamesc:{x:1680,y:R[3],n:"James C. Robertson",l:["b. c.1827 New York","d. 1913 Nebraska? (unverified)","▸ Census 1850–1910 (\"James C.\")","▸ Named as father, marriage reg. 1886"]},
+ emma:{x:1924,y:R[3],n:"Emma Matilda Richardson",l:["b. ? · d. ?","▸ Maiden name, marriage reg. 1886"]},
+ joseph:{x:2168,y:R[3],n:"Joseph Predmore",l:["b. New Jersey · d. ?","▸ Named in marriage register 1886","▸ NJ: Revolutionary prospect"]},
+ garoutte:{x:2412,y:R[3],n:"(Sarah Ann?) Garoutte",l:["b. New Jersey · d. ?","▸ \"Garoutte\", marriage reg. 1886","▸ First name from trees only"]},
+ johnb:{x:1560,y:R[2],n:"John B. Robertson",l:["b. 10 Jun 1790, New York","d. 24 Sep 1882, Beverly IL","▸ Census 1850–80; history 1879","▸ To Adams Co. 1834; postmaster 1837"]},
+ cath:{x:1800,y:R[2],n:"Catharine Conrey",l:["b. ? · d. ? (mother b. CT)","▸ Daughter's death cert., 1911","▸ \"Wife Catharine\" in deeds, 1820"]},
+ richardson:{x:2044,y:R[2],n:"James Richardson Sr.",l:["b. ? · d. ?","▸ Beverly pioneer, 1835 (history)","▸ Wife born in England"]},
+ wrob:{x:1440,y:R[1],n:"William Robertson",l:["b. ? · d. ?","▸ Grocer, 226 Greenwich St, NYC","▸ Deeds with John B., 8 Feb 1820"],u:1},
+ arob:{x:1684,y:R[1],n:"Ann Robertson",l:["b. ? · d. ?","▸ Wife of William (deeds, 1820)"],u:1},
+ abraham:{x:1928,y:R[1],n:"Abraham Conrey",l:["b. ? · d. ?","▸ Family trees only"],u:1},
+ deborah:{x:2172,y:R[1],n:"Deborah Ferris",l:["b. ? · d. ?","▸ Family trees only","▸ CT: Revolutionary prospect"],u:1},
+};
+for(const k in N)N[k].h=34+16*N[k].l.length;
+const esc=s=>String(s).replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
+const top=k=>N[k].y-N[k].h/2, bot=k=>N[k].y+N[k].h/2, rt=k=>N[k].x+W/2, lf=k=>N[k].x-W/2;
+const ln=(d,q)=>`<path class="ln${q?' q':''}" d="${d}"/>`;
+const qb=(x,y)=>`<circle class="qb" cx="${x}" cy="${y}" r="9"/><text class="qt" x="${x}" y="${y+4}" text-anchor="middle">?</text>`;
+let s="";
+[["North Carolina, 1760s",R0],["Revolutionary War era",R[0]],["Ira's grandparents",R[1]],["Ira's parents",R[2]]].forEach(([t,y])=>{s+=`<text class="gen" x="4" y="${y-58}" text-anchor="start">${esc(t)}</text>`});
+// Thomas → sibling bar (Benjamin · Shadrack · Allen): only Shadrack's own drop is solid
+const by=top('shadrack')-22;
+s+=ln(`M385,${bot('richard')}V${top('thomas')}`,1)+qb(385,(bot('richard')+top('thomas'))/2);
+s+=ln(`M385,${bot('thomas')}V${by}`,1)+qb(385,(bot('thomas')+by)/2);
+s+=ln(`M140,${top('benjamin')}V${by}H385`,1)+qb(262,by);
+s+=ln(`M630,${top('allen')}V${by}H385`,1)+qb(508,by);
+s+=ln(`M385,${by}V${top('shadrack')}`);
+// Samuel → James
+s+=ln(`M880,${bot('samuel')}V${top('james')}`,1)+qb(880,(bot('samuel')+top('james'))/2);
+// James ∞ Reno → Margaret (Ira's word; not named in the will, so marked unproven)
+const jm=(rt('james')+lf('reno'))/2, bar2=top('john')-30;
+s+=ln(`M${rt('james')},${R[1]}H${lf('reno')}`,1)+qb(jm,R[1]);
+s+=ln(`M${jm},${R[1]+10}V${bar2}H900V${top('margaret')}`,1)+qb(900,(bar2+top('margaret'))/2);
+// Shadrack → John and the other children
+s+=ln(`M385,${bot('shadrack')}V${bar2}H150V${top('others')}`)+ln(`M385,${bar2}H470V${top('john')}`);
+// John ∞ Margaret → Ira
+const cm=(rt('john')+lf('margaret'))/2;
+s+=ln(`M${rt('john')},${R[2]}H${lf('margaret')}`)+ln(`M${cm},${R[2]}V${top('ira')}`);
+[["ira","lydia","minnie"],["minnie","zach","sudie"],["sudie","floyd","freeman"],["freeman","muriel",null]].forEach(([a,b,c])=>{
+ const m=(rt(a)+lf(b))/2;s+=ln(`M${rt(a)},${N[a].y}H${lf(b)}`);
+ if(c)s+=ln(`M${m},${N[a].y}V${N[a].y+70}H${N[c].x}V${top(c)}`);
+});
+
+// ---- Floyd's (Robertson) ancestry, branching to the right
+const cpl=(a,b,q)=>{const m=(rt(a)+lf(b))/2; s+=ln(`M${rt(a)},${N[a].y}H${lf(b)}`); return m;};
+const up=(fromX,fromY,child,q,midY)=>{s+=ln(`M${fromX},${fromY}V${midY}H${N[child].x}V${top(child)}`,q); if(q)s+=qb(N[child].x===fromX?fromX:(fromX+N[child].x)/2,midY);};
+{ const m1=cpl('willis','julia'); s+=ln(`M${m1},${N.willis.y}V${N.floyd.y-60}H${N.floyd.x}V${top('floyd')}`);
+  const m2=cpl('jamesc','emma'); up(m2,N.jamesc.y,'willis',0,bot('jamesc')+24);
+  const m3=cpl('joseph','garoutte'); up(m3,N.joseph.y,'julia',0,bot('joseph')+24);
+  const m4=cpl('johnb','cath'); s+=ln(`M${m4},${N.johnb.y}V${bot('johnb')+20}H${N.jamesc.x}V${top('jamesc')}`,1)+qb((m4+N.jamesc.x)/2,bot('johnb')+20);
+  s+=ln(`M${N.richardson.x},${bot('richardson')}V${bot('richardson')+20}H${N.emma.x}V${top('emma')}`,1)+qb((N.richardson.x+N.emma.x)/2,bot('richardson')+20);
+  const m5=cpl('wrob','arob'); s+=ln(`M${m5},${N.wrob.y}V${bot('wrob')+20}H${N.johnb.x}V${top('johnb')}`,1)+qb((m5+N.johnb.x)/2,bot('wrob')+20);
+  const m6=cpl('abraham','deborah'); s+=ln(`M${m6},${N.abraham.y}V${bot('deborah')+20}H${N.cath.x}V${top('cath')}`,1)+qb((m6+N.cath.x)/2,bot('deborah')+20);
+}
+for(const k in N){const o=N[k],x=o.x-W/2,y=o.y-o.h/2;
+ s+=`<rect class="box${o.u?' unsure':''}${o.p?' p'+o.p:''}" x="${x}" y="${y}" width="${W}" height="${o.h}" rx="8"/>`;
+ let ty=y+21;s+=`<text x="${o.x}" text-anchor="middle"><tspan class="nm" x="${o.x}" y="${ty}">${esc(o.n)}</tspan>`;
+ o.l.forEach((t,i)=>{ty+=i===0?18:16;s+=`<tspan class="${t.startsWith('▸')||t.startsWith('(')?'nt':'dt'}" x="${o.x}" y="${ty}">${esc(t)}</tspan>`});
+ s+=`</text>`;
+ if(o.p)s+=`<circle class="t${o.p}" cx="${x+2}" cy="${y+2}" r="12"/><text class="tag" x="${x+2}" y="${y+6.5}" text-anchor="middle">${o.p.toUpperCase()}</text>`;
+}
+document.getElementById("tree").innerHTML=s;
+
+// ---- left-to-right pedigree charts (Ahnentafel numbering: n's father 2n, mother 2n+1)
+const PW=228,GAP=40,SP=16;
+function pedigree(id,P){
+ const el=document.getElementById(id); if(!el)return;
+ for(const k in P)P[k].h=34+16*P[k].l.length;
+ let y=10; const pos={};
+ const place=n=>{const g=Math.floor(Math.log2(n)); const f=P[2*n],m=P[2*n+1];
+  if(f)place(2*n); if(m)place(2*n+1);
+  const kids=[f&&pos[2*n],m&&pos[2*n+1]].filter(Boolean);
+  let cy; if(kids.length){cy=kids.reduce((a,b)=>a+b.y,0)/kids.length; y=Math.max(y,cy+P[n].h/2+SP);}
+  else{cy=y+P[n].h/2; y+=P[n].h+SP;}
+  pos[n]={x:10+g*(PW+GAP),y:cy};};
+ place(1);
+ const maxG=Math.max(...Object.keys(P).map(n=>Math.floor(Math.log2(n))));
+ const Wd=20+(maxG+1)*(PW+GAP)-GAP, Ht=y+10;
+ el.setAttribute('viewBox',`0 0 ${Wd} ${Ht}`); el.style.minWidth=Math.min(Wd,1100)+'px';
+ let s='';
+ for(const k in P){const n=+k; if(n===1)continue; const c=pos[Math.floor(n/2)],q=pos[n]; if(!c)continue;
+  const x1=c.x+PW,x2=q.x,mx=(x1+x2)/2;
+  s+=`<path class="ln${P[n].q?' q':''}" d="M${x1},${c.y}H${mx}V${q.y}H${x2}"/>`;
+  if(P[n].q)s+=`<circle class="qb" cx="${mx}" cy="${(c.y+q.y)/2}" r="9"/><text class="qt" x="${mx}" y="${(c.y+q.y)/2+4}" text-anchor="middle">?</text>`;}
+ for(const k in P){const o=P[k],q=pos[k],x=q.x,yy=q.y-o.h/2,cx=x+PW/2;
+  s+=`<rect class="box${o.u?' unsure':''}" x="${x}" y="${yy}" width="${PW}" height="${o.h}" rx="8"/>`;
+  let ty=yy+21; s+=`<text x="${cx}" text-anchor="middle"><tspan class="nm" x="${cx}" y="${ty}">${esc(o.n)}</tspan>`;
+  o.l.forEach((t2,i)=>{ty+=i===0?18:16;s+=`<tspan class="${t2.startsWith('▸')?'nt':'dt'}" x="${cx}" y="${ty}">${esc(t2)}</tspan>`});
+  s+='</text>';}
+ el.innerHTML=s;
+}
+
+pedigree('hia',{
+ 1:{n:"Lydia Leticia Hiatt",l:["b. 5 Feb 1833 NC · d. 10 Aug 1903","▸ 1850 census, Schuyler IL, age 17","▸ m. Ira Bridges 20 Feb 1853"]},
+ 2:{n:"Isaac Hiatt",l:["b. 4 Sep 1801 NC · d. c.1846–50 IL","▸ Siblings' death records (index)","▸ Stokes NC 1835; Schuyler IL 1840"],q:1},
+ 3:{n:"Sarah Manlove",l:["b. c.1806 NC · d. 18 Feb 1892","▸ 1850 census: Lydia in her household","▸ Died at Ira's house (diary, 1892)"],q:1},
+ 4:{n:"Enos Hiatt",l:["b. 1774 Guilford NC · d. 1846 IA","▸ Hiatt-Hiett Genealogy (1951)","▸ Deed from Isaac Sr., 26 Mar 1803"],q:1},
+ 5:{n:"Lydia Sullen",l:["b. ? · d. ?","▸ Marriage bond 1799 (index only)","▸ Parents unknown"],q:1},
+ 6:{n:"William Manlove",l:["b. c.1730 Delaware · d. by Aug 1809","▸ Guilford estate, Nancy exr, 1809","▸ 1757 French and Indian War muster"],q:1},
+ 7:{n:"Nancy Manlove",l:["b. 1775 or earlier · d. ?","▸ Executrix 1809; census 1820, 1830"],q:1},
+ 8:{n:"Isaac Hiatt Sr.",l:["b. c.1751 VA · d. 1824–26 Guilford","▸ Deed 15 Feb 1776 (\"Martha his Wife\")","▸ No service found (tax lists lost)"],q:1},
+ 9:{n:"Martha Hiatt",l:["b. 1750s · d. ?","▸ Deed 1776; maiden name unknown"],q:1},
+ 16:{n:"William Hiatt",l:["b. 1696 England? · d. 1767 Frederick VA","▸ Will 1763, proved 1767 (son Isaac)"],q:1},
+ 17:{n:"Alice (Lowden?)",l:["b. c.1728? · d. ?","▸ \"Olies\", wife in will 1763","▸ Isaac's mother? (Weak)"],q:1,u:1}
+});
+}
+</script>
+</body>
+</html>
