@@ -54,13 +54,13 @@ th,td{padding:8px 10px;border-bottom:1px solid var(--rule);vertical-align:top}th
 <body>
 <header class="band">
 <h1>Four possible routes from Ira Bridges to a Revolutionary ancestor</h1>
-<p class="lede">Ira C. Bridges (1825–1912) wrote down both his father's and his mother's people in his 1895 journal. This chart follows both lines up from Freeman Robertson. Solid lines are proven by records or by Ira's own account; a dashed line with a question mark is a connection we haven't proven yet. The four outlined people are the routes we're trying to prove. Thomas Bridges (D) is the first with Revolutionary service in the records; what remains is proving he is our Thomas and Shadrack's father. Floyd Robertson's line branches off to the right of the tree (scroll sideways); Lydia Hiatt's line is drawn just below it.</p>
-<p class="jump" style="margin:14px 0 0;display:flex;flex-wrap:wrap;gap:8px 18px;font-weight:600"><a href="#explore">Explore (interactive) ↓</a><a href="#tree">Full tree with records ↓</a><a href="#hiatt">Lydia Hiatt's line ↓</a><a href="#routes">The four routes ↓</a></p>
+<p class="lede">Ira C. Bridges (1825–1912) wrote down both his father's and his mother's people in his 1895 journal. This tree follows every line up from Freeman Robertson: the Bridges and Vance lines through Ira, Lydia Hiatt's Quaker line, and the Robertson, Predmore and Garoutte lines on Floyd's side. Thomas Bridges (route D) is the first with Revolutionary service in the records; what remains is proving he is Shadrack's father.</p>
+<p class="jump" style="margin:14px 0 0;display:flex;flex-wrap:wrap;gap:8px 18px;font-weight:600"><a href="#explore">The tree ↓</a><a href="#routes">The routes to a Revolutionary ancestor ↓</a></p>
 </header>
 
 <section class="band" id="explore" style="max-width:none;padding-top:8px">
 <h2>Explore the tree</h2>
-<p class="lede" style="margin-bottom:12px">Click anyone to put them at the centre: their ancestors and descendants re-arrange around them, and the panel shows their dates, the records behind them and how sure we are. Press <b>Evidence</b> to slide out every source for that person: what it says, where the original is, and a saved image when the original sits behind a website login. Hover a card to light up the path back to the person in focus. Drag to pan, scroll or pinch to zoom.</p>
+<p class="lede" style="margin-bottom:12px">Click anyone to put them at the centre: their ancestors and descendants re-arrange around them, and the panel shows their dates, the records behind them and how sure we are. Press <b>Evidence</b> to slide out every source for that person: what it says, where the original is, and a saved image when the original sits behind a website login. Hover a card to light up the path back to the person in focus. The tree re-frames itself each time; pinch (or Ctrl + scroll) to zoom in, and once zoomed in you can drag to look around.</p>
 <div class="xwrap">
   <div id="FamilyChart" class="f3 xchart"></div>
   <aside class="xinfo" id="xinfo" aria-live="polite"></aside>
@@ -218,27 +218,32 @@ try{
  if(!window.f3||!window.d3) throw new Error('libraries not loaded');
  chart=f3.createChart('#FamilyChart',data).setTransitionTime(900).setCardXSpacing(260).setCardYSpacing(150).setShowSiblingsOfMain(true).setAncestryDepth(3).setProgenyDepth(2).setSingleParentEmptyCard(false);
  const card=chart.setCardHtml().setCardDisplay([["first name","last name"],["dates"],["status"]]).setMiniTree(true).setOnHoverPathToMain();
- card.setOnCardClick((e,d)=>{ show(d.data.id); card.onCardClickDefault(e,d); });
+ card.setOnCardClick((e,d)=>{ show(d.data.id); card.onCardClickDefault(e,d); if(window.__refit) window.__refit(); });
  chart.updateMainId('freeman'); chart.updateTree({initial:true}); show('freeman');
+ // Lock the frame: the tree re-fits itself on every click. Zoom only by pinch / Ctrl+scroll; drag only while zoomed in.
+ const canvas=document.querySelector('#FamilyChart #f3Canvas'); const zoom=canvas&&canvas.__zoomObj;
+ if(zoom){
+  let fit=d3.zoomTransform(canvas);
+  const zoomedIn=()=>d3.zoomTransform(canvas).k>fit.k*1.03;
+  const setTouch=()=>{canvas.style.touchAction=zoomedIn()?'none':'pan-y';};
+  const refit=()=>setTimeout(()=>{fit=d3.zoomTransform(canvas); setTouch();},1200);
+  let user=false;
+  zoom.filter(e=>{ const ok=(()=>{
+   if(e.type==='dblclick') return false;
+   if(e.type==='wheel') return e.ctrlKey;
+   if(e.type==='touchstart'||e.type==='touchmove') return (e.touches&&e.touches.length>=2)||zoomedIn();
+   if(e.type==='mousedown') return zoomedIn()&&!e.button;
+   return true; })(); if(ok) user=true; return ok; });
+  zoom.scaleExtent([0.05,3]);
+  zoom.on('end.lock',(e)=>{ if(!user){ fit=d3.zoomTransform(canvas); setTouch(); return; } user=false; if(d3.zoomTransform(canvas).k<=fit.k*1.03){ d3.select(canvas).transition().duration(250).call(zoom.transform,fit); } setTouch(); });
+  const _up=chart.updateTree.bind(chart); chart.updateTree=(o)=>{const r=_up(o); refit(); return r;};
+  refit(); window.__refit=refit;
+  addEventListener('resize',()=>{ chart.updateTree({tree_position:'fit'}); });
+ }
 }catch(err){ document.getElementById('FamilyChart').innerHTML='<p style="padding:20px">The interactive tree could not load here ('+esc(err.message)+'). The full static tree is just below.</p>'; show('freeman'); }
 }
 </script>
 
-
-<section class="band" style="padding-top:0;max-width:none">
-<figure style="margin:0">
-<div class="tree"><svg id="tree" viewBox="0 0 2540 1270" role="img" aria-label="Pedigree from Freeman Robertson up through Ira C. Bridges to the Bridges and Vance lines, with Richard Bridgers of North Carolina above Thomas. Benjamin Bridges, Allen J. Bridges and Samuel Vance Sr. are the three unproven routes to Revolutionary War service."></svg></div>
-<figcaption>Read upward from Freeman. On the left, his mother Sudie's side: the Bridges line (left) and the Vance line (centre). On the right, his father Floyd's Robertson line. Scroll sideways to see it all.</figcaption>
-</figure>
-</section>
-
-
-
-<section class="band" id="hiatt" style="padding-top:0">
-<h2>Lydia Hiatt's line</h2>
-<p class="lede">Ira's wife Lydia's ancestors. They were Quakers, so few men served; no Revolutionary service is proven on this side yet. William Manlove's only confirmed service is a 1757 French and Indian War muster.</p>
-<figure style="margin:0"><div class="tree"><svg id="hia" role="img" aria-label="Pedigree of Lydia Leticia Hiatt back five generations"></svg></div></figure>
-</section>
 
 <section class="band" id="routes">
 <div class="paths">
@@ -345,147 +350,9 @@ try{
 
 
 <footer class="band" style="padding-top:0">
-<div class="key">
-<span><svg width="44" height="10"><line x1="0" y1="5" x2="44" y2="5" stroke="currentColor" stroke-width="1.6"/></svg>Proven, or Ira's first-hand account backed by records</span>
-<span><svg width="44" height="10"><line x1="0" y1="5" x2="44" y2="5" stroke="currentColor" stroke-width="1.6" stroke-dasharray="6 5"/></svg>Not yet proven</span>
-<span>Under each name: <b>b.</b> and <b>d.</b>, then ▸ the records that show them, each with its own date. "(tree)" means only a family tree says so.</span>
-<span><svg width="20" height="20"><circle cx="10" cy="10" r="8" fill="none" stroke="currentColor" stroke-width="1.4"/><text x="10" y="14" text-anchor="middle" font-size="12" font-weight="700" fill="currentColor">?</text></svg>The uncertain connection</span>
-</div>
-<p class="lede" style="font-size:14px">Full citations, transcriptions and images are in the research notes. Updated 28 Nov 2026 (third revision).</p>
+<p class="lede" style="font-size:14px"><b>How sure we are:</b> <b>Proven</b> means an original record shows it. <b>Likely</b> means the records point that way with nothing against it. <b>Weak</b> means only a family tree or a guess. Open any person's <b>Evidence</b> to see the records. Updated 29 Nov 2026.</p>
 </footer>
 
-<script>
-{
-for(const c of document.querySelectorAll('.stack td')){let i=0,p=c;while(p=p.previousElementSibling)i++;c.dataset.l=c.closest('table').rows[0].cells[i].textContent}
-const W=224,R=[230,400,590,770,920,1060,1200],R0=70;
-const N={
- richard:{x:385,y:R0,n:"Richard Bridgers",l:["b. ?","d. ?","▸ Granville NC tax list, 1759","▸ Deeds 1765; gifts to sons 1768–69"],u:1},
- thomas:{x:385,y:R[0],n:"Thomas Bridges",l:["b. by 1743 (taxable 1759)","d. by 4 Mar 1790, Wilkes Co. GA","▸ Wake militia Feb 1776 (Army Accts)","▸ Gun 1779, corn 1780 for the army","▸ Wilkes estate 1790; settled 1800"],u:1,p:"d"},
- samuel:{x:880,y:R[0],n:"Samuel Vance Sr.",l:["b. ?","d. ?","▸ Son Samuel's pension, 1834","▸ No will or estate found (MD, PA)"],p:"b"},
- benjamin:{x:140,y:R[1],n:"Benjamin Bridges",l:["b. c.1754 (age 66 in 1820)","d. by 20 Jan 1834, Caldwell Co. KY","▸ Pension S35199, 1818 and 1820","▸ NC grant 1793; Smith TN deed 1806"],p:"a"},
- shadrack:{x:385,y:R[1],n:"Shadrack Bridges",l:["b. c.1766 NC (tree)","d. 1844–45, Macoupin Co. IL","▸ Wilkes poll tax 1787; TN 1814–27","▸ Probate index 1844 (will, Hubbard)"]},
- allen:{x:630,y:R[1],n:"Allen J. Bridges",l:["b. 29 Dec 1756, Wake Co. NC","d. 2 Aug 1846, Greene Co. IL","▸ Pension W8159, 1834; widow 1853","▸ Oglethorpe 1798; Smith TN 1820–27"],p:"c"},
- james:{x:880,y:R[1],n:"James Vance Sr.",l:["b. c.1764 (45+ in 1820)","d. 1835, McDonough Co. IL","▸ Census 1820, Jackson Co. TN","▸ Will 24 Jul 1835 (1936 abstract)"]},
- reno:{x:1125,y:R[1],n:"Margaret Reno (Reneau)",l:["b. ? · d. ?","▸ \"Wife Margaret\" in will, 1835","▸ Maiden name from trees only"],u:1},
- others:{x:150,y:R[2]+12,n:"Shadrack's other children",l:["Middy Hubbard — 1850 census","Archibald W. c.1802–62 — likely","Elizabeth Carr c.1799 — likely","Wineford Eldred c.1813 — likely","(1850 census; deeds; probate)"]},
- john:{x:470,y:R[2],n:"John Bridges",l:["b. 1797 NC (tree)","d. 1844, McDonough Co. IL","▸ Ira's journal, 1895","▸ Will 17 May 1844 (abstract)"]},
- margaret:{x:900,y:R[2],n:"Margaret Vance",l:["b. ? · d. ?","▸ Ira's journal 1895; history 1907","▸ \"Wife Margaret\" in John's will 1844","▸ Not named in James's will 1835"]},
- ira:{x:685,y:R[3],n:"Ira C. Bridges",l:["b. 20 Aug 1825, Morgan Co. IL","d. 12 Sep 1912, Industry IL","▸ Obituary, Macomb Journal 13 Sep 1912","▸ His journal 1895; history sketch 1907"]},
- lydia:{x:935,y:R[3],n:"Lydia Leticia Hiatt",l:["b. 5 Feb 1833 NC (diary)","d. 10 Aug 1903 (Ira's obituary)","▸ 1850 census, Schuyler IL, age 17","▸ m. Ira 20 Feb 1853 (obituary)"]},
- minnie:{x:685,y:R[4],n:"Minnie Mae Bridges",l:["b. 1862 · d. 1935 (tree)","▸ FamilySearch KGP8-B27"]},
- zach:{x:935,y:R[4],n:"Zachary Taylor Allison",l:["b. ? · d. ?","▸ Husband of Minnie (tree; diary)"]},
- sudie:{x:685,y:R[5],n:"Sudie Bernice Allison",l:["b. 1889 McDonough Co. · d. 1987","▸ FamilySearch 2ZS7-LS7 (tree)"]},
- floyd:{x:935,y:R[5],n:"Floyd Randolph Robertson",l:["b. 1887 · d. 1974 (tree)","▸ His parents branch to the right →"]},
- freeman:{x:685,y:R[6],n:"Freeman Gailard Robertson",l:["b. 2 Dec 1909 · d. 26 Jan 1989","▸ Muriel's obituaries, 2015"]},
- muriel:{x:935,y:R[6],n:"Muriel E. Frazier",l:["b. 25 Mar 1914 · d. 2 Jul 2015","▸ Her obituaries, 2015"]},
 
- willis:{x:1700,y:R[4],n:"Willis Grant Robertson",l:["b. 1867 · d. 1907","▸ 1900 census, Beverly twp","▸ Marriage register 1886, Pittsfield"]},
- julia:{x:2290,y:R[4],n:"Julia A. Predmore",l:["b. ? · d. ?","▸ 1900 census (wife of Willis)","▸ Marriage register 1886 (parents)"]},
- jamesc:{x:1680,y:R[3],n:"James C. Robertson",l:["b. c.1827 New York","d. 1913 Nebraska? (unverified)","▸ Census 1850–1910 (\"James C.\")","▸ Named as father, marriage reg. 1886"]},
- emma:{x:1924,y:R[3],n:"Emma Matilda Richardson",l:["b. ? · d. ?","▸ Maiden name, marriage reg. 1886"]},
- joseph:{x:2168,y:R[3],n:"Joseph Predmore",l:["b. New Jersey · d. ?","▸ Named in marriage register 1886","▸ NJ: Revolutionary prospect"]},
- garoutte:{x:2412,y:R[3],n:"(Sarah Ann?) Garoutte",l:["b. New Jersey · d. ?","▸ \"Garoutte\", marriage reg. 1886","▸ First name from trees only"]},
- johnb:{x:1560,y:R[2],n:"John B. Robertson",l:["b. 10 Jun 1790, New York","d. 24 Sep 1882, Beverly IL","▸ Census 1850–80; history 1879","▸ To Adams Co. 1834; postmaster 1837"]},
- cath:{x:1800,y:R[2],n:"Catharine Conrey",l:["b. ? · d. ? (mother b. CT)","▸ Daughter's death cert., 1911","▸ \"Wife Catharine\" in deeds, 1820"]},
- richardson:{x:2044,y:R[2],n:"James Richardson Sr.",l:["b. ? · d. ?","▸ Beverly pioneer, 1835 (history)","▸ Wife born in England"]},
- wrob:{x:1440,y:R[1],n:"William Robertson",l:["b. ? · d. ?","▸ Grocer, 226 Greenwich St, NYC","▸ Deeds with John B., 8 Feb 1820"],u:1},
- arob:{x:1684,y:R[1],n:"Ann Robertson",l:["b. ? · d. ?","▸ Wife of William (deeds, 1820)"],u:1},
- abraham:{x:1928,y:R[1],n:"Abraham Conrey",l:["b. ? · d. ?","▸ Family trees only"],u:1},
- deborah:{x:2172,y:R[1],n:"Deborah Ferris",l:["b. ? · d. ?","▸ Family trees only","▸ CT: Revolutionary prospect"],u:1},
-};
-for(const k in N)N[k].h=34+16*N[k].l.length;
-const esc=s=>String(s).replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
-const top=k=>N[k].y-N[k].h/2, bot=k=>N[k].y+N[k].h/2, rt=k=>N[k].x+W/2, lf=k=>N[k].x-W/2;
-const ln=(d,q)=>`<path class="ln${q?' q':''}" d="${d}"/>`;
-const qb=(x,y)=>`<circle class="qb" cx="${x}" cy="${y}" r="9"/><text class="qt" x="${x}" y="${y+4}" text-anchor="middle">?</text>`;
-let s="";
-[["North Carolina, 1760s",R0],["Revolutionary War era",R[0]],["Ira's grandparents",R[1]],["Ira's parents",R[2]]].forEach(([t,y])=>{s+=`<text class="gen" x="4" y="${y-58}" text-anchor="start">${esc(t)}</text>`});
-// Thomas → sibling bar (Benjamin · Shadrack · Allen): only Shadrack's own drop is solid
-const by=top('shadrack')-22;
-s+=ln(`M385,${bot('richard')}V${top('thomas')}`,1)+qb(385,(bot('richard')+top('thomas'))/2);
-s+=ln(`M385,${bot('thomas')}V${by}`,1)+qb(385,(bot('thomas')+by)/2);
-s+=ln(`M140,${top('benjamin')}V${by}H385`,1)+qb(262,by);
-s+=ln(`M630,${top('allen')}V${by}H385`,1)+qb(508,by);
-s+=ln(`M385,${by}V${top('shadrack')}`);
-// Samuel → James
-s+=ln(`M880,${bot('samuel')}V${top('james')}`,1)+qb(880,(bot('samuel')+top('james'))/2);
-// James ∞ Reno → Margaret (Ira's word; not named in the will, so marked unproven)
-const jm=(rt('james')+lf('reno'))/2, bar2=top('john')-30;
-s+=ln(`M${rt('james')},${R[1]}H${lf('reno')}`,1)+qb(jm,R[1]);
-s+=ln(`M${jm},${R[1]+10}V${bar2}H900V${top('margaret')}`,1)+qb(900,(bar2+top('margaret'))/2);
-// Shadrack → John and the other children
-s+=ln(`M385,${bot('shadrack')}V${bar2}H150V${top('others')}`)+ln(`M385,${bar2}H470V${top('john')}`);
-// John ∞ Margaret → Ira
-const cm=(rt('john')+lf('margaret'))/2;
-s+=ln(`M${rt('john')},${R[2]}H${lf('margaret')}`)+ln(`M${cm},${R[2]}V${top('ira')}`);
-[["ira","lydia","minnie"],["minnie","zach","sudie"],["sudie","floyd","freeman"],["freeman","muriel",null]].forEach(([a,b,c])=>{
- const m=(rt(a)+lf(b))/2;s+=ln(`M${rt(a)},${N[a].y}H${lf(b)}`);
- if(c)s+=ln(`M${m},${N[a].y}V${N[a].y+70}H${N[c].x}V${top(c)}`);
-});
-
-// ---- Floyd's (Robertson) ancestry, branching to the right
-const cpl=(a,b,q)=>{const m=(rt(a)+lf(b))/2; s+=ln(`M${rt(a)},${N[a].y}H${lf(b)}`); return m;};
-const up=(fromX,fromY,child,q,midY)=>{s+=ln(`M${fromX},${fromY}V${midY}H${N[child].x}V${top(child)}`,q); if(q)s+=qb(N[child].x===fromX?fromX:(fromX+N[child].x)/2,midY);};
-{ const m1=cpl('willis','julia'); s+=ln(`M${m1},${N.willis.y}V${N.floyd.y-60}H${N.floyd.x}V${top('floyd')}`);
-  const m2=cpl('jamesc','emma'); up(m2,N.jamesc.y,'willis',0,bot('jamesc')+24);
-  const m3=cpl('joseph','garoutte'); up(m3,N.joseph.y,'julia',0,bot('joseph')+24);
-  const m4=cpl('johnb','cath'); s+=ln(`M${m4},${N.johnb.y}V${bot('johnb')+20}H${N.jamesc.x}V${top('jamesc')}`,1)+qb((m4+N.jamesc.x)/2,bot('johnb')+20);
-  s+=ln(`M${N.richardson.x},${bot('richardson')}V${bot('richardson')+20}H${N.emma.x}V${top('emma')}`,1)+qb((N.richardson.x+N.emma.x)/2,bot('richardson')+20);
-  const m5=cpl('wrob','arob'); s+=ln(`M${m5},${N.wrob.y}V${bot('wrob')+20}H${N.johnb.x}V${top('johnb')}`,1)+qb((m5+N.johnb.x)/2,bot('wrob')+20);
-  const m6=cpl('abraham','deborah'); s+=ln(`M${m6},${N.abraham.y}V${bot('deborah')+20}H${N.cath.x}V${top('cath')}`,1)+qb((m6+N.cath.x)/2,bot('deborah')+20);
-}
-for(const k in N){const o=N[k],x=o.x-W/2,y=o.y-o.h/2;
- s+=`<rect class="box${o.u?' unsure':''}${o.p?' p'+o.p:''}" x="${x}" y="${y}" width="${W}" height="${o.h}" rx="8"/>`;
- let ty=y+21;s+=`<text x="${o.x}" text-anchor="middle"><tspan class="nm" x="${o.x}" y="${ty}">${esc(o.n)}</tspan>`;
- o.l.forEach((t,i)=>{ty+=i===0?18:16;s+=`<tspan class="${t.startsWith('▸')||t.startsWith('(')?'nt':'dt'}" x="${o.x}" y="${ty}">${esc(t)}</tspan>`});
- s+=`</text>`;
- if(o.p)s+=`<circle class="t${o.p}" cx="${x+2}" cy="${y+2}" r="12"/><text class="tag" x="${x+2}" y="${y+6.5}" text-anchor="middle">${o.p.toUpperCase()}</text>`;
-}
-document.getElementById("tree").innerHTML=s;
-
-// ---- left-to-right pedigree charts (Ahnentafel numbering: n's father 2n, mother 2n+1)
-const PW=228,GAP=40,SP=16;
-function pedigree(id,P){
- const el=document.getElementById(id); if(!el)return;
- for(const k in P)P[k].h=34+16*P[k].l.length;
- let y=10; const pos={};
- const place=n=>{const g=Math.floor(Math.log2(n)); const f=P[2*n],m=P[2*n+1];
-  if(f)place(2*n); if(m)place(2*n+1);
-  const kids=[f&&pos[2*n],m&&pos[2*n+1]].filter(Boolean);
-  let cy; if(kids.length){cy=kids.reduce((a,b)=>a+b.y,0)/kids.length; y=Math.max(y,cy+P[n].h/2+SP);}
-  else{cy=y+P[n].h/2; y+=P[n].h+SP;}
-  pos[n]={x:10+g*(PW+GAP),y:cy};};
- place(1);
- const maxG=Math.max(...Object.keys(P).map(n=>Math.floor(Math.log2(n))));
- const Wd=20+(maxG+1)*(PW+GAP)-GAP, Ht=y+10;
- el.setAttribute('viewBox',`0 0 ${Wd} ${Ht}`); el.style.minWidth=Math.min(Wd,1100)+'px';
- let s='';
- for(const k in P){const n=+k; if(n===1)continue; const c=pos[Math.floor(n/2)],q=pos[n]; if(!c)continue;
-  const x1=c.x+PW,x2=q.x,mx=(x1+x2)/2;
-  s+=`<path class="ln${P[n].q?' q':''}" d="M${x1},${c.y}H${mx}V${q.y}H${x2}"/>`;
-  if(P[n].q)s+=`<circle class="qb" cx="${mx}" cy="${(c.y+q.y)/2}" r="9"/><text class="qt" x="${mx}" y="${(c.y+q.y)/2+4}" text-anchor="middle">?</text>`;}
- for(const k in P){const o=P[k],q=pos[k],x=q.x,yy=q.y-o.h/2,cx=x+PW/2;
-  s+=`<rect class="box${o.u?' unsure':''}" x="${x}" y="${yy}" width="${PW}" height="${o.h}" rx="8"/>`;
-  let ty=yy+21; s+=`<text x="${cx}" text-anchor="middle"><tspan class="nm" x="${cx}" y="${ty}">${esc(o.n)}</tspan>`;
-  o.l.forEach((t2,i)=>{ty+=i===0?18:16;s+=`<tspan class="${t2.startsWith('▸')?'nt':'dt'}" x="${cx}" y="${ty}">${esc(t2)}</tspan>`});
-  s+='</text>';}
- el.innerHTML=s;
-}
-
-pedigree('hia',{
- 1:{n:"Lydia Leticia Hiatt",l:["b. 5 Feb 1833 NC · d. 10 Aug 1903","▸ 1850 census, Schuyler IL, age 17","▸ m. Ira Bridges 20 Feb 1853"]},
- 2:{n:"Isaac Hiatt",l:["b. 4 Sep 1801 NC · d. c.1846–50 IL","▸ Siblings' death records (index)","▸ Stokes NC 1835; Schuyler IL 1840"],q:1},
- 3:{n:"Sarah Manlove",l:["b. c.1806 NC · d. 18 Feb 1892","▸ 1850 census: Lydia in her household","▸ Died at Ira's house (diary, 1892)"],q:1},
- 4:{n:"Enos Hiatt",l:["b. 1774 Guilford NC · d. 1846 IA","▸ Hiatt-Hiett Genealogy (1951)","▸ Deed from Isaac Sr., 26 Mar 1803"],q:1},
- 5:{n:"Lydia Sullen",l:["b. ? · d. ?","▸ Marriage bond 1799 (index only)","▸ Parents unknown"],q:1},
- 6:{n:"William Manlove",l:["b. c.1730 Delaware · d. by Aug 1809","▸ Guilford estate, Nancy exr, 1809","▸ 1757 French and Indian War muster"],q:1},
- 7:{n:"Nancy Manlove",l:["b. 1775 or earlier · d. ?","▸ Executrix 1809; census 1820, 1830"],q:1},
- 8:{n:"Isaac Hiatt Sr.",l:["b. c.1751 VA · d. 1824–26 Guilford","▸ Deed 15 Feb 1776 (\"Martha his Wife\")","▸ No service found (tax lists lost)"],q:1},
- 9:{n:"Martha Hiatt",l:["b. 1750s · d. ?","▸ Deed 1776; maiden name unknown"],q:1},
- 16:{n:"William Hiatt",l:["b. 1696 England? · d. 1767 Frederick VA","▸ Will 1763, proved 1767 (son Isaac)"],q:1},
- 17:{n:"Alice (Lowden?)",l:["b. c.1728? · d. ?","▸ \"Olies\", wife in will 1763","▸ Isaac's mother? (Weak)"],q:1,u:1}
-});
-}
-</script>
 </body>
 </html>
