@@ -2631,6 +2631,66 @@
    "image": null,
    "transcript": null,
    "confidence": "Weak"
+  },
+  {
+   "claim": "J. C. Robertson, farmer on section 20 of Beverly township; nativity New York City; came to Adams County in 1835, the same year John B.'s household moved into its Beverly house. Supports, but does not prove, that he was John B.'s son.",
+   "title": "A. T. Andreas, Atlas Map of Adams County, Illinois (1872), patrons' list p.34",
+   "date": "1872",
+   "repository": "Internet Archive",
+   "citation": "p.34, Beverly patrons; full resolution David Rumsey RUMSEY~8~1~262234~5523733",
+   "url": "https://archive.org/details/dr_text-page-the-subscribers-in-adams-county-illinois-continued-beverly-0015028",
+   "access": "free",
+   "image": "evidence/a-andreas-atlas-1872-p34-beverly-patrons.jpg",
+   "transcript": null,
+   "confidence": "Proven"
+  },
+  {
+   "claim": "\"Robertson James, farmer; sec. 20; P. O. Beverly\" is listed directly after John B. Robertson's sketch in the 1879 Beverly directory.",
+   "title": "History of Adams County, Illinois (1879), Beverly directory, p.819",
+   "date": "1879",
+   "repository": "Internet Archive",
+   "citation": "historyofadamsco00murr, p.819 (leaf n1066)",
+   "url": "https://archive.org/details/historyofadamsco00murr/page/n1066",
+   "access": "free",
+   "image": "evidence/a-murray-1879-p819-john-b-robertson-directory.jpg",
+   "transcript": "Robertson James, farmer; sec. 20; P. O. Beverly",
+   "confidence": "Proven"
+  },
+  {
+   "claim": "By 1905 James was \"of Fowler\": his brother-in-law Charles W. Richardson's sketch names sisters Mary, wife of William Robertson of Beverly township, and Matilda, wife of James Robertson of Fowler.",
+   "title": "Past and Present of the City of Quincy and Adams County (1905), p.1024",
+   "date": "1905",
+   "repository": "Internet Archive",
+   "citation": "pastpresentofcit00coll, p.1024 (leaf n1029)",
+   "url": "https://archive.org/details/pastpresentofcit00coll/page/n1029",
+   "access": "free",
+   "image": "evidence/a-collins-1905-p1024-richardson-matilda-wife-of-james-robertson.jpg",
+   "transcript": "Matilda, wife of James Robertson, of Fowler",
+   "confidence": "Likely"
+  },
+  {
+   "claim": "Remains of \"a Mr. Robinson\", who died at his home near Quincy, Illinois, arrived at Plattsmouth by the Burlington and were driven overland to Louisville for the funeral; he was father-in-law of J. Q. Ward of Louisville. Probably James C.: the name is inferred from the Ward son-in-law. This corrects his death place to near Quincy.",
+   "title": "Plattsmouth Journal, 7 Apr 1913, p.1, \"Remains Arrive and Are Taken Overland to Louisville for Burial\"",
+   "date": "1913-04-07",
+   "repository": "Nebraska Newspapers",
+   "citation": "p.1 col. 5; LCCN 2016270206 (item from Friday's daily, 4 Apr 1913)",
+   "url": "https://nebnewspapers.unl.edu/lccn/2016270206/1913-04-07/ed-1/seq-1/",
+   "access": "free",
+   "image": "evidence/a-plattsmouthjournal-1913-p1-james-robertson-remains.jpg",
+   "transcript": "a Mr. Robinson, who passed away at his home near Quincy, Illinois",
+   "confidence": "Likely"
+  },
+  {
+   "claim": "Death of Mrs. Robinson at Louisville, Nebr., while visiting her daughters Mrs. J. O. Ward and Mrs. J. H. Thomas; she had come with Mr. Robinson several months before; about 70; home Beverly, Illinois; buried at Glendale cemetery. Page read directly (the site's earlier entry knew it only through Find a Grave).",
+   "title": "Plattsmouth Journal, 25 Apr 1907, p.1, \"Death at Louisville\"",
+   "date": "1907-04-25",
+   "repository": "Nebraska Newspapers",
+   "citation": "p.1 col. 4; LCCN 2016270206",
+   "url": "https://nebnewspapers.unl.edu/lccn/2016270206/1907-04-25/ed-1/seq-1/",
+   "access": "free",
+   "image": "evidence/a-plattsmouthjournal-1907-p1-emma-robertson-death-crop.jpg",
+   "transcript": "the old lady was taken down with a complication of diseases",
+   "confidence": "Proven"
   }
  ],
  "emma": [
@@ -2715,6 +2775,30 @@
    "url": null,
    "access": "free",
    "image": null,
+   "transcript": null,
+   "confidence": "Likely"
+  },
+  {
+   "claim": "Death of Mrs. Robinson at Louisville, Nebr., while visiting her daughters Mrs. J. O. Ward and Mrs. J. H. Thomas; she had come with Mr. Robinson several months before; about 70; home Beverly, Illinois; buried at Glendale cemetery. Page read directly (the site's earlier entry knew it only through Find a Grave).",
+   "title": "Plattsmouth Journal, 25 Apr 1907, p.1, \"Death at Louisville\"",
+   "date": "1907-04-25",
+   "repository": "Nebraska Newspapers",
+   "citation": "p.1 col. 4; LCCN 2016270206",
+   "url": "https://nebnewspapers.unl.edu/lccn/2016270206/1907-04-25/ed-1/seq-1/",
+   "access": "free",
+   "image": "evidence/a-plattsmouthjournal-1907-p1-emma-robertson-death-crop.jpg",
+   "transcript": "the old lady was taken down with a complication of diseases",
+   "confidence": "Proven"
+  },
+  {
+   "claim": "James Richardson Sr.'s sketch names his eight children by Charlotte Wood, among them Emma M.: Thomas, James, Mary E., John, Emma M., Charlotte, Phoebe M. and Georgie Ann.",
+   "title": "History of Adams County, Illinois (1879), Beverly directory, p.818",
+   "date": "1879",
+   "repository": "Internet Archive",
+   "citation": "historyofadamsco00murr, p.818 (leaf n1065)",
+   "url": "https://archive.org/details/historyofadamsco00murr/page/n1065",
+   "access": "free",
+   "image": "evidence/a-murray-1879-p818-james-richardson-sr.jpg",
    "transcript": null,
    "confidence": "Likely"
   }
@@ -2811,6 +2895,30 @@
    "repository": "Find a Grave",
    "citation": "Find a Grave 42745206, 42745234; FS tree 9ZWK-P2H",
    "url": null,
+   "access": "free",
+   "image": null,
+   "transcript": null,
+   "confidence": "Weak"
+  },
+  {
+   "claim": "Jacob Orebaugh, born Rockingham Co., Virginia, married \"Emma Predmore, a native of N. J.\" in 1846 and settled in Hadley township, Pike Co., in 1856, the township where Joseph's family was in 1860. Whether Emma was Joseph's sister is not stated.",
+   "title": "History of Pike County, Illinois (1880), Hadley township biographies, pp.747-748",
+   "date": "1880",
+   "repository": "Internet Archive",
+   "citation": "historyofpikecou00chas leaves n752-753",
+   "url": "https://archive.org/details/historyofpikecou00chas/page/n752",
+   "access": "free",
+   "image": "evidence/d-pikehist-1880-p747-748-orebaugh-predmore.jpg",
+   "transcript": "Emma Predmore, a native of N. J.",
+   "confidence": "Likely"
+  },
+  {
+   "claim": "Caution: a \"Joseph Predmore\" and \"Joseph C. Predmore\" enlisted 11 Aug 1862 in Co. G of a Clermont Co. regiment (probably one man listed twice). Not our Joseph, who was in Illinois in 1860 and 1870; do not adopt the tree's \"Joseph C.\". OCR only.",
+   "title": "J. L. Rockey, History of Clermont County, Ohio (1880), Co. G roster, pp.226-227",
+   "date": "1862",
+   "repository": "Internet Archive",
+   "citation": "rockey-j.-l.-history-of-clermont-county-ohio-everts-1880 (OCR)",
+   "url": "https://archive.org/details/rockey-j.-l.-history-of-clermont-county-ohio-everts-1880",
    "access": "free",
    "image": null,
    "transcript": null,
@@ -2913,6 +3021,18 @@
    "image": null,
    "transcript": null,
    "confidence": "Weak"
+  },
+  {
+   "claim": "Find a Grave gives Sarah Ann Garoutte Predmore b. 10 Apr 1829 New Jersey, d. 8 Oct 1915, Winner Cemetery, Hadley, Pike Co. IL (\"86y 5m 28d\"). Secondary; the 1900 census gives April 1827. No obituary found.",
+   "title": "Find a Grave memorial 42745226",
+   "date": "1915",
+   "repository": "Find a Grave",
+   "citation": "memorial 42745226",
+   "url": "https://www.findagrave.com/memorial/42745226",
+   "access": "free",
+   "image": null,
+   "transcript": null,
+   "confidence": "Weak"
   }
  ],
  "ephraim": [
@@ -2951,6 +3071,42 @@
    "image": null,
    "transcript": null,
    "confidence": "Weak"
+  },
+  {
+   "claim": "Ephraim and Jeremiah Predmore were named together in a deed to them recorded at Freehold, 20 Nov 1826. Jeremiah was a son of the elder Benjamin per Salter; this may be heirs settling Benjamin's land (inference, not stated). Ephraim as Benjamin's son stays Weak.",
+   "title": "Edwin Salter, A History of Monmouth and Ocean Counties (1890), p.xlvii",
+   "date": "1826-11-20",
+   "repository": "Internet Archive",
+   "citation": "historyofmonmout00salt leaf 1024",
+   "url": "https://archive.org/details/historyofmonmout00salt/page/n1024",
+   "access": "free",
+   "image": "evidence/d-salter-1890-pxlvii-predmore.jpg",
+   "transcript": null,
+   "confidence": "Weak"
+  },
+  {
+   "claim": "Ephraim Predmore paid personal tax in Jackson township, Clermont Co., Ohio, in 1837, and owned land in survey No. 969 (Ambrose Gordon original proprietor).",
+   "title": "J. L. Rockey, History of Clermont County, Ohio (1880), Jackson township, p.549",
+   "date": "1837",
+   "repository": "Internet Archive",
+   "citation": "rockey-j.-l.-history-of-clermont-county-ohio-everts-1880 leaf n730",
+   "url": "https://archive.org/details/rockey-j.-l.-history-of-clermont-county-ohio-everts-1880/page/n730",
+   "access": "free",
+   "image": "evidence/d-clermonthist-1880-p549-ephraim-predmore-1837-tax.jpg",
+   "transcript": null,
+   "confidence": "Likely"
+  },
+  {
+   "claim": "Find a Grave gives Ephraim Predmore b. 18 Jan 1786, d. 12 Jan 1859, at Winner Cemetery, Hadley, Pike Co. IL. Conflict: his wife Mary A. and son Benjamin (1822-1859) are memorialised in Kramer Cemetery, Vera Cruz, Brown Co. OH, so the Illinois burial may be misattached.",
+   "title": "Find a Grave memorial 42745234",
+   "date": "1859",
+   "repository": "Find a Grave",
+   "citation": "memorial 42745234 (also 60300398, 98987958)",
+   "url": "https://www.findagrave.com/memorial/42745234",
+   "access": "free",
+   "image": null,
+   "transcript": null,
+   "confidence": "Weak"
   }
  ],
  "marybrown": [
@@ -2974,6 +3130,18 @@
    "citation": "tree only",
    "url": null,
    "access": "tree-only",
+   "image": null,
+   "transcript": null,
+   "confidence": "Weak"
+  },
+  {
+   "claim": "Find a Grave memorial for Mary A. (Brown) Predmore, d. 7 Apr 1863, Kramer Cemetery, Vera Cruz, Brown Co. OH. Unsourced.",
+   "title": "Find a Grave memorial 60300398",
+   "date": "1863",
+   "repository": "Find a Grave",
+   "citation": "memorial 60300398",
+   "url": "https://www.findagrave.com/memorial/60300398",
+   "access": "free",
    "image": null,
    "transcript": null,
    "confidence": "Weak"
@@ -3001,6 +3169,78 @@
    "url": "https://archive.org/details/officialregister00stry",
    "access": "free",
    "image": null,
+   "transcript": null,
+   "confidence": "Likely"
+  },
+  {
+   "claim": "A Benjamin Predmore (\"or Pregmore\") bought tracts from Thomas Foulkes in May 1776 in Burlington Co.: near Cedar Bridge, on the east branch of the Wading River, and on the road from Little Egg Harbor to Mount Misery. Salter abstracts deeds; the deeds themselves not seen.",
+   "title": "Edwin Salter, A History of Monmouth and Ocean Counties (1890), Genealogical Record, \"Predmore\", p.xlvii",
+   "date": "1890",
+   "repository": "Internet Archive",
+   "citation": "historyofmonmout00salt leaf 1024",
+   "url": "https://archive.org/details/historyofmonmout00salt/page/n1024",
+   "access": "free",
+   "image": "evidence/d-salter-1890-pxlvii-predmore.jpg",
+   "transcript": null,
+   "confidence": "Likely"
+  },
+  {
+   "claim": "Salter says the brothers Jeremiah Predmore of Barnegat and Benjamin Predmore of Waretown descended from the 1776 buyer. He gives no record for the descent.",
+   "title": "Edwin Salter, A History of Monmouth and Ocean Counties (1890), p.xlvii",
+   "date": "1890",
+   "repository": "Internet Archive",
+   "citation": "historyofmonmout00salt leaf 1024",
+   "url": "https://archive.org/details/historyofmonmout00salt/page/n1024",
+   "access": "free",
+   "image": "evidence/d-salter-1890-pxlvii-predmore.jpg",
+   "transcript": "well remembered citizens of Ocean county",
+   "confidence": "Weak"
+  },
+  {
+   "claim": "In 1812 Benjamin Predmore and his wife Azuba sold land to Francis Woodmansee of Forked River. Salter gives only \"Azuba\": no surname (the tree's \"Cramer\" is unproven).",
+   "title": "Edwin Salter, A History of Monmouth and Ocean Counties (1890), p.xlvii",
+   "date": "1812",
+   "repository": "Internet Archive",
+   "citation": "historyofmonmout00salt leaf 1024",
+   "url": "https://archive.org/details/historyofmonmout00salt/page/n1024",
+   "access": "free",
+   "image": "evidence/d-salter-1890-pxlvii-predmore.jpg",
+   "transcript": null,
+   "confidence": "Likely"
+  },
+  {
+   "claim": "Ephraim and Jeremiah Predmore were named together in a deed to them recorded at Freehold, 20 Nov 1826. Jeremiah was a son of the elder Benjamin per Salter; this may be heirs settling Benjamin's land (inference, not stated). Ephraim as Benjamin's son stays Weak.",
+   "title": "Edwin Salter, A History of Monmouth and Ocean Counties (1890), p.xlvii",
+   "date": "1826-11-20",
+   "repository": "Internet Archive",
+   "citation": "historyofmonmout00salt leaf 1024",
+   "url": "https://archive.org/details/historyofmonmout00salt/page/n1024",
+   "access": "free",
+   "image": "evidence/d-salter-1890-pxlvii-predmore.jpg",
+   "transcript": null,
+   "confidence": "Weak"
+  },
+  {
+   "claim": "When Union township was formed in 1846, its first town meeting was ordered held at Benjamin Predmore's house in Waretown. By dates this is probably the younger Waretown Benjamin, not Ephraim's candidate father (d. 1822 per the tree).",
+   "title": "Edwin Salter, A History of Monmouth and Ocean Counties (1890), \"Union Township\", pp.281-282",
+   "date": "1846",
+   "repository": "Internet Archive",
+   "citation": "historyofmonmout00salt leaves 610-611",
+   "url": "https://archive.org/details/historyofmonmout00salt/page/n610",
+   "access": "free",
+   "image": "evidence/d-salter-1890-p282-union-twp-predmore-house.jpg",
+   "transcript": null,
+   "confidence": "Likely"
+  },
+  {
+   "claim": "Read on the page image: no Benjamin (nor any Monmouth or Ocean Predmore) in Stryker's NJ Revolutionary register under Predmore, Pridmore, Prigmore or Pregmore. Pridmores listed are Daniel (Sussex), John (Middlesex), William (Gloucester); Prigmores, William (Burlington) and William (Gloucester).",
+   "title": "Stryker, Official Register of the Officers and Men of New Jersey in the Revolutionary War (1872), p.726",
+   "date": "1872",
+   "repository": "Internet Archive",
+   "citation": "officialregister00stry, p.726",
+   "url": "https://archive.org/details/officialregister00stry",
+   "access": "free",
+   "image": "evidence/d-stryker-1872-p726-pridmore.jpg",
    "transcript": null,
    "confidence": "Likely"
   }
@@ -3067,6 +3307,30 @@
    "image": "evidence/garoutte-pension-r3931-1929-letter-michael-garroutte-brig-enterprise-sloop-race-horse.jpg",
    "transcript": "\"his son Michael Garoutte, born Feb 17, 1784 ... died March 31, 1853\"",
    "confidence": "Likely"
+  },
+  {
+   "claim": "In 1825 \"Michael Garoutte, of Pleasant Mills\" announced a stage from English's Hotel, Camden, to Leeds Point by way of Haddonfield and Long-a-coming, stopping overnight at Pleasant Mills. Sr. was 75 and Jr. 41, so it could be either man.",
+   "title": "Heston, South Jersey: A History (1924), p.287",
+   "date": "1825",
+   "repository": "Internet Archive",
+   "citation": "southjerseyhisto00hest, p.287",
+   "url": "https://archive.org/details/southjerseyhisto00hest",
+   "access": "free",
+   "image": "evidence/b-heston-1924-p287-garoutte-stage-pleasant-mills.jpg",
+   "transcript": "Michael Garoutte, of Pleasant Mills",
+   "confidence": "Likely"
+  },
+  {
+   "claim": "The 1985 family history calls Michael Jr. the \"3rd child of Michael Garoutte and Sophia Smith Garoutte\", born Gloucester Co. 17 Feb 1784, married Sarah Peterson 1803. Seen only as search snippets; the book (lending-only) was not opened.",
+   "title": "Thiesen, The French and American History of Michael Garoutte and His Descendants (1985)",
+   "date": "1985",
+   "repository": "Internet Archive",
+   "citation": "frenchamericanhi00thie (lending only; snippet)",
+   "url": "https://archive.org/details/frenchamericanhi00thie",
+   "access": "login",
+   "image": null,
+   "transcript": "3rd child of Michael Garoutte and Sophia Smith Garoutte",
+   "confidence": "Weak"
   }
  ],
  "michaelsr": [
@@ -3129,6 +3393,150 @@
    "image": null,
    "transcript": null,
    "confidence": "Likely"
+  },
+  {
+   "claim": "A 1907 DAR query gives his birth at Marseille 12 Apr 1750, marriage to Sophia Smith at Pleasant Mills 25 Oct 1778, death 29 Apr 1829, that he \"came to America with Lafayette\", wore his continental uniform and was called \"Lieutenant\" in town records. Family tradition; no record cited.",
+   "title": "American Monthly Magazine (DAR) vol. 31, Sept 1907, query 1057, pp.588-589",
+   "date": "1907",
+   "repository": "Internet Archive",
+   "citation": "sim_american-spirit_1907-09_31_3, pp.588-589",
+   "url": "https://archive.org/details/sim_american-spirit_1907-09_31_3",
+   "access": "free",
+   "image": "evidence/b-darmag-1907-p588-query1057-garoutte.jpg",
+   "transcript": "came to America with Lafayette",
+   "confidence": "Weak"
+  },
+  {
+   "claim": "Griffin printed a copy of a Les Accoules (Marseille) baptism without saying where it came from, and a descendant's account: raised for the priesthood, left it when his brother died; 13 children; a Methodist wife; a 1787 visit to France. Tradition.",
+   "title": "Martin Griffin, Catholics and the American Revolution, vol. 3 (1911), pp.342-343",
+   "date": "1911",
+   "repository": "Internet Archive",
+   "citation": "catholicsamerica03grif, pp.342-343",
+   "url": "https://archive.org/details/catholicsamerica03grif",
+   "access": "free",
+   "image": "evidence/b-griffin-1911-p342-garoutte.jpg",
+   "transcript": null,
+   "confidence": "Weak"
+  },
+  {
+   "claim": "Stryker lists \"Gardner, Rufus. Captain privateer brig 'Enterprise'\" under New Jersey Naval Service: probably the Enterprise Michael claimed. Michael himself is not named.",
+   "title": "Stryker, Official Register of the Officers and Men of New Jersey in the Revolutionary War (1872), p.871",
+   "date": "1872",
+   "repository": "Internet Archive",
+   "citation": "officialregister00stry, p.871",
+   "url": "https://archive.org/details/officialregister00stry",
+   "access": "free",
+   "image": "evidence/b-stryker-1872-p871-naval-service-gardner-enterprise.jpg",
+   "transcript": "Gardner, Rufus. Captain privateer brig 'Enterprise'",
+   "confidence": "Likely"
+  },
+  {
+   "claim": "Read on the page image: Stryker's New Jersey naval lieutenants list names only Edgar Freeman; no Garoutte under any spelling (confirms the earlier OCR-only search).",
+   "title": "Stryker, Official Register of the Officers and Men of New Jersey in the Revolutionary War (1872), p.872",
+   "date": "1872",
+   "repository": "Internet Archive",
+   "citation": "officialregister00stry, p.872",
+   "url": "https://archive.org/details/officialregister00stry",
+   "access": "free",
+   "image": "evidence/b-stryker-1872-p872-naval-service-lieutenants.jpg",
+   "transcript": null,
+   "confidence": "Proven"
+  },
+  {
+   "claim": "May 1780: the Enterprize, \"Captain Gardiner\", retook the schooner Polly and sent her into Egg Harbour. Fits the Enterprise Michael claimed; no record names him aboard.",
+   "title": "New York Journal, 22 May 1780, in New Jersey Archives 2nd ser. vol. 4 (1914), p.385",
+   "date": "1780-05-22",
+   "repository": "Internet Archive",
+   "citation": "ser2newjerseyrev04newjuoft, p.385",
+   "url": "https://archive.org/details/ser2newjerseyrev04newjuoft",
+   "access": "free",
+   "image": "evidence/b-njrevnewspapers-1780-p385-enterprize-gardiner-recapture.jpg",
+   "transcript": null,
+   "confidence": "Likely"
+  },
+  {
+   "claim": "The prize schooner Molly and 27 hogsheads of tobacco, \"captured by the Brigantine Enterprize. Capt. Ruffus Gardner\", were advertised for sale 29 May 1780 at Richard Westcott's house at the Forks of Little Egg Harbour River, where Pleasant Mills stands. Probably Michael's ship; he is not named.",
+   "title": "Pennsylvania Journal, 24 May 1780, in New Jersey Archives 2nd ser. vol. 4 (1914), pp.385-386",
+   "date": "1780-05-24",
+   "repository": "Internet Archive",
+   "citation": "ser2newjerseyrev04newjuoft, pp.385-386",
+   "url": "https://archive.org/details/ser2newjerseyrev04newjuoft",
+   "access": "free",
+   "image": "evidence/b-njrevnewspapers-1780-p386-enterprize-prize-sale-forks.jpg",
+   "transcript": "captured by the Brigantine Enterprize. Capt. Ruffus Gardner",
+   "confidence": "Likely"
+  },
+  {
+   "claim": "New Jersey Court of Admiralty notice (Haddonfield, 12 Jun 1780): trial at Mount Holly 13 Jul 1780 on the libels of Rufus Gardner, \"commander of the privateer brig Enterprize\", against the schooners Lively and Willing Maid. The case papers, if they survive, might name his officers.",
+   "title": "Admiralty notice in New Jersey Archives 2nd ser. vol. 4 (1914), p.438",
+   "date": "1780-06-12",
+   "repository": "Internet Archive",
+   "citation": "ser2newjerseyrev04newjuoft, p.438",
+   "url": "https://archive.org/details/ser2newjerseyrev04newjuoft",
+   "access": "free",
+   "image": "evidence/b-njrevnewspapers-1780-p438-admiralty-libel-gardner-enterprize.jpg",
+   "transcript": "commander of the privateer brig Enterprize",
+   "confidence": "Likely"
+  },
+  {
+   "claim": "A 1777 letter says the \"sloops Race-horse and Champion\" were burned with the Continental fleet below Philadelphia in November 1777. Possibly the ex-British Racehorse, then in Continental service; nothing places Michael aboard. Letters of marque for a Race Horse went only to Massachusetts vessels, 1781-82.",
+   "title": "New-Jersey Gazette No. 1, 5 Dec 1777, in New Jersey Archives 2nd ser. vol. 1, p.496",
+   "date": "1777-12-05",
+   "repository": "Internet Archive",
+   "citation": "ser2newjerseyrev01newjuoft, p.496; Naval Records (1906) pp.425-426",
+   "url": "https://archive.org/details/ser2newjerseyrev01newjuoft",
+   "access": "free",
+   "image": "evidence/b-njrevnewspapers-1777-p496-race-horse-burned.jpg",
+   "transcript": null,
+   "confidence": "Weak"
+  },
+  {
+   "claim": "In 1825 \"Michael Garoutte, of Pleasant Mills\" announced a stage from English's Hotel, Camden, to Leeds Point by way of Haddonfield and Long-a-coming, stopping overnight at Pleasant Mills. Sr. was 75 and Jr. 41, so it could be either man.",
+   "title": "Heston, South Jersey: A History (1924), p.287",
+   "date": "1825",
+   "repository": "Internet Archive",
+   "citation": "southjerseyhisto00hest, p.287",
+   "url": "https://archive.org/details/southjerseyhisto00hest",
+   "access": "free",
+   "image": "evidence/b-heston-1924-p287-garoutte-stage-pleasant-mills.jpg",
+   "transcript": "Michael Garoutte, of Pleasant Mills",
+   "confidence": "Likely"
+  },
+  {
+   "claim": "No Garoutte under any spelling in the statewide New Jersey index of wills and inventories to 1901 (Gloucester County read on the page image; other counties by OCR). No New Jersey probate is known for him.",
+   "title": "New Jersey Index of Wills, Inventories, etc., vol. 2 (1913), p.544",
+   "date": "1913",
+   "repository": "Internet Archive",
+   "citation": "indexofwillsinve02newj, p.544",
+   "url": "https://archive.org/details/indexofwillsinve02newj",
+   "access": "free",
+   "image": "evidence/b-njwillsindex-1913-p544-gloucester-gar-no-garoutte.jpg",
+   "transcript": null,
+   "confidence": "Likely"
+  },
+  {
+   "claim": "A compiled family file, citing the \"Michael Garoutte Bible\", says Sophia died 26 Dec 1817, and that his French Bible-diary records that he then lived with daughter Bethia and Archibald McAfee (1818) and went on to daughter Sophia and John Sevier Jr. in Greene Co., Tennessee. Compiled tradition; read from OCR only.",
+   "title": "Pearson genealogical collection, McAfee book 2 (1991)",
+   "date": "1991",
+   "repository": "Internet Archive",
+   "citation": "pearsongencoll07 (OCR)",
+   "url": "https://archive.org/details/pearsongencoll07",
+   "access": "free",
+   "image": null,
+   "transcript": null,
+   "confidence": "Weak"
+  },
+  {
+   "claim": "Find a Grave places him in plot 25 of the Batsto-Pleasant Mills churchyard, but its gravesite field reads \"Unknown\". The 1985 family history instead mentions an unmarked grave near Pemberton (snippet only).",
+   "title": "Find a Grave memorial 157916768",
+   "date": "1829",
+   "repository": "Find a Grave",
+   "citation": "memorial 157916768",
+   "url": "https://www.findagrave.com/memorial/157916768",
+   "access": "free",
+   "image": null,
+   "transcript": null,
+   "confidence": "Weak"
   }
  ],
  "johnb": [
@@ -3241,7 +3649,7 @@
    "confidence": "Likely"
   },
   {
-   "claim": "John B. Robison, Pvt., 12th Regt (Van Dalfsen's) New York Militia, a New York City regiment of 1814; card filed under \"Robson, John B.\". A candidate only; identity unproven.",
+   "claim": "John B. Robison, Pvt., 12th Regt (Van Dalfsen's) New York Militia; card filed under \"Robson, John B.\". That regiment was raised in Albany County in 1812, so this is a weak candidate only.",
    "title": "War of 1812 Index to Service Records, card for John B. Robison",
    "date": "1814",
    "repository": "FamilySearch",
@@ -3261,6 +3669,150 @@
    "url": null,
    "access": "tree-only",
    "image": null,
+   "transcript": null,
+   "confidence": "Weak"
+  },
+  {
+   "claim": "When the Beverly post office opened in 1837, President Van Buren appointed John B. Robertson postmaster; he kept it 34 years in his own house and 6 in the village, and resigned at 86 because of deafness.",
+   "title": "History of Adams County, Illinois (1879), Beverly township, p.503",
+   "date": "1879",
+   "repository": "Internet Archive",
+   "citation": "historyofadamsco00murr, p.503 (leaf n690)",
+   "url": "https://archive.org/details/historyofadamsco00murr/page/n690",
+   "access": "free",
+   "image": "evidence/a-murray-1879-p503-beverly-township.jpg",
+   "transcript": "at the age of 86 resigned on account of deafness",
+   "confidence": "Likely"
+  },
+  {
+   "claim": "In 1879 John B. and Catharine were still living on the section where they first settled, he 89 and she 81. Same page: he was one of five men who laid out Beverly village in 1836.",
+   "title": "History of Adams County, Illinois (1879), Beverly township, p.503",
+   "date": "1879",
+   "repository": "Internet Archive",
+   "citation": "historyofadamsco00murr, p.503 (leaf n690)",
+   "url": "https://archive.org/details/historyofadamsco00murr/page/n690",
+   "access": "free",
+   "image": "evidence/a-murray-1879-p503-beverly-township.jpg",
+   "transcript": "Mr. Robinson and wife are still living on the same section, he aged 89 and she 81",
+   "confidence": "Likely"
+  },
+  {
+   "claim": "John B.'s directory sketch: born New York 1790; married Catherine Conroy [Conrey], born 1798, in 1815; eleven children (nine boys, two girls), three dead by 1879; Republican; postmaster 40 years. It says he came in \"1833\", against 1834 on p.503, and twice misprints \"Mr. Ridgely\" for him.",
+   "title": "History of Adams County, Illinois (1879), Beverly directory, p.819",
+   "date": "1879",
+   "repository": "Internet Archive",
+   "citation": "historyofadamsco00murr, p.819 (leaf n1066)",
+   "url": "https://archive.org/details/historyofadamsco00murr/page/n1066",
+   "access": "free",
+   "image": "evidence/a-murray-1879-p819-john-b-robertson-directory.jpg",
+   "transcript": "it was a common sight to see deer and buffalo roaming at will over the prairie",
+   "confidence": "Likely"
+  },
+  {
+   "claim": "Engraved portrait of John B. Robertson printed in the 1879 county history, above his signature, \"John B. Robertson, Beverly Township\".",
+   "title": "History of Adams County, Illinois (1879), portrait plate facing p.503",
+   "date": "1879",
+   "repository": "Internet Archive",
+   "citation": "historyofadamsco00murr, plate indexed as p.502 (leaf n688)",
+   "url": "https://archive.org/details/historyofadamsco00murr/page/n688",
+   "access": "free",
+   "image": "evidence/a-murray-1879-p502-portrait-john-b-robertson.jpg",
+   "transcript": null,
+   "confidence": "Proven"
+  },
+  {
+   "claim": "The Sykes and Robertson families travelled west together in 1834 entirely by water: Hudson to Albany, canal to Buffalo, the lakes to Cleveland, Ohio canal to Portsmouth, then the Ohio and Mississippi to Quincy. Only five houses then stood between Quincy and Beverly.",
+   "title": "Quincy and Adams County (1919), vol. 2, Sykes sketch, p.1392",
+   "date": "1919",
+   "repository": "Internet Archive",
+   "citation": "quincyadamscount02wilc, p.1392 (leaf n821)",
+   "url": "https://archive.org/details/quincyadamscount02wilc/page/n821",
+   "access": "free",
+   "image": "evidence/a-wilcox-1919-p1392-sykes-robertson-journey.jpg",
+   "transcript": null,
+   "confidence": "Likely"
+  },
+  {
+   "claim": "John B. Robertson and family built the third house in Beverly township and moved in in the spring of 1835. The 1905 history gives the third house to James Richardson instead.",
+   "title": "Quincy and Adams County (1919), vol. 2, p.1400",
+   "date": "1919",
+   "repository": "Internet Archive",
+   "citation": "quincyadamscount02wilc, p.1400 (leaf n831)",
+   "url": "https://archive.org/details/quincyadamscount02wilc/page/n831",
+   "access": "free",
+   "image": "evidence/a-wilcox-1919-p1400-robertson-third-house.jpg",
+   "transcript": null,
+   "confidence": "Likely"
+  },
+  {
+   "claim": "\"Robertson John B clothier 32 Chatham h 73 Henry\": John B. lived at 73 Henry Street, the house of Abraham Conrey, shoemaker. The 1822-23 book has the same entry (OCR), and both list \"Moore & Robertson, clothing st. 32 Chatham\", probably his firm.",
+   "title": "Longworth's New York Directory, 1823-24, p.287",
+   "date": "1823",
+   "repository": "Internet Archive",
+   "citation": "longworthsameric4818long leaf 287; HathiTrust chi.102184055 seq 343, 291",
+   "url": "https://archive.org/details/longworthsameric4818long/page/n287",
+   "access": "free",
+   "image": "evidence/c-longworth-1823-p287-john-b-robertson-clothier.jpg",
+   "transcript": "Robertson John B clothier 32 Chatham h 73 Henry",
+   "confidence": "Proven"
+  },
+  {
+   "claim": "\"Robertson John, shoemaker 73 Henry\", the same address as Abraham Conrey, shoemaker. Probably John B. (same house as his 1822-25 entries); read from OCR only.",
+   "title": "Longworth's New York Directory, 1821-22",
+   "date": "1821",
+   "repository": "HathiTrust",
+   "citation": "hdl 2027/chi.44824915 seq 373 (p.369), seq 135 (p.129)",
+   "url": "https://hdl.handle.net/2027/chi.44824915",
+   "access": "free",
+   "image": null,
+   "transcript": "Robertson John, shoemaker 73 Henry",
+   "confidence": "Likely"
+  },
+  {
+   "claim": "\"Robertson John B. clothier and shoemaker First n. North\" in the 1825-26 directory (the 1824-25 book, OCR, has clothier & shoemaker at 73 Henry).",
+   "title": "Longworth's New York Directory, 1825-26",
+   "date": "1825",
+   "repository": "Internet Archive",
+   "citation": "longworthsameric18256long leaf 393",
+   "url": "https://archive.org/details/longworthsameric18256long/page/n393",
+   "access": "free",
+   "image": "evidence/c-longworth-1825-p393-john-b-robertson-clothier-shoemaker.jpg",
+   "transcript": "Robertson John B. clothier and shoemaker First n. North",
+   "confidence": "Proven"
+  },
+  {
+   "claim": "His trade changes: \"Robertson John B. cartman 380 Bowery\".",
+   "title": "Longworth's New York Directory, 1826-27",
+   "date": "1826",
+   "repository": "Internet Archive",
+   "citation": "longworthsameric1826newy leaf 863",
+   "url": "https://archive.org/details/longworthsameric1826newy/page/n863",
+   "access": "free",
+   "image": "evidence/c-longworth-1826-p863-john-b-robertson-cartman.jpg",
+   "transcript": "Robertson John B. cartman 380 Bowery",
+   "confidence": "Proven"
+  },
+  {
+   "claim": "Cartman or carter every year 1828-33: Art n. Bowery (1828), Eleventh n. Bowery (1829), Ninth n. Bowery (1830), 109 Monroe (1831), 83 Hester (1832). Gone from 1833-34 on, which fits his 1834 move to Illinois. Every New York address is on the east side; none in Manhattanville.",
+   "title": "Longworth's New York Directories, 1828-29 to 1834-35",
+   "date": "1828",
+   "repository": "HathiTrust",
+   "citation": "hdl 2027/chi.102184097, chi.102184102, chi.44824833, chi.102184110, chi.102186528, chi.102186536, chi.22677305",
+   "url": "https://hdl.handle.net/2027/chi.102186528",
+   "access": "free",
+   "image": null,
+   "transcript": null,
+   "confidence": "Likely"
+  },
+  {
+   "claim": "The 12th detached regiment under Lt. Col. John T. Van Dalfsen was an Albany County regiment organized in 1812, not a New York City regiment of 1814. Nothing places John B. in Albany County, so the \"John B. Robson\" War of 1812 card should not be attached to him.",
+   "title": "Military Minutes of the Council of Appointment of the State of New York, vol. 2 (1901), p.1414",
+   "date": "1901",
+   "repository": "Internet Archive",
+   "citation": "militaryminuteso02coun3 leaf 556",
+   "url": "https://archive.org/details/militaryminuteso02coun3/page/n556",
+   "access": "free",
+   "image": "evidence/c-military-minutes-v2-1901-p1414-twelfth-detached-regt-van-dalfsen-albany.jpg",
    "transcript": null,
    "confidence": "Weak"
   }
@@ -3337,6 +3889,42 @@
    "image": null,
    "transcript": null,
    "confidence": "Likely"
+  },
+  {
+   "claim": "In 1879 John B. and Catharine were still living on the section where they first settled, he 89 and she 81. Same page: he was one of five men who laid out Beverly village in 1836.",
+   "title": "History of Adams County, Illinois (1879), Beverly township, p.503",
+   "date": "1879",
+   "repository": "Internet Archive",
+   "citation": "historyofadamsco00murr, p.503 (leaf n690)",
+   "url": "https://archive.org/details/historyofadamsco00murr/page/n690",
+   "access": "free",
+   "image": "evidence/a-murray-1879-p503-beverly-township.jpg",
+   "transcript": "Mr. Robinson and wife are still living on the same section, he aged 89 and she 81",
+   "confidence": "Likely"
+  },
+  {
+   "claim": "John B.'s directory sketch: born New York 1790; married Catherine Conroy [Conrey], born 1798, in 1815; eleven children (nine boys, two girls), three dead by 1879; Republican; postmaster 40 years. It says he came in \"1833\", against 1834 on p.503, and twice misprints \"Mr. Ridgely\" for him.",
+   "title": "History of Adams County, Illinois (1879), Beverly directory, p.819",
+   "date": "1879",
+   "repository": "Internet Archive",
+   "citation": "historyofadamsco00murr, p.819 (leaf n1066)",
+   "url": "https://archive.org/details/historyofadamsco00murr/page/n1066",
+   "access": "free",
+   "image": "evidence/a-murray-1879-p819-john-b-robertson-directory.jpg",
+   "transcript": "it was a common sight to see deer and buffalo roaming at will over the prairie",
+   "confidence": "Likely"
+  },
+  {
+   "claim": "A John Conrey Jr., farmer, born New York, lived on section 19 of Beverly township in 1872. His kinship to Catharine is not stated.",
+   "title": "A. T. Andreas, Atlas Map of Adams County, Illinois (1872), patrons' list p.34",
+   "date": "1872",
+   "repository": "Internet Archive",
+   "citation": "p.34, Beverly patrons",
+   "url": "https://archive.org/details/dr_text-page-the-subscribers-in-adams-county-illinois-continued-beverly-0015028",
+   "access": "free",
+   "image": "evidence/a-andreas-atlas-1872-p34-beverly-patrons.jpg",
+   "transcript": null,
+   "confidence": "Proven"
   }
  ],
  "richardson": [
@@ -3384,6 +3972,78 @@
    "citation": "tree only",
    "url": null,
    "access": "tree-only",
+   "image": null,
+   "transcript": null,
+   "confidence": "Weak"
+  },
+  {
+   "claim": "James Richardson Sr.'s sketch names his eight children by Charlotte Wood, among them Emma M.: Thomas, James, Mary E., John, Emma M., Charlotte, Phoebe M. and Georgie Ann.",
+   "title": "History of Adams County, Illinois (1879), Beverly directory, p.818",
+   "date": "1879",
+   "repository": "Internet Archive",
+   "citation": "historyofadamsco00murr, p.818 (leaf n1065)",
+   "url": "https://archive.org/details/historyofadamsco00murr/page/n1065",
+   "access": "free",
+   "image": "evidence/a-murray-1879-p818-james-richardson-sr.jpg",
+   "transcript": null,
+   "confidence": "Likely"
+  },
+  {
+   "claim": "James Richardson Sr., born New York City 25 Aug 1803; entered land in Adams Co. spring 1834, went back to New York, returned spring 1835 with wife and four children; married Charlotte Wood 1825 (born England 1804, died 1845); married Elizabeth B. Wood 1846; sec. 22, 200 acres. Self-reported in 1879.",
+   "title": "History of Adams County, Illinois (1879), Beverly directory, p.818",
+   "date": "1879",
+   "repository": "Internet Archive",
+   "citation": "historyofadamsco00murr, p.818 (leaf n1065)",
+   "url": "https://archive.org/details/historyofadamsco00murr/page/n1065",
+   "access": "free",
+   "image": "evidence/a-murray-1879-p818-james-richardson-sr.jpg",
+   "transcript": "the old, constitutional Democrats",
+   "confidence": "Likely"
+  },
+  {
+   "claim": "\"James Richardson, Sr.\" is listed among the settlers of 1835 in the Beverly township chapter (read from the OCR text, after John B. Robertson and James Sykes Jr. in 1834).",
+   "title": "History of Adams County, Illinois (1879), Beverly township, p.503",
+   "date": "1879",
+   "repository": "Internet Archive",
+   "citation": "historyofadamsco00chic OCR text, p.503",
+   "url": "https://archive.org/details/historyofadamsco00chic",
+   "access": "free",
+   "image": null,
+   "transcript": null,
+   "confidence": "Likely"
+  },
+  {
+   "claim": "His son Charles's widow told the 1905 history that James Richardson built the third house in Beverly township in 1835 and that it was still standing and in use. The 1919 history credits the third house to John B. Robertson; the two books disagree.",
+   "title": "Past and Present of the City of Quincy and Adams County (1905), Mrs. Charles W. Richardson sketch, pp.1023-1024",
+   "date": "1905",
+   "repository": "Internet Archive",
+   "citation": "pastpresentofcit00coll, p.1024",
+   "url": "https://archive.org/details/pastpresentofcit00coll",
+   "access": "free",
+   "image": "evidence/d-pastpresent-1905-p1024-charles-w-richardson.jpg",
+   "transcript": null,
+   "confidence": "Likely"
+  },
+  {
+   "claim": "William W. Robertson Sr. of Beverly married Mary E. Richardson: a second Richardson daughter married a Robertson. The sketch does not name W. W.'s father.",
+   "title": "Quincy and Adams County (1919), vol. 2, William W. Robertson sketch, p.1420",
+   "date": "1919",
+   "repository": "Internet Archive",
+   "citation": "quincyadamscount02wilc, p.1420 (leaf n855)",
+   "url": "https://archive.org/details/quincyadamscount02wilc/page/n855",
+   "access": "free",
+   "image": "evidence/a-wilcox-1919-p1420-william-w-robertson.jpg",
+   "transcript": null,
+   "confidence": "Likely"
+  },
+  {
+   "claim": "Find a Grave gives his death at Beverly 6 Sep 1898, burial Woodland Cemetery, Quincy, marriage to Charlotte Wood 30 Jun 1825 in New York, and the nickname \"Uncle Jimmy\". Unsourced; reads like a paraphrased obituary.",
+   "title": "Find a Grave memorial 51459263, James Richardson Sr.",
+   "date": "1898",
+   "repository": "Find a Grave",
+   "citation": "memorial 51459263 (also 51459304 Charlotte, 51459426 Elizabeth B.)",
+   "url": "https://www.findagrave.com/memorial/51459263",
+   "access": "free",
    "image": null,
    "transcript": null,
    "confidence": "Weak"
@@ -3449,6 +4109,78 @@
    "image": "evidence/robertson-nyc-grantee-index-rob-p174-175.jpg",
    "transcript": null,
    "confidence": "Proven"
+  },
+  {
+   "claim": "\"Robertson, Wm. grocer, near air-furnace, Greenwich\" in the 1798 directory.",
+   "title": "Longworth's New York Directory, 1798",
+   "date": "1798",
+   "repository": "Internet Archive",
+   "citation": "longworthsameric1798newy leaf 513",
+   "url": "https://archive.org/details/longworthsameric1798newy/page/n513",
+   "access": "free",
+   "image": "evidence/c-longworth-1798-p513-william-robertson-grocer.jpg",
+   "transcript": "Robertson, Wm. grocer, near air-furnace, Greenwich",
+   "confidence": "Proven"
+  },
+  {
+   "claim": "\"Robertson, William, grocer, Greenwich, corner Harison\" in 1801, matching the grocer who leased a Greenwich Street lot from Frederick Rhinelander in 1803.",
+   "title": "Longworth's New York Directory, 1801",
+   "date": "1801",
+   "repository": "Internet Archive",
+   "citation": "longworthsameric2618long leaf 267",
+   "url": "https://archive.org/details/longworthsameric2618long/page/n267",
+   "access": "free",
+   "image": "evidence/c-longworth-1801-p267-william-robertson-grocer.jpg",
+   "transcript": "Robertson, William, grocer, Greenwich, corner Harison",
+   "confidence": "Proven"
+  },
+  {
+   "claim": "In 1805 a Thomas Robertson, cabinet-maker, lived at 226 Greenwich Street, later William's china store. How he was related is not stated.",
+   "title": "Jones's New-York Mercantile and General Directory, 1805",
+   "date": "1805",
+   "repository": "Internet Archive",
+   "citation": "jonessnewyorkmer00jone leaf 355",
+   "url": "https://archive.org/details/jonessnewyorkmer00jone/page/n355",
+   "access": "free",
+   "image": "evidence/c-jones-1805-p355-thomas-robertson-226-greenwich.jpg",
+   "transcript": "Robertson Thomas, cabinet-maker, 226 Greenwich",
+   "confidence": "Proven"
+  },
+  {
+   "claim": "William Robertson kept a china store at 226 Greenwich Street (\"china store 226 Greenwich\" in 1813; same in 1815 and 1817). OCR shows it from 1808-09 to 1822-23; he was a grocer before, not a grocer throughout.",
+   "title": "Longworth's New York Directory, 1813",
+   "date": "1813",
+   "repository": "Internet Archive",
+   "citation": "longworthsameric3818long leaf 280 (also 1815 leaf 369, 1817 leaf 391; 1808-09 HathiTrust njp.32101066152396)",
+   "url": "https://archive.org/details/longworthsameric3818long/page/n280",
+   "access": "free",
+   "image": "evidence/c-longworth-1813-p280-william-robertson-china-store.jpg",
+   "transcript": null,
+   "confidence": "Proven"
+  },
+  {
+   "claim": "\"Robertson Wm. china st. 226 Greenwich\" in Mercein's 1820 directory, the year of his cross-deeds with John B. Robertson.",
+   "title": "Mercein's City Directory, 1820",
+   "date": "1820",
+   "repository": "Internet Archive",
+   "citation": "merceinscitydire00merc leaf 360",
+   "url": "https://archive.org/details/merceinscitydire00merc/page/n360",
+   "access": "free",
+   "image": "evidence/c-mercein-1820-p360-william-robertson-china-store.jpg",
+   "transcript": null,
+   "confidence": "Proven"
+  },
+  {
+   "claim": "After 1823 William is listed at \"226 Greenwich\" with no trade (perhaps retired), last in 1833-34; he is gone in 1834-35 and 1835-36, the years John B. left for Illinois. No directory puts William and John B. at one address or states a relationship.",
+   "title": "Longworth's New York Directories, 1823-24 to 1835-36",
+   "date": "1833",
+   "repository": "HathiTrust",
+   "citation": "hdl 2027/chi.102186536 seq 485 (1833-34); chi.22677305 (1834-35)",
+   "url": "https://hdl.handle.net/2027/chi.102186536",
+   "access": "free",
+   "image": null,
+   "transcript": null,
+   "confidence": "Likely"
   }
  ],
  "arob": [
@@ -3537,6 +4269,102 @@
    "image": null,
    "transcript": null,
    "confidence": "Weak"
+  },
+  {
+   "claim": "\"Robertson John B clothier 32 Chatham h 73 Henry\": John B. lived at 73 Henry Street, the house of Abraham Conrey, shoemaker. The 1822-23 book has the same entry (OCR), and both list \"Moore & Robertson, clothing st. 32 Chatham\", probably his firm.",
+   "title": "Longworth's New York Directory, 1823-24, p.287",
+   "date": "1823",
+   "repository": "Internet Archive",
+   "citation": "longworthsameric4818long leaf 287; HathiTrust chi.102184055 seq 343, 291",
+   "url": "https://archive.org/details/longworthsameric4818long/page/n287",
+   "access": "free",
+   "image": "evidence/c-longworth-1823-p287-john-b-robertson-clothier.jpg",
+   "transcript": "Robertson John B clothier 32 Chatham h 73 Henry",
+   "confidence": "Proven"
+  },
+  {
+   "claim": "Marriage notice: Abraham Conrey of New York City and Deborah Feris of \"Stonage\" (probably Stanwich, in Greenwich, Conn.) married Sunday 5 June 1796. This proves Deborah's maiden name. Read from a 1917 printed transcription of the newspaper.",
+   "title": "New York Weekly Museum, 18 Jun 1796, in Valentine's Manual 1917-18, p.309",
+   "date": "1796-06-18",
+   "repository": "Internet Archive",
+   "citation": "valentinesma191719182brow leaf 369 (printed p.309)",
+   "url": "https://archive.org/details/valentinesma191719182brow/page/n369",
+   "access": "free",
+   "image": "evidence/c-valentines-manual-1917-p369-conrey-feris-marriage-1796.jpg",
+   "transcript": "Abraham Conrey, of this city, and Deborah Feris, of Stonage, married Sunday the 5th",
+   "confidence": "Proven"
+  },
+  {
+   "claim": "1798 directory: \"Conrey, Abraham, shoemaker, 72 James\" and \"Conrey, William, cartman, 34 Rutger\".",
+   "title": "Longworth's New York Directory, 1798",
+   "date": "1798",
+   "repository": "Internet Archive",
+   "citation": "longworthsameric1798newy leaf 269",
+   "url": "https://archive.org/details/longworthsameric1798newy/page/n269",
+   "access": "free",
+   "image": "evidence/c-longworth-1798-p269-abraham-william-conrey.jpg",
+   "transcript": "Conrey, Abraham, shoemaker, 72 James",
+   "confidence": "Proven"
+  },
+  {
+   "claim": "\"Conrey, Abraham, shoemaker, 54 Henry\" in 1805; from 1808-09 to the mid-1820s he is at 73 Henry Street.",
+   "title": "Jones's New-York Mercantile and General Directory, 1805",
+   "date": "1805",
+   "repository": "Internet Archive",
+   "citation": "jonessnewyorkmer00jone leaf 186",
+   "url": "https://archive.org/details/jonessnewyorkmer00jone/page/n186",
+   "access": "free",
+   "image": "evidence/c-jones-1805-p186-abraham-conrey.jpg",
+   "transcript": null,
+   "confidence": "Proven"
+  },
+  {
+   "claim": "1817: \"Conrey Abraham, shoemaker 73 Henry\"; \"Conrey William, cabinetmaker 73 Henry\" (Abraham's son) at the same house; and \"Conrey widow of William, 36 Oak\", so William Conrey Sr. died between the 1813 and 1817 directories.",
+   "title": "Longworth's New York Directory, 1817",
+   "date": "1817",
+   "repository": "Internet Archive",
+   "citation": "longworthsameric1817newy leaf 189",
+   "url": "https://archive.org/details/longworthsameric1817newy/page/n189",
+   "access": "free",
+   "image": "evidence/c-longworth-1817-p189-conrey-widow-of-william.jpg",
+   "transcript": "Conrey widow of William, 36 Oak",
+   "confidence": "Proven"
+  },
+  {
+   "claim": "Abraham Conrey, shoemaker, at 70 Henry in 1829-30 and 1831-32 and at 58 Henry in 1834-35; not listed in 1835-36. By 1840 an Abraham Conrey headed a household in Genoa, Cayuga Co.",
+   "title": "Longworth's New York Directories, 1829-30, 1831-32, 1834-35",
+   "date": "1834",
+   "repository": "HathiTrust",
+   "citation": "hdl 2027/chi.102184102 seq 161; chi.102184110 seq 201; chi.22677305 seq 177",
+   "url": "https://hdl.handle.net/2027/chi.22677305",
+   "access": "free",
+   "image": null,
+   "transcript": null,
+   "confidence": "Likely"
+  },
+  {
+   "claim": "Deed transcription: Abraham Conrey bought a lot on the south side of Henry Street on 6 Dec 1804 (Liber 211 p.8) and sold it 28 Oct 1836 to Elias Randel for $7,000, Deborah signing by her mark (Liber 371 pp.432-434).",
+   "title": "Tom Gregory, \"CONREY deeds NYC 1780's-1840's (part two)\", RootsWeb forum (2006), from FHL films 888382, 888488",
+   "date": "1836",
+   "repository": "RootsWeb",
+   "citation": "genealogyforum.rootsweb.com, surnames/conery, topic 21",
+   "url": "https://genealogyforum.rootsweb.com/forum/surnames/topics/conery/21/",
+   "access": "free",
+   "image": null,
+   "transcript": null,
+   "confidence": "Likely"
+  },
+  {
+   "claim": "Find a Grave gives Abraham Conrey 25 May 1772 - 5 Sep 1848 and Deborah Conrey 1 Jun 1775 - 19 Nov 1850, Genoa Rural Cemetery, Cayuga Co. NY. Unsourced; the 1850 mortality index gives Deborah born 1778, died Nov 1849.",
+   "title": "Find a Grave memorials 86743885 and 86743886",
+   "date": "1848",
+   "repository": "Find a Grave",
+   "citation": "memorials 86743885 (Abraham), 86743886 (Deborah)",
+   "url": "https://www.findagrave.com/memorial/86743885",
+   "access": "free",
+   "image": null,
+   "transcript": null,
+   "confidence": "Weak"
   }
  ],
  "deborah": [
@@ -3587,6 +4415,78 @@
    "image": null,
    "transcript": null,
    "confidence": "Weak"
+  },
+  {
+   "claim": "Marriage notice: Abraham Conrey of New York City and Deborah Feris of \"Stonage\" (probably Stanwich, in Greenwich, Conn.) married Sunday 5 June 1796. This proves Deborah's maiden name. Read from a 1917 printed transcription of the newspaper.",
+   "title": "New York Weekly Museum, 18 Jun 1796, in Valentine's Manual 1917-18, p.309",
+   "date": "1796-06-18",
+   "repository": "Internet Archive",
+   "citation": "valentinesma191719182brow leaf 369 (printed p.309)",
+   "url": "https://archive.org/details/valentinesma191719182brow/page/n369",
+   "access": "free",
+   "image": "evidence/c-valentines-manual-1917-p369-conrey-feris-marriage-1796.jpg",
+   "transcript": "Abraham Conrey, of this city, and Deborah Feris, of Stonage, married Sunday the 5th",
+   "confidence": "Proven"
+  },
+  {
+   "claim": "Deed transcription: Abraham Conrey bought a lot on the south side of Henry Street on 6 Dec 1804 (Liber 211 p.8) and sold it 28 Oct 1836 to Elias Randel for $7,000, Deborah signing by her mark (Liber 371 pp.432-434).",
+   "title": "Tom Gregory, \"CONREY deeds NYC 1780's-1840's (part two)\", RootsWeb forum (2006), from FHL films 888382, 888488",
+   "date": "1836",
+   "repository": "RootsWeb",
+   "citation": "genealogyforum.rootsweb.com, surnames/conery, topic 21",
+   "url": "https://genealogyforum.rootsweb.com/forum/surnames/topics/conery/21/",
+   "access": "free",
+   "image": null,
+   "transcript": null,
+   "confidence": "Likely"
+  },
+  {
+   "claim": "Find a Grave gives Abraham Conrey 25 May 1772 - 5 Sep 1848 and Deborah Conrey 1 Jun 1775 - 19 Nov 1850, Genoa Rural Cemetery, Cayuga Co. NY. Unsourced; the 1850 mortality index gives Deborah born 1778, died Nov 1849.",
+   "title": "Find a Grave memorials 86743885 and 86743886",
+   "date": "1848",
+   "repository": "Find a Grave",
+   "citation": "memorials 86743885 (Abraham), 86743886 (Deborah)",
+   "url": "https://www.findagrave.com/memorial/86743885",
+   "access": "free",
+   "image": null,
+   "transcript": null,
+   "confidence": "Weak"
+  },
+  {
+   "claim": "Mead lists, among the children of Nathaniel Ferris of Stanwich (1702-1764) and Kezia, a son James who died before 1807, and a son Ahasuerus who \"removed to Cayuga County, N. Y.\", where Abraham and Deborah Conrey later lived. The Cayuga link is inference.",
+   "title": "Mead, Ye Historie of ye Town of Greenwich (1911), p.542",
+   "date": "1911",
+   "repository": "Internet Archive",
+   "citation": "yehistorieofyeto00mead_0 leaf 632",
+   "url": "https://archive.org/details/yehistorieofyeto00mead_0/page/n632",
+   "access": "free",
+   "image": "evidence/c-mead-greenwich-1911-p542-nathaniel-ferris-of-stanwich.jpg",
+   "transcript": "James, b. , d. before 1807",
+   "confidence": "Likely"
+  },
+  {
+   "claim": "An unsigned typed slip pasted into a library copy of Mead, keyed to p.542, lists James Ferris's children ending with Betsy (m. Abraham Merritt) and \"Deborah, b. m. Abraham Conn.(?)\". The question mark is the compiler's; this is the only direct statement that Deborah was James's daughter.",
+   "title": "Typed insert in Mead, Ye Historie of ye Town of Greenwich (1911), keyed to p.542",
+   "date": "1911",
+   "repository": "Internet Archive",
+   "citation": "yehistorieofyeto00mead_0 leaf 634",
+   "url": "https://archive.org/details/yehistorieofyeto00mead_0/page/n634",
+   "access": "free",
+   "image": "evidence/c-mead-greenwich-1911-insert-p542-james-ferris-dau-deborah-m-abraham-conn.jpg",
+   "transcript": "Deborah, b. m. Abraham Conn.(?)",
+   "confidence": "Weak"
+  },
+  {
+   "claim": "\"Miss Elizabeth Ferris, of Stanwich, Conn.\" married Abram Merrill of New York City in 1799. This matches the slip's \"Betsy, m. Abraham Merritt\" and supports reading Deborah's \"Stonage\" as Stanwich.",
+   "title": "New York Weekly Museum, 2 Feb 1799, in Valentine's Manual 1921",
+   "date": "1799-02-02",
+   "repository": "Internet Archive",
+   "citation": "valentinesmanua1921brow leaf 456",
+   "url": "https://archive.org/details/valentinesmanua1921brow/page/n456",
+   "access": "free",
+   "image": "evidence/c-valentines-manual-1921-p456-elizabeth-ferris-of-stanwich-m-abram-merrill-1799.jpg",
+   "transcript": "Miss Elizabeth Ferris, of Stanwich, Conn.",
+   "confidence": "Likely"
   }
  ],
  "wconrey": [
@@ -3625,6 +4525,102 @@
    "image": null,
    "transcript": null,
    "confidence": "Likely"
+  },
+  {
+   "claim": "1798 directory: \"Conrey, Abraham, shoemaker, 72 James\" and \"Conrey, William, cartman, 34 Rutger\".",
+   "title": "Longworth's New York Directory, 1798",
+   "date": "1798",
+   "repository": "Internet Archive",
+   "citation": "longworthsameric1798newy leaf 269",
+   "url": "https://archive.org/details/longworthsameric1798newy/page/n269",
+   "access": "free",
+   "image": "evidence/c-longworth-1798-p269-abraham-william-conrey.jpg",
+   "transcript": "Conrey, Abraham, shoemaker, 72 James",
+   "confidence": "Proven"
+  },
+  {
+   "claim": "1817: \"Conrey Abraham, shoemaker 73 Henry\"; \"Conrey William, cabinetmaker 73 Henry\" (Abraham's son) at the same house; and \"Conrey widow of William, 36 Oak\", so William Conrey Sr. died between the 1813 and 1817 directories.",
+   "title": "Longworth's New York Directory, 1817",
+   "date": "1817",
+   "repository": "Internet Archive",
+   "citation": "longworthsameric1817newy leaf 189",
+   "url": "https://archive.org/details/longworthsameric1817newy/page/n189",
+   "access": "free",
+   "image": "evidence/c-longworth-1817-p189-conrey-widow-of-william.jpg",
+   "transcript": "Conrey widow of William, 36 Oak",
+   "confidence": "Proven"
+  },
+  {
+   "claim": "\"Conroy, William, cartman, 36 Rutger\" in 1801. Rutgers Street was the old name of Oak Street, where he is listed from 1805.",
+   "title": "Longworth's New York Directory, 1801",
+   "date": "1801",
+   "repository": "Internet Archive",
+   "citation": "longworthsameric2618long leaf 147",
+   "url": "https://archive.org/details/longworthsameric2618long/page/n147",
+   "access": "free",
+   "image": "evidence/c-longworth-1801-p147-william-conroy-cartman.jpg",
+   "transcript": "Conroy, William, cartman, 36 Rutger",
+   "confidence": "Proven"
+  },
+  {
+   "claim": "\"Conrey, William, 36 Oak\" in the 1805 directory.",
+   "title": "Jones's New-York Mercantile and General Directory, 1805",
+   "date": "1805",
+   "repository": "Internet Archive",
+   "citation": "jonessnewyorkmer00jone leaf 192",
+   "url": "https://archive.org/details/jonessnewyorkmer00jone/page/n192",
+   "access": "free",
+   "image": "evidence/c-jones-1805-p192-william-conrey.jpg",
+   "transcript": null,
+   "confidence": "Proven"
+  },
+  {
+   "claim": "Two daughters of William Conrey married: William Wells and \"Damaris Conrey, daughter of William Conrey\" (notice of 21 Dec 1793).",
+   "title": "New York Weekly Museum, 21 Dec 1793, in Valentine's Manual 1916-17",
+   "date": "1793-12-21",
+   "repository": "Internet Archive",
+   "citation": "valentinesmanua191617brow leaf 439",
+   "url": "https://archive.org/details/valentinesmanua191617brow/page/n439",
+   "access": "free",
+   "image": "evidence/c-valentines-manual-1916-p439-damaris-conrey-dau-of-william-1793.jpg",
+   "transcript": "Damaris Conrey, daughter of William Conrey",
+   "confidence": "Proven"
+  },
+  {
+   "claim": "Samuel Allen and \"Catharine Conrey, daughter of William Conry\" married (notice of 25 Jul 1795).",
+   "title": "New York Weekly Museum, 25 Jul 1795, in Valentine's Manual 1916-17",
+   "date": "1795-07-25",
+   "repository": "Internet Archive",
+   "citation": "valentinesmanua191617brow leaf 450",
+   "url": "https://archive.org/details/valentinesmanua191617brow/page/n450",
+   "access": "free",
+   "image": "evidence/c-valentines-manual-1916-p450-catharine-conrey-dau-of-william-1795.jpg",
+   "transcript": "Catharine Conrey, daughter of William Conry",
+   "confidence": "Proven"
+  },
+  {
+   "claim": "Deed transcription: William Conrey bought his Oak Street (formerly Rutgers Street) house on 16 Jun 1770 from Abijah Abbot's executors, before the Revolution; his widow's dower is mentioned in 1819.",
+   "title": "Tom Gregory, \"CONREY deeds NYC 1780's-1840's (part two)\", RootsWeb forum (2006)",
+   "date": "1770",
+   "repository": "RootsWeb",
+   "citation": "genealogyforum.rootsweb.com, surnames/conery, topic 21",
+   "url": "https://genealogyforum.rootsweb.com/forum/surnames/topics/conery/21/",
+   "access": "free",
+   "image": null,
+   "transcript": null,
+   "confidence": "Likely"
+  },
+  {
+   "claim": "Find a Grave gives William Conrey died 22 Apr 1817 in Manhattan, birth calculated 8 Sep 1732, born Middletown NJ, wife Mary (m. 1767), First Baptist Cemetery, Bowery. Unsourced.",
+   "title": "Find a Grave memorial 125232392",
+   "date": "1817",
+   "repository": "Find a Grave",
+   "citation": "memorial 125232392",
+   "url": "https://www.findagrave.com/memorial/125232392",
+   "access": "free",
+   "image": null,
+   "transcript": null,
+   "confidence": "Weak"
   }
  ],
  "isaach": [
@@ -4355,6 +5351,68 @@
    "image": null,
    "transcript": null,
    "confidence": "Weak"
+  }
+ ],
+ "jferris": [
+  {
+   "claim": "Mead lists, among the children of Nathaniel Ferris of Stanwich (1702-1764) and Kezia, a son James who died before 1807, and a son Ahasuerus who \"removed to Cayuga County, N. Y.\", where Abraham and Deborah Conrey later lived. The Cayuga link is inference.",
+   "title": "Mead, Ye Historie of ye Town of Greenwich (1911), p.542",
+   "date": "1911",
+   "repository": "Internet Archive",
+   "citation": "yehistorieofyeto00mead_0 leaf 632",
+   "url": "https://archive.org/details/yehistorieofyeto00mead_0/page/n632",
+   "access": "free",
+   "image": "evidence/c-mead-greenwich-1911-p542-nathaniel-ferris-of-stanwich.jpg",
+   "transcript": "James, b. , d. before 1807",
+   "confidence": "Likely"
+  },
+  {
+   "claim": "An unsigned typed slip pasted into a library copy of Mead, keyed to p.542, lists James Ferris's children ending with Betsy (m. Abraham Merritt) and \"Deborah, b. m. Abraham Conn.(?)\". The question mark is the compiler's; this is the only direct statement that Deborah was James's daughter.",
+   "title": "Typed insert in Mead, Ye Historie of ye Town of Greenwich (1911), keyed to p.542",
+   "date": "1911",
+   "repository": "Internet Archive",
+   "citation": "yehistorieofyeto00mead_0 leaf 634",
+   "url": "https://archive.org/details/yehistorieofyeto00mead_0/page/n634",
+   "access": "free",
+   "image": "evidence/c-mead-greenwich-1911-insert-p542-james-ferris-dau-deborah-m-abraham-conn.jpg",
+   "transcript": "Deborah, b. m. Abraham Conn.(?)",
+   "confidence": "Weak"
+  },
+  {
+   "claim": "\"Miss Elizabeth Ferris, of Stanwich, Conn.\" married Abram Merrill of New York City in 1799. This matches the slip's \"Betsy, m. Abraham Merritt\" and supports reading Deborah's \"Stonage\" as Stanwich.",
+   "title": "New York Weekly Museum, 2 Feb 1799, in Valentine's Manual 1921",
+   "date": "1799-02-02",
+   "repository": "Internet Archive",
+   "citation": "valentinesmanua1921brow leaf 456",
+   "url": "https://archive.org/details/valentinesmanua1921brow/page/n456",
+   "access": "free",
+   "image": "evidence/c-valentines-manual-1921-p456-elizabeth-ferris-of-stanwich-m-abram-merrill-1799.jpg",
+   "transcript": "Miss Elizabeth Ferris, of Stanwich, Conn.",
+   "confidence": "Likely"
+  },
+  {
+   "claim": "A James Ferris, private, 3d Company (Capt. Thomas Hobby, Greenwich), 5th Connecticut Regiment (Col. David Waterbury): enlisted 5 May 1775, discharged 29 Oct 1775. Service documented; that this is Deborah's father is not proven, since Greenwich had more than one James Ferris.",
+   "title": "Record of Service of Connecticut Men in the War of the Revolution (1889), p.66",
+   "date": "1775",
+   "repository": "Internet Archive",
+   "citation": "recordofserviceo00conn leaf 90 (regiment heading leaf 88)",
+   "url": "https://archive.org/details/recordofserviceo00conn/page/n90",
+   "access": "free",
+   "image": "evidence/c-ct-record-of-service-1889-p66-james-ferris-hobby-co-1775.jpg",
+   "transcript": null,
+   "confidence": "Proven"
+  },
+  {
+   "claim": "\"James Ferris, Serjt.\", Capt. Charles Smith's militia company, marched 18 Dec 1776, discharged 11 Jan 1777. The same company lists Sgt. Nathaniel Ferris and Sgt. Jeremiah Chapman, the names Mead gives for James's brother and brother-in-law, which favours (does not prove) the identification.",
+   "title": "Record of Service of Connecticut Men in the War of the Revolution (1889), p.489",
+   "date": "1776",
+   "repository": "Internet Archive",
+   "citation": "recordofserviceo00conn leaf 513; regiment heading not read",
+   "url": "https://archive.org/details/recordofserviceo00conn/page/n513",
+   "access": "free",
+   "image": "evidence/c-ct-record-of-service-1889-p489-james-ferris-serjt-1776.jpg",
+   "transcript": "James Ferris, Serjt.",
+   "confidence": "Proven"
   }
  ]
 }

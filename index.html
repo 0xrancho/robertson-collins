@@ -55,7 +55,7 @@ th,td{padding:8px 10px;border-bottom:1px solid var(--rule);vertical-align:top}th
 <header class="band">
 <h1>The Robertson Family Heritage Archive</h1>
 <p class="lede">Most of what is here began with one book. In 1895 Ira C. Bridges (1825–1912) sat down "to leave a Record of my life" and wrote it out by hand. His parents came from Tennessee in a two-wheel ox cart. He was born in a log house in Morgan County, Illinois. He lived through the deep snow of 1831–32, the Black Hawk War and the falling of the stars on 13 November 1833. His grandfather James Vance helped lay out Macomb and named the county. And he recorded the great-uncle who "Surved in the Revolutionary ware." He kept a diary through the last day of 1898. His 253 pages named the people, places and stories that every record search since has followed. He mentions a second book, which is still out there somewhere.</p>
-<p class="lede">This archive follows every line up from Freeman Robertson (1909–1989): the Bridges and Vance families through Ira, Lydia Hiatt's Quaker family, and the Robertson, Predmore and Garoutte families on Floyd's side, back as far as the records go. Along the way the records turned up a few surprises, among them a Wake County militiaman of 1776 who lost his rifle "in making his Escape from the Tories".</p>
+<p class="lede">This archive follows every line up from Freeman Robertson (1909–1989): the Bridges and Vance families through Ira, Lydia Hiatt's Quaker family, and the Robertson, Predmore, Garoutte, Conrey and Ferris families on Floyd's side, back as far as the records go. Along the way the records turned up a few surprises, among them a Wake County militiaman of 1776 who lost his rifle "in making his Escape from the Tories".</p>
 </header>
 
 <section class="band" id="explore" style="max-width:none;padding-top:8px">
@@ -98,6 +98,7 @@ th,td{padding:8px 10px;border-bottom:1px solid var(--rule);vertical-align:top}th
 .ev img{display:block;width:100%;max-height:340px;object-fit:cover;object-position:top;border-radius:6px;margin-top:8px;border:1px solid var(--rule);background:var(--card)}
 .chip{display:inline-block;font-size:12px;font-weight:700;border-radius:999px;padding:2px 9px;color:#fff;margin-right:6px}
 .chip.Proven{background:#18805a}.chip.Likely{background:#2160b0}.chip.Weak{background:#9a6a00}
+.story p{font:17px/1.65 "Libre Caslon Text",Georgia,serif;margin:14px 0}.stbtn{background:var(--ink);color:var(--bg);margin-right:6px}
 .evscrim{position:fixed;inset:0;background:rgb(0 0 0/.35);opacity:0;pointer-events:none;transition:opacity .3s;z-index:49}
 .evscrim.open{opacity:1;pointer-events:auto}
 @media (prefers-reduced-motion:reduce){.evdrawer,.evscrim{transition:none}}
@@ -112,7 +113,7 @@ th,td{padding:8px 10px;border-bottom:1px solid var(--rule);vertical-align:top}th
 <script>
 {
 // id, first, last, gender, dates, status, records[], parents[], spouses[], route
-const ROUTE={A:'#2160b0',B:'#7a3fa6',C:'#18805a',D:'#b5541c',E:'#a8326e'};
+const ROUTE={A:'#2160b0',B:'#7a3fa6',C:'#18805a',D:'#b5541c',E:'#a8326e',F:'#0f7c8c'};
 const people=[
  ['richard','Richard','Bridgers','M','b. ? · d. ?','Likely Thomas\'s father',['Granville NC tax list, 1759','Johnston/Wake deeds 1765; gifts to Thomas and James 1768–69'],[],[]],
  ['thomas','Thomas','Bridges','M','b. by 1743 · d. by 1790, Wilkes Co. GA','Route D — Wake militia 1776',['Wake Regiment, Feb 1776: rifle lost "in making his Escape from the Tories" (NC Army Accounts)','Supplied a gun 1779 and corn 1780 to the army','Wilkes Co. GA estate 1790; settled 1800, heirs unnamed','Link to Richard: Likely · link to Shadrack: Weak'],['richard'],['susannah'],'D'],
@@ -146,24 +147,25 @@ const people=[
  ['muriel','Muriel E.','Frazier','F','b. 25 Mar 1914 · d. 2 Jul 2015','Freeman\'s wife',['Her obituaries, 2015'],[],['freeman']],
  ['willis','Willis Grant','Robertson','M','b. 1867 · d. 1907','',['Marriage register 1886, Pittsfield (father James)','1870, 1880, 1900 census'],['jamesc','emma'],['julia']],
  ['julia','Julia A.','Predmore','F','b. ? · d. ?','',['Marriage register 1886 (parents named)'],['joseph','garoutte'],['willis']],
- ['jamesc','James C.','Robertson','M','b. c.1827 NY · d. 1913 NE?','',['Census 1850–1910 ("James C.", not "K.")','Son of John B.: Likely'],['johnb','cath'],['emma']],
- ['emma','Emma Matilda','Richardson','F','b. ? · d. ?','',['Maiden name, marriage register 1886'],['richardson'],['jamesc']],
- ['joseph','Joseph','Predmore','M','b. c.1827 New Jersey','Julia\'s father — proven',['Marriage register 1886; 1870 and 1880 census (Julia, daughter)','Son of Ephraim: Likely (1850 Clermont Co. OH household)'],['ephraim','marybrown'],['garoutte']],
- ['garoutte','Sarah Ann','Garoutte','F','b. 1829 New Jersey','Julia\'s mother — proven',['1870, 1880 census (Julia, daughter)','Grandfather Michael\'s estate, Clinton Co. OH: receipt 22 Feb 1856 signed by Joseph and Sarah Ann Predmore','Daughter of John Wesley Garoutte: Likely (strong)'],['jwgaroutte'],['joseph']],
- ['ephraim','Ephraim','Predmore','M','b. 1786 · d. 1859','Likely Joseph\'s father',['1850 census, Clermont Co. OH (Joseph, 23, in household)'],['benpredmore'],['marybrown']],
- ['marybrown','Mary','Brown','F','b. ? · d. ?','Ephraim\'s wife (trees)',['Family trees'],[],['ephraim']],
- ['benpredmore','Benjamin','Predmore','M','b. 1752 · d. 1822, Waretown NJ','Weak: trees only',['Not in Stryker\'s NJ register (only Daniel, John, William Pridmore)'],[],[]],
+ ['jamesc','James C.','Robertson','M','b. Oct 1828/29 New York City · d. Apr 1913 near Quincy IL','Farmer, Beverly section 20',['Census 1850–1910 ("James C.", not "K.")','1872 atlas: born New York City, came to Adams Co. 1835','Died at home near Quincy; buried Louisville NE (Plattsmouth Journal, 7 Apr 1913)','Son of John B.: Likely (stronger)'],['johnb','cath'],['emma']],
+ ['emma','Emma Matilda','Richardson','F','b. 10 Apr 1836 IL · d. Apr 1907 Louisville NE','',['Maiden name, marriage register 1886','Daughter of James Richardson Sr. (1905 county history)','Died visiting her daughters; Glendale Cemetery, Louisville NE (Plattsmouth Journal, 25 Apr 1907)'],['richardson'],['jamesc']],
+ ['joseph','Joseph','Predmore','M','b. c.1827 New Jersey · d. 20 Nov 1898','Julia\'s father — proven',['Marriage register 1886; 1870 and 1880 census (Julia, daughter)','Son of Ephraim: Likely (1850 Clermont Co. OH household)'],['ephraim','marybrown'],['garoutte']],
+ ['garoutte','Sarah Ann','Garoutte','F','b. 1829 New Jersey · d. 1915','Julia\'s mother — proven',['1870, 1880 census (Julia, daughter)','Grandfather Michael\'s estate, Clinton Co. OH: receipt 22 Feb 1856 signed by Joseph and Sarah Ann Predmore','Daughter of John Wesley Garoutte: Likely (strong)'],['jwgaroutte'],['joseph']],
+ ['ephraim','Ephraim','Predmore','M','b. 1786 NJ · d. 1859','Likely Joseph\'s father',['1850 census, Clermont Co. OH (Joseph, 23, in household)','Taxpayer, Jackson twp, Clermont Co. OH, 1837','Named with Jeremiah Predmore in a Freehold NJ deed, 1826'],['benpredmore'],['marybrown']],
+ ['marybrown','Mary','Brown','F','b. c.1791 NJ','Ephraim\'s wife (trees)',['1850 census (Mary, 59, NJ)','Maiden name Brown: trees only'],[],['ephraim']],
+ ['benpredmore','Benjamin','Predmore','M','fl. 1776–1812, Waretown NJ','Weak: Ephraim\'s father per trees',['A Benjamin Predmore bought Burlington Co. land, May 1776 (Salter 1890); son Benjamin of Waretown','Benjamin and wife Azuba sold land 1812','No Revolutionary service found under any spelling (Stryker 1872)'],[],[]],
  ['jwgaroutte','John Wesley','Garoutte','M','d. before 1853','Sarah Ann\'s father',['"Children of my son John Wesley Garouth deceased" (father\'s will, 1853)'],['michaeljr'],[]],
- ['michaeljr','Michael','Garoutte Jr.','M','b. 1784 · d. 1853, Clinton Co. OH','Proven: father of John Wesley',['Will 1853, Clinton Co. OH (Will Record pp. 54–55)','Son of Michael Sr.: Likely (single immigrant family)'],['michaelsr'],[]],
- ['michaelsr','Michael Antoine','Garoutte Sr.','M','b. 1750 · d. 1829, Pleasant Mills NJ','Route E — claimed Revolutionary sea service',['Claimed service as lieutenant, brig Enterprise and sloop Race Horse','Pension claim rejected 3 Jul 1822, "not on the Continental establishment" (NARA Rej. 3931)','DAR A044121 and SAR P-164321, both marked "no proof of service"'],[],[],'E'],
- ['johnb','John B.','Robertson','M','b. 10 Jun 1790 NY · d. 24 Sep 1882, Beverly IL','',['Census 1850–80; Adams Co. history 1879','To Adams Co. 1834; postmaster 1837','"Barnett" middle name: trees only'],['wrob','arob'],['cath']],
- ['cath','Catharine','Conrey','F','b. ? (mother b. CT)','',['Daughter\'s death certificate, 1911','"Wife Catharine" in NYC deeds, 1820'],['abraham','deborah'],['johnb']],
- ['richardson','James','Richardson Sr.','M','b. ? · d. ?','',['Beverly pioneer, 1835; wife born in England'],[],[]],
- ['wrob','William','Robertson','M','b. ? · d. ?','Father of John B.? (Weak)',['Grocer, 226 Greenwich St, NYC','Deeds with John B., 8 Feb 1820'],[],['arob']],
+ ['michaeljr','Michael','Garoutte Jr.','M','b. 1784 · d. 1853, Clinton Co. OH','Proven: father of John Wesley',['Will 1853, Clinton Co. OH (Will Record pp. 54–55)','Son of Michael Sr. and Sophia Smith: Likely (1985 family history, not yet read in full)'],['michaelsr'],[]],
+ ['michaelsr','Michael Antoine','Garoutte Sr.','M','b. 1750 · d. 1829, Pleasant Mills NJ','Route E — claimed Revolutionary sea service',['Claimed service as lieutenant, brig Enterprise and sloop Race Horse; pension refused 1822','Enterprise very likely Rufus Gardner\'s NJ privateer brig Enterprize (1779–80), whose prizes were sold at Pleasant Mills','Missing proof: a crew or prize-share list naming him (NJ State Archives)'],[],[],'E'],
+ ['johnb','John B.','Robertson','M','b. 10 Jun 1790 NY · d. 24 Sep 1882, Beverly IL','Postmaster of Beverly 40 years',['m. Catharine Conrey 1815; 11 children (1879 history)','NYC: shoemaker, clothier on Chatham St, cartman (directories 1821–33)','To Adams Co. 1834 by Erie Canal; third house in the township; postmaster from 1837','"Barnett" middle name: trees only'],['wrob','arob'],['cath']],
+ ['cath','Catharine','Conrey','F','b. c.1798 NY · d. 26 Mar 1885','',['m. John B. Robertson 1815 (1879 history)','Daughter\'s death certificate, 1911 (maiden name Conrey)','John B. lived in Abraham Conrey\'s house, 73 Henry St, 1822–25'],['abraham','deborah'],['johnb']],
+ ['richardson','James','Richardson Sr.','M','b. 25 Aug 1803 NYC','Beverly pioneer, 1835',['1879 county history: b. NYC; m. Charlotte Wood (b. England) 1825','Parents not yet found'],[],[]],
+ ['wrob','William','Robertson','M','fl. 1798–1834, New York City','Father of John B.? (Weak–Likely)',['Grocer on Greenwich St 1798–1801; china store, 226 Greenwich, 1808–22','Gone from the directories by 1834','Deeds with John B., 8 Feb 1820'],[],['arob']],
  ['arob','Ann','Robertson','F','b. ? · d. ?','',['Wife of William (deeds, 1820)'],[],['wrob']],
- ['abraham','Abraham','Conrey','M','b. ? · d. ?','NYC shoemaker; Likely Catharine\'s father',['NYC deed 5 May 1819 with wife Deborah','"one of the children and heirs at law of William Conrey" (Liber 137, 1819)'],['wconrey'],['deborah']],
- ['deborah','Deborah','(Ferris?)','F','b. c.1778 Connecticut','Catharine\'s mother (Likely)',['Deed 1819; 1850 mortality schedule (index)','Maiden name Ferris: trees only'],[],['abraham']],
- ['wconrey','William','Conrey','M','d. before May 1819, New York City','Proven: Abraham\'s father',['Seven heirs named in 1819 deeds','No Revolutionary service found yet'],[],[]],
+ ['abraham','Abraham','Conrey','M','fl. 1796–1840, NYC and Genoa NY','NYC shoemaker; Likely Catharine\'s father',['m. Deborah Ferris 5 Jun 1796 (NY Weekly Museum)','"one of the children and heirs at law of William Conrey" (Liber 137, 1819)','John B. Robertson lived at his house, 1822–25'],['wconrey'],['deborah']],
+ ['deborah','Deborah','Ferris','F','b. 1778 Connecticut · d. Nov 1849, Cayuga Co. NY','Catharine\'s mother (Likely)',['"Abraham Conrey, of this city, and Deborah Feris, of Stonage" married 5 Jun 1796','Daughter of James Ferris of Greenwich CT: Weak–Likely'],['jferris'],['abraham']],
+ ['jferris','James','Ferris','M','d. before 1807, Greenwich CT','Route F — Revolutionary service on record',['A James Ferris: private, 5th CT Regt (Capt. Hobby\'s Greenwich co.), May–Oct 1775','Sergeant, Capt. Charles Smith\'s militia co., Dec 1776–Jan 1777','Father of Deborah: Weak–Likely (unsigned slip in Mead\'s History of Greenwich, 1911)'],[],[],'F'],
+ ['wconrey','William','Conrey','M','d. 1813–1817, New York City','Proven: Abraham\'s father',['Cartman, Rutgers / Oak St, from 1798','"Widow of William" in the 1817 directory','No Revolutionary service found'],[],[]],
  ['isaach','Isaac','Hiatt','M','b. 4 Sep 1801 NC · d. c.1846–50 IL','Lydia\'s father (Likely)',['Siblings\' death records; Stokes NC 1835; Schuyler IL 1840'],['enos','lsullen'],['sarahm']],
  ['sarahm','Sarah','Manlove','F','b. c.1806 NC · d. 18 Feb 1892','Lydia\'s mother (Likely, strong)',['1850 census: Lydia in her household','Died at Ira\'s house (diary)'],['wmanlove','nancy'],['isaach']],
  ['lewis','Lewis','Hiatt','M','d. 3 Jun 1895','Lydia\'s brother (Likely)',['"L. S. Hiatt Died today" (Ira\'s diary)'],['isaach','sarahm'],[]],
@@ -187,13 +189,19 @@ function show(id){const o=byId[id]; if(!o)return; const d=o.data;
  info.innerHTML=`${d.route?`<span class="tag" style="background:${ROUTE[d.route]}">Route ${esc(d.route)}</span>`:''}<h3>${esc(d["first name"]+' '+d["last name"])}</h3>`+
   `<p class="d">${esc(d.dates||'Dates unknown')}</p>${d.status?`<p>${esc(d.status)}</p>`:''}`+
   (ps?`<p><b>Parents:</b> ${esc(ps)}</p>`:'')+`<p style="margin-bottom:0"><b>Records</b></p><ul>${d.rec.map(r=>`<li>${esc(r)}</li>`).join('')}</ul>`+
-  `<button class="evbtn" type="button" id="evopen">Evidence${EV[id]?` (${EV[id].length})`:''} →</button>`;
- current=id; document.getElementById('evopen').addEventListener('click',()=>openEv(id));
- if(drawer.classList.contains('open')) renderEv(id);}
-let EV={}, current='freeman';
+  (ST[id]?`<button class="evbtn stbtn" type="button" id="stopen">Read the story →</button> `:'')+`<button class="evbtn" type="button" id="evopen">Evidence${EV[id]?` (${EV[id].length})`:''} →</button>`;
+ current=id; document.getElementById('evopen').addEventListener('click',()=>openEv(id)); if(ST[id]) document.getElementById('stopen').addEventListener('click',()=>openStory(id));
+ if(drawer.classList.contains('open')) (mode==='story'&&ST[id]?renderStory(id):renderEv(id));}
+let EV={}, ST={}, mode='ev', current='freeman';
 const drawer=document.getElementById('evdrawer'), scrim=document.getElementById('evscrim'), evbody=document.getElementById('evbody');
 const ACC={free:'Open to anyone',login:'Needs a free FamilySearch (or archive) account to view online. A saved copy is shown below.',offline:'Not online. Held at the archive named above.','tree-only':'Comes from family trees only. No record found yet.'};
-function renderEv(id){const o=byId[id]; const list=(EV[id]||[]).slice().sort((a,b)=>String(a.date||'9999').localeCompare(String(b.date||'9999')));
+function renderStory(id){const o=byId[id], t=ST[id]; mode='story';
+ document.getElementById('evtitle').textContent=t.title||('The story of '+o.data["first name"]+' '+o.data["last name"]);
+ document.getElementById('evsub').textContent='Told from the records. Every sentence traces to a source; open Evidence to see them.';
+ evbody.innerHTML=`<div class="story">${t.paras.map(x=>`<p>${esc(x)}</p>`).join('')}</div>`+(t.sources&&t.sources.length?`<p class="cite" style="margin-top:18px"><b>Sources:</b> ${t.sources.map(esc).join(' · ')}</p>`:'')+`<button class="evbtn" type="button" id="st2ev">Evidence${EV[id]?` (${EV[id].length})`:''} →</button>`;
+ document.getElementById('st2ev').addEventListener('click',()=>{renderEv(id); evbody.scrollTop=0;});}
+function openStory(id){lastFocus=document.activeElement; renderStory(id); drawer.classList.add('open'); scrim.classList.add('open'); drawer.setAttribute('aria-hidden','false'); evbody.scrollTop=0; document.getElementById('evx').focus();}
+function renderEv(id){mode='ev';const o=byId[id]; const list=(EV[id]||[]).slice().sort((a,b)=>String(a.date||'9999').localeCompare(String(b.date||'9999')));
  document.getElementById('evtitle').textContent='Evidence: '+o.data["first name"]+' '+o.data["last name"];
  document.getElementById('evsub').textContent=list.length?list.length+' record'+(list.length>1?'s':'')+', oldest first. Each says how sure we are and where the original is.':'';
  evbody.innerHTML=list.length?list.map(e=>`<article class="ev">${e.confidence?`<span class="chip ${esc(e.confidence)}">${esc(e.confidence)}</span>`:''}<h3>${esc(e.title)}</h3>`+
@@ -209,10 +217,11 @@ function closeEv(){drawer.classList.remove('open'); scrim.classList.remove('open
 document.getElementById('evx').addEventListener('click',closeEv); scrim.addEventListener('click',closeEv);
 document.addEventListener('keydown',e=>{if(e.key==='Escape'&&drawer.classList.contains('open'))closeEv();});
 fetch('evidence.json').then(r=>r.ok?r.json():{}).then(j=>{EV=j||{}; show(current);}).catch(()=>{});
+fetch('stories.json').then(r=>r.ok?r.json():{}).then(j=>{ST=j||{}; show(current);}).catch(()=>{});
 const jump=document.getElementById('xjump');
 let chart=null;
 function focus(id){ if(!chart)return; chart.updateMainId(id); chart.updateTree({}); show(id); }
-[['freeman','Freeman'],['ira','Ira'],['thomas','Thomas (route D)'],['benjamin','Benjamin (A)'],['allen','Allen (C)'],['samuel','Samuel Vance (B)'],['johnb','John B. Robertson'],['michaelsr','Garoutte (E)'],['lydia','Lydia Hiatt']].forEach(([id,label])=>{
+[['freeman','Freeman'],['ira','Ira'],['thomas','Thomas (route D)'],['benjamin','Benjamin (A)'],['allen','Allen (C)'],['samuel','Samuel Vance (B)'],['johnb','John B. Robertson'],['michaelsr','Garoutte (E)'],['jferris','James Ferris (F)'],['lydia','Lydia Hiatt']].forEach(([id,label])=>{
  const b=document.createElement('button'); b.type='button'; b.textContent=label; b.addEventListener('click',()=>focus(id)); jump.appendChild(b);});
 try{
  if(!window.f3||!window.d3) throw new Error('libraries not loaded');
@@ -246,7 +255,7 @@ try{
 
 
 <footer class="band" style="padding-top:0">
-<p class="lede" style="font-size:14px"><b>How sure we are:</b> <b>Proven</b> means an original record shows it. <b>Likely</b> means the records point that way with nothing against it. <b>Weak</b> means only a family tree or a guess. Open any person's <b>Evidence</b> to see the records. Updated 29 Nov 2026.</p>
+<p class="lede" style="font-size:14px"><b>How sure we are:</b> <b>Proven</b> means an original record shows it. <b>Likely</b> means the records point that way with nothing against it. <b>Weak</b> means only a family tree or a guess. Open any person's <b>Evidence</b> to see the records. Updated 8 Dec 2026.</p>
 </footer>
 
 
