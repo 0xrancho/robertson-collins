@@ -2691,6 +2691,30 @@
    "image": "evidence/a-plattsmouthjournal-1907-p1-emma-robertson-death-crop.jpg",
    "transcript": "the old lady was taken down with a complication of diseases",
    "confidence": "Proven"
+  },
+  {
+   "claim": "Died on Wednesday [2 Apr] 1913 at the Fowler home of his son Homer; buried in Nebraska. A newspaper transcription; the original was not seen. Refines \"at his home near Quincy\".",
+   "title": "Quincy Daily Herald, 3 Apr 1913, transcribed on Find a Grave memorial 12957089",
+   "date": "3 Apr 1913",
+   "repository": "Find a Grave",
+   "citation": "Find a Grave 12957089 (newspaper transcription; original not seen)",
+   "url": "https://www.findagrave.com/memorial/12957089",
+   "access": "free",
+   "image": null,
+   "transcript": null,
+   "confidence": "Likely"
+  },
+  {
+   "claim": "A compiled genealogy lists \"James C. mar Emma Matilda RICHARDSON ... 2 Sep 1857\" inside its table of John B. and Catherine Robertson's issue. Snippet only; a compiler's reconstruction from census and county histories, so it adds no independent weight.",
+   "title": "Mary Corkins Wheeler, Corkins Ancestors of Vernon G. Corkins (compiled genealogy, 2004 ed.)",
+   "date": "2 Sep 1857",
+   "repository": "Internet Archive (lending library)",
+   "citation": "archive.org full-text search excerpts, corkinsancestors0000unse; snippet only",
+   "url": "https://archive.org/details/corkinsancestors0000unse",
+   "access": "login",
+   "image": null,
+   "transcript": null,
+   "confidence": "Weak"
   }
  ],
  "emma": [
@@ -3925,6 +3949,18 @@
    "image": "evidence/a-andreas-atlas-1872-p34-beverly-patrons.jpg",
    "transcript": null,
    "confidence": "Proven"
+  },
+  {
+   "claim": "Catherine (Conroy) Robertson, born 1 Apr 1798; the book counts John and Catherine's issue as 11, 8 living in 1885. Search snippet only.",
+   "title": "Mary Corkins Wheeler, Corkins Ancestors of Vernon G. Corkins (compiled genealogy, 2004 ed.)",
+   "date": "1 Apr 1798",
+   "repository": "Internet Archive (lending library)",
+   "citation": "archive.org full-text search excerpts, corkinsancestors0000unse; snippet only",
+   "url": "https://archive.org/details/corkinsancestors0000unse",
+   "access": "login",
+   "image": null,
+   "transcript": null,
+   "confidence": "Weak"
   }
  ],
  "richardson": [
@@ -4181,6 +4217,78 @@
    "image": null,
    "transcript": null,
    "confidence": "Likely"
+  },
+  {
+   "claim": "William Robertson (household A), Montgomerie Ward, NYC: 1 free white male 16+, 1 male under 16, 1 female. Fits a young family with a newborn (John B. b. June 1790), but nothing says this is our William, and a mariner William with the same household shape was also in the city.",
+   "title": "Heads of Families at the First Census, 1790: New York (1908), p.120",
+   "date": "1790",
+   "repository": "Internet Archive",
+   "citation": "Heads of Families 1790: New York (1908), p.120 (leaf 125)",
+   "url": "https://archive.org/details/cu31924090247028",
+   "access": "free",
+   "image": "evidence/e-headsoffamilies-1790-ny-p120-william-robertson-montgomerie-ward.jpg",
+   "transcript": null,
+   "confidence": "Weak"
+  },
+  {
+   "claim": "A second William Robertson (household B), Montgomerie Ward: 2 males 16+, 1 male under 16, 7 females. Identity with our William unknown.",
+   "title": "Heads of Families at the First Census, 1790: New York (1908), p.124",
+   "date": "1790",
+   "repository": "Internet Archive",
+   "citation": "Heads of Families 1790: New York (1908), p.124 (leaf 129)",
+   "url": "https://archive.org/details/cu31924090247028",
+   "access": "free",
+   "image": "evidence/e-headsoffamilies-1790-ny-p124-william-robertson-montgomerie-ward.jpg",
+   "transcript": null,
+   "confidence": "Weak"
+  },
+  {
+   "claim": "Trinity Church baptized Thomas, born 22 Oct 1779, son of William and Jane Robertson (sponsors James Whitelaw, William and Jane Robertson), 15 Dec 1779. Best-fitting candidate for the Thomas Robertson, cabinet-maker, at 226 Greenwich St in 1805; if so, this William could be ours. Unproven.",
+   "title": "Trinity Church Registers, baptism of Thomas Robertson, 15 Dec 1779",
+   "date": "15 Dec 1779",
+   "repository": "Trinity Church Wall Street",
+   "citation": "Trinity registers database, baptism id 481 (database transcription; register image not seen)",
+   "url": "https://registers.trinitywallstreet.org/registers/display_detail.php?id=481&sacr=baptism",
+   "access": "free",
+   "image": null,
+   "transcript": null,
+   "confidence": "Weak"
+  },
+  {
+   "claim": "A William Robertson was commissioned ensign of the battalion companies, New York City militia brigade (Brig. Gen. William Malcolm), 1786. Nothing names his trade or address.",
+   "title": "Military Minutes of the Council of Appointment of the State of New York, vol. 1 (1901), p.110",
+   "date": "1786",
+   "repository": "Internet Archive",
+   "citation": "Military Minutes vol. 1 (1901), p.110 (leaf n127); brigade heading p.109 (OCR)",
+   "url": "https://archive.org/details/militaryminuteso01coun2/page/n127",
+   "access": "free",
+   "image": "evidence/f-military-minutes-v1-1901-p110-william-robertson-ensign-nyc-1786.jpg",
+   "transcript": null,
+   "confidence": "Weak"
+  },
+  {
+   "claim": "\"Robertson Thomas, 23 Roosevelt\" in 1835-36: Roosevelt Street is where William and John B. jointly owned a house until 1820. The house number of theirs is not known, so this is a pointer only.",
+   "title": "Longworth's American Almanac, New-York Register and City Directory, 1835-36",
+   "date": "1835-36",
+   "repository": "Internet Archive",
+   "citation": "Longworth's 60th directory (1835-36), leaf 565",
+   "url": "https://archive.org/details/longworthsameric6018long",
+   "access": "free",
+   "image": "evidence/e-longworth-1835-p565-thomas-robertson-23-roosevelt.jpg",
+   "transcript": null,
+   "confidence": "Weak"
+  },
+  {
+   "claim": "Index leads for his death: NYC deaths 1798-1900 lists William Robertsons who died 1832 (two) and 1835; Barber's death extracts list one about 1832. Details hidden; none read or tied to him.",
+   "title": "Ancestry indexes: New York City deaths 1798-1900 (coll. 62518); Barber death extracts (coll. 8920)",
+   "date": "1832-1835",
+   "repository": "Ancestry",
+   "citation": "Ancestry 62518 recs. 455965, 456090, 473864; 8920 rec. 122129 (index snippet only)",
+   "url": "https://www.ancestry.com/discoveryui-content/view/473864:62518",
+   "access": "login",
+   "image": null,
+   "transcript": null,
+   "confidence": "Weak"
   }
  ],
  "arob": [
@@ -4207,6 +4315,30 @@
    "image": "evidence/robertson-nyc-grantee-index-rob-p174-175.jpg",
    "transcript": null,
    "confidence": "Proven"
+  },
+  {
+   "claim": "Ann Robertson, aged 46, buried at Trinity on 29 Apr 1820, eleven weeks after William and Ann signed the Feb 1820 deed. Name and timing only; not tied to William.",
+   "title": "Trinity Church Registers, burial of Ann Robertson, 29 Apr 1820",
+   "date": "29 Apr 1820",
+   "repository": "Trinity Church Wall Street",
+   "citation": "Trinity registers database, burial id 14864 (database transcription)",
+   "url": "https://registers.trinitywallstreet.org/registers/display_detail.php?id=14864&sacr=burial",
+   "access": "free",
+   "image": null,
+   "transcript": null,
+   "confidence": "Weak"
+  },
+  {
+   "claim": "Index lead: a William Robertson married \"Ann Lee Harvey\" (date hidden). Not tied to our William.",
+   "title": "Ancestry index: Barber marriage extracts 1801-1880 (coll. 8936)",
+   "date": "1801-1880",
+   "repository": "Ancestry",
+   "citation": "Ancestry 8936 rec. 10655 (index snippet only)",
+   "url": "https://www.ancestry.com/discoveryui-content/view/10655:8936",
+   "access": "login",
+   "image": null,
+   "transcript": null,
+   "confidence": "Weak"
   }
  ],
  "abraham": [
@@ -5412,6 +5544,602 @@
    "access": "free",
    "image": "evidence/c-ct-record-of-service-1889-p489-james-ferris-serjt-1776.jpg",
    "transcript": "James Ferris, Serjt.",
+   "confidence": "Proven"
+  }
+ ],
+ "georgew": [
+  {
+   "claim": "Sergt., Co. K, 3rd Regiment Missouri Cavalry Volunteers, Capt. Mitchell; age 29; enlisted 15 Dec 1861 at \"Beverly Ill.\"; mustered in 16 Mar 1862; promoted 2nd Lieutenant; transferred to Co. I, 20 Sep 1864; mustered out 31 Dec 1864 at Little Rock, Ark.",
+   "title": "Missouri State Archives, Soldiers' Records, Civil War record of service card, George W. Robertson, 3rd Mo. Cav.",
+   "date": "1861-1864",
+   "repository": "Missouri State Archives",
+   "citation": "Soldiers' Records detail id S265039; reel s00825, box 70, card image s00825_2170",
+   "url": "https://sos.mo.gov/Images/Archives/Military/s00825/s00825_2170.pdf",
+   "access": "free",
+   "image": "evidence/f-mo-soldiers-card-1861-p1-george-w-robertson-3rd-mo-cav.jpg",
+   "transcript": "\"Prom. 2nd Lieut.\" ... \"Tr. to Co. 'I' Sept. 20, 1864\"",
+   "confidence": "Proven"
+  },
+  {
+   "claim": "George W., 17, in John B. Robertson's household at Beverly. Relationship not stated; the card's age 29 in Dec 1861 fits.",
+   "title": "1850 U.S. census, Beverly, Adams Co. IL, p.25, dwellings 99-100",
+   "date": "1850",
+   "repository": "FamilySearch",
+   "citation": "ark:/61903/3:1:S3HT-6WJ9-8CW; p.25, dw. 99-100",
+   "url": "https://www.familysearch.org/ark:/61903/3:1:S3HT-6WJ9-8CW",
+   "access": "login",
+   "image": null,
+   "transcript": null,
+   "confidence": "Likely"
+  },
+  {
+   "claim": "Obituary: born New York City 11 Oct 1833; married Mary E. Corkins of Beverly, Ill.; first sergeant and lieutenant, Co. K, 3rd Missouri Cavalry; an early settler of Winfield, Kan.; to Colorado 1888; GAR member; died Lamar, Colo., 31 Mar 1911; funeral at Winfield from the house of his brother Henry Robertson. Its claim that he was later a captain in an Iowa regiment is unconfirmed.",
+   "title": "Obituary of George W. Robertson, Winfield Courier, reprinted in the Lamar Register, 12 Apr 1911 (transcription)",
+   "date": "12 Apr 1911",
+   "repository": "Genealogy Trails",
+   "citation": "Prowers Co., Colo., obituaries, transcribed by J.S.; newspaper not seen",
+   "url": "https://genealogytrails.com/colo/prowers/obits.html",
+   "access": "free",
+   "image": null,
+   "transcript": "\"1st sergeant and promoted to lieutenant of the 3rd Missouri cavalry company K\"",
+   "confidence": "Likely"
+  },
+  {
+   "claim": "Memorial gives \"Lieut\", 2nd Lt. Co. K, 3rd Mo. Cav., burial in Highland Cemetery, Winfield, Kan., and links him as a son of John B. Robertson (user-made page).",
+   "title": "Find a Grave memorial 14844878, George W. Robertson",
+   "date": "1911",
+   "repository": "Find a Grave",
+   "citation": "Find a Grave 14844878 (secondary)",
+   "url": "https://www.findagrave.com/memorial/14844878",
+   "access": "free",
+   "image": null,
+   "transcript": null,
+   "confidence": "Likely"
+  },
+  {
+   "claim": "Married Mary Elizabeth Corkins (b. 30 Jul 1836, Yorktown, Ind.) on 9 Nov 1856. Search snippet only; marriage register not read.",
+   "title": "Mary Corkins Wheeler, Corkins Ancestors of Vernon G. Corkins (compiled genealogy, 2004 ed.)",
+   "date": "9 Nov 1856",
+   "repository": "Internet Archive (lending library)",
+   "citation": "archive.org full-text search excerpts, corkinsancestors0000unse; snippet only",
+   "url": "https://archive.org/details/corkinsancestors0000unse",
+   "access": "login",
+   "image": null,
+   "transcript": null,
+   "confidence": "Weak"
+  }
+ ],
+ "nathanielb": [
+  {
+   "claim": "Pvt., Co. E, 78th Ill. Inf.; residence Beverly; married farmer born New York, NY; 5 ft 5⅝ in, black hair and eyes, dark complexion; joined 11 Aug 1862 at Beverly; mustered in 1 Sep 1862 at Quincy; discharged as sergeant at Nashville 16 Jun 1864. The roll's age \"23\" conflicts with every census (b. c.1825); probably a clerk's or transcription error.",
+   "title": "Illinois Civil War Muster and Descriptive Rolls database, Nathaniel B. Robertson, Co. E, 78th Ill. Inf.",
+   "date": "1862-1864",
+   "repository": "Illinois State Archives",
+   "citation": "Illinois State Archives, Civil War Muster and Descriptive Rolls (RS 301.020), detail report \"Robertson, Nathaniel\"",
+   "url": "https://apps.ilsos.gov/isaveterans/civilmustersrch.jsp",
+   "access": "free",
+   "image": "evidence/f-ilsos-musterrolls-1862-p1-nathaniel-b-robertson-78th-ill.jpg",
+   "transcript": "\"Sergeant discharged Jun 16, 1864 at Nashville Tenn\"",
+   "confidence": "Proven"
+  },
+  {
+   "claim": "\"Robertson, Nath'l B.\", Beverly, Co. E, 78th Illinois Infantry, mustered 1 Sep 1862, discharged 16 Jun 1864 as sergeant.",
+   "title": "Report of the Adjutant General of the State of Illinois (revised 1900), vol. 5, p.13, 78th Infantry, Co. E",
+   "date": "1900",
+   "repository": "Internet Archive",
+   "citation": "Report of the Adjutant General of Illinois, vol. 5 (1900), p.13 (leaf n18)",
+   "url": "https://archive.org/details/reportofadjutantv5illi/page/n18",
+   "access": "free",
+   "image": "evidence/f-ill-adjgen-1900-v5-p13-nathaniel-b-robertson-78th-ill.jpg",
+   "transcript": "\"Disch. June 16, '64, as Sgt.\"",
+   "confidence": "Proven"
+  },
+  {
+   "claim": "\"N. Robertson\" in Capt. George Pollock's Co. E, 78th Illinois, enlisted 11 Aug 1862, discharged 16 Jun 1864 as sergeant.",
+   "title": "History of Adams County, Illinois (1879), war record, 78th Ill. Inf. Co. E roster, pp.371-372",
+   "date": "1879",
+   "repository": "Internet Archive",
+   "citation": "History of Adams County (1879), p.372 (leaf n513); company heading p.371 (leaf n512)",
+   "url": "https://archive.org/details/historyofadamsco00murr/page/n513",
+   "access": "free",
+   "image": "evidence/f-murray-1879-p372-n-robertson-co-e-78th-ill.jpg",
+   "transcript": "\"Robertson N. e Aug. 11, '62, disd. June 16, '64, sergt.\"",
+   "confidence": "Proven"
+  },
+  {
+   "claim": "Nathaniel B. Robertson, pensioner, certificate 120,801, P.O. Winfield, Cowley Co., Kansas, $6 a month for \"injury to abdomen\". That this is the Beverly sergeant rests on the 1887 obituary.",
+   "title": "List of Pensioners on the Roll January 1, 1883, vol. 4 (Kansas), p.616",
+   "date": "1 Jan 1883",
+   "repository": "Internet Archive",
+   "citation": "List of Pensioners on the Roll 1883, vol. 4, p.616 (leaf n622)",
+   "url": "https://archive.org/details/listpensionerso01buregoog/page/n622",
+   "access": "free",
+   "image": "evidence/f-list-of-pensioners-1883-v4-p616-nathaniel-b-robertson-winfield.jpg",
+   "transcript": "\"injury to abdomen\"",
+   "confidence": "Likely"
+  },
+  {
+   "claim": "Death at Winfield, Kan., 16 Apr 1887, aged 62, from a transcription of the Winfield Daily Courier naming his company. The memorial also gives his marriage to Annie Corkins 10 Nov 1853 and links him as a son of John B. and Cathrine (Conrey) Robertson (user-made page).",
+   "title": "Find a Grave memorial 14844907, Nathaniel B. Robertson (Winfield Daily Courier, 16 Apr 1887, transcribed)",
+   "date": "16 Apr 1887",
+   "repository": "Find a Grave",
+   "citation": "Find a Grave 14844907 (secondary)",
+   "url": "https://www.findagrave.com/memorial/14844907",
+   "access": "free",
+   "image": null,
+   "transcript": "\"N.B. Robertson, of the 78th Illinois Infantry company E, aged 62 years\"",
+   "confidence": "Likely"
+  },
+  {
+   "claim": "Robertson, Nathaniel B., Union, Illinois, 78th Regiment Illinois Infantry.",
+   "title": "National Park Service, Soldiers and Sailors Database",
+   "date": "1861-1865",
+   "repository": "National Park Service",
+   "citation": "NPS soldierId E20DA7C9-DC7A-DF11-BF36-B8AC6F5D926A",
+   "url": "https://www.nps.gov/subjects/civilwar/search-soldiers-detail.htm?soldierId=E20DA7C9-DC7A-DF11-BF36-B8AC6F5D926A",
+   "access": "free",
+   "image": null,
+   "transcript": null,
+   "confidence": "Proven"
+  },
+  {
+   "claim": "Nathaniel, born New York c.1825, in John B. Robertson's 1850 household; in 1870 \"Nathan\" lived at dw. 189, next to James (190) and John (191). Relationship not stated.",
+   "title": "1850 U.S. census, Beverly, Adams Co. IL, p.25, dwellings 99-100",
+   "date": "1850",
+   "repository": "FamilySearch",
+   "citation": "ark:/61903/3:1:S3HT-6WJ9-8CW; p.25, dw. 99-100",
+   "url": "https://www.familysearch.org/ark:/61903/3:1:S3HT-6WJ9-8CW",
+   "access": "login",
+   "image": null,
+   "transcript": null,
+   "confidence": "Likely"
+  },
+  {
+   "claim": "\"N. B. Robertson\" farmed section 21 of Beverly township in 1879.",
+   "title": "History of Adams County, Illinois (1879), Beverly directory, p.819",
+   "date": "1879",
+   "repository": "Internet Archive",
+   "citation": "History of Adams County (1879), p.819",
+   "url": "https://archive.org/details/historyofadamsco00murr",
+   "access": "free",
+   "image": null,
+   "transcript": null,
+   "confidence": "Likely"
+  },
+  {
+   "claim": "Married Anna (Annie) Corkins (b. 26 Jan 1833, Perrysburgh, N.Y.) on 10 Nov 1853. Search snippet only; marriage register not read.",
+   "title": "Mary Corkins Wheeler, Corkins Ancestors of Vernon G. Corkins (compiled genealogy, 2004 ed.)",
+   "date": "10 Nov 1853",
+   "repository": "Internet Archive (lending library)",
+   "citation": "archive.org full-text search excerpts, corkinsancestors0000unse; snippet only",
+   "url": "https://archive.org/details/corkinsancestors0000unse",
+   "access": "login",
+   "image": null,
+   "transcript": null,
+   "confidence": "Weak"
+  }
+ ],
+ "roseline": [
+  {
+   "claim": "Roseline M. Robertson, \"a daughter of John B. and Catherine Robertson\", married Samuel M. Bartlett on 5 Oct 1838. Of their six children, five were living in 1892: Eliza C. (Mrs. Joel West, Burlington, Iowa), Mary F. (at home with her mother), William H., John W. and Lucy M. (Mrs. J. B. Wood, Gardner, Mass.).",
+   "title": "Portrait and Biographical Record of Adams County, Illinois (1892), Samuel M. Bartlett sketch, pp.509-510",
+   "date": "1892",
+   "repository": "Internet Archive",
+   "citation": "Chapman, Portrait and Biographical Record of Adams County (1892), p.510 (leaf n491)",
+   "url": "https://archive.org/details/portraitbiograph00chica/page/n491",
+   "access": "free",
+   "image": "evidence/g-portrait-1892-p510-bartlett-roseline-robertson.jpg",
+   "transcript": "\"a daughter of John B. and Catherine Robertson, worthy and honored residents of Beverly\"",
+   "confidence": "Proven"
+  },
+  {
+   "claim": "Death given as 1898. Search snippet only; no obituary read.",
+   "title": "Mary Corkins Wheeler, Corkins Ancestors of Vernon G. Corkins (compiled genealogy, 2004 ed.)",
+   "date": "1898",
+   "repository": "Internet Archive (lending library)",
+   "citation": "archive.org full-text search excerpts, corkinsancestors0000unse; snippet only",
+   "url": "https://archive.org/details/corkinsancestors0000unse",
+   "access": "login",
+   "image": null,
+   "transcript": null,
+   "confidence": "Weak"
+  }
+ ],
+ "sbartlett": [
+  {
+   "claim": "Born Springfield, Mass., son of Pliny and Lucy (Morgan) Bartlett; learned cabinet-making at Westfield; came to Quincy 1836 to work for George Wood, then ran his own cabinet-making and undertaking business; City Sexton 25 years; Odd Fellow, Republican, one term Sixth Ward alderman; died 1867 at his home, 725 Broadway, Quincy. (p.509 read as OCR, p.510 from the image.)",
+   "title": "Portrait and Biographical Record of Adams County, Illinois (1892), Samuel M. Bartlett sketch, pp.509-510",
+   "date": "1892",
+   "repository": "Internet Archive",
+   "citation": "Chapman, Portrait and Biographical Record of Adams County (1892), p.510 (leaf n491)",
+   "url": "https://archive.org/details/portraitbiograph00chica/page/n491",
+   "access": "free",
+   "image": "evidence/g-portrait-1892-p510-bartlett-roseline-robertson.jpg",
+   "transcript": null,
+   "confidence": "Proven"
+  },
+  {
+   "claim": "When Quincy raised six ward companies in 1861, the Sixth Ward company, 108 men, was Captain S. M. Bartlett's. Identity with Roseline's husband, the Sixth Ward alderman, is an inference; a Whig editor S. M. Bartlett had died in 1852.",
+   "title": "Quincy and Adams County: History and Representative Men (1919), vol. 1, pp.222-223",
+   "date": "1861",
+   "repository": "Internet Archive",
+   "citation": "Wilcox, Quincy and Adams County (1919), vol. 1, pp.222-223 (OCR only)",
+   "url": "https://archive.org/details/quincyadamscount01wilc",
+   "access": "free",
+   "image": null,
+   "transcript": null,
+   "confidence": "Likely"
+  }
+ ],
+ "henryk": [
+  {
+   "claim": "Henry K., born Illinois c.1836/37, in John B. Robertson's 1850 household. Relationship not stated.",
+   "title": "1850 U.S. census, Beverly, Adams Co. IL, p.25, dwellings 99-100",
+   "date": "1850",
+   "repository": "FamilySearch",
+   "citation": "ark:/61903/3:1:S3HT-6WJ9-8CW; p.25, dw. 99-100",
+   "url": "https://www.familysearch.org/ark:/61903/3:1:S3HT-6WJ9-8CW",
+   "access": "login",
+   "image": null,
+   "transcript": null,
+   "confidence": "Likely"
+  },
+  {
+   "claim": "\"H.\" Robertson on section 20 of Beverly township in the 1879 directory.",
+   "title": "History of Adams County, Illinois (1879), Beverly directory, p.819",
+   "date": "1879",
+   "repository": "Internet Archive",
+   "citation": "History of Adams County (1879), p.819",
+   "url": "https://archive.org/details/historyofadamsco00murr",
+   "access": "free",
+   "image": null,
+   "transcript": null,
+   "confidence": "Likely"
+  },
+  {
+   "claim": "George W. Robertson's funeral was held at Winfield, Kan., \"from his brother's residence, Henry Robertson\".",
+   "title": "Obituary of George W. Robertson, Winfield Courier, reprinted in the Lamar Register, 12 Apr 1911 (transcription)",
+   "date": "12 Apr 1911",
+   "repository": "Genealogy Trails",
+   "citation": "Prowers Co., Colo., obituaries, transcribed by J.S.; newspaper not seen",
+   "url": "https://genealogytrails.com/colo/prowers/obits.html",
+   "access": "free",
+   "image": null,
+   "transcript": "\"from his brother's residence, Henry Robertson\"",
+   "confidence": "Likely"
+  },
+  {
+   "claim": "Married Matilda Corkins at Beverly in 1857 (Find a Grave memorial 160742779, secondary). The Corkins compiled genealogy (snippet only) gives 20 or 29 Apr 1858 and makes Matilda a twin, b. 1839, Yorktown, Ind. Marriage register not read.",
+   "title": "Find a Grave memorial 160742779, Henry K. Robertson; Corkins Ancestors (compiled genealogy)",
+   "date": "1857/1858",
+   "repository": "Find a Grave",
+   "citation": "Find a Grave 160742779 (secondary); corkinsancestors0000unse (snippet only)",
+   "url": "https://www.findagrave.com/memorial/160742779",
+   "access": "free",
+   "image": null,
+   "transcript": null,
+   "confidence": "Weak"
+  }
+ ],
+ "wwrobertson": [
+  {
+   "claim": "\"William, 29\", in John B. Robertson's 1850 household at Beverly. Relationship not stated.",
+   "title": "1850 U.S. census, Beverly, Adams Co. IL, p.25, dwellings 99-100",
+   "date": "1850",
+   "repository": "FamilySearch",
+   "citation": "ark:/61903/3:1:S3HT-6WJ9-8CW; p.25, dw. 99-100",
+   "url": "https://www.familysearch.org/ark:/61903/3:1:S3HT-6WJ9-8CW",
+   "access": "login",
+   "image": null,
+   "transcript": null,
+   "confidence": "Likely"
+  },
+  {
+   "claim": "Sketch of his son William W. Robertson Jr., born 23 Jan 1866 on the farm, son of W. W. and Mary E. (Richardson) Robertson; the sketch names W. W. Jr.'s siblings Mary (Mrs. John G. Sykes), George W. (railroad engineer, Glenn's Ferry, Idaho), John W. (Quincy) and Rose (Mrs. Leighty, Vermont, Ill.). It does not name W. W. Sr.'s father.",
+   "title": "Quincy and Adams County: History and Representative Men (1919), vol. 2, William W. Robertson sketch, pp.1420-1421",
+   "date": "1919",
+   "repository": "Internet Archive",
+   "citation": "Wilcox, Quincy and Adams County (1919), vol. 2, p.1420 (image), p.1421 (OCR)",
+   "url": "https://archive.org/details/quincyadamscount02wilc",
+   "access": "free",
+   "image": "evidence/a-wilcox-1919-p1420-william-w-robertson.jpg",
+   "transcript": null,
+   "confidence": "Proven"
+  },
+  {
+   "claim": "William Wallace Robertson, b. 9 Feb 1822, m. Mary E. Richardson 13 Feb 1852, d. 8 Jan 1912 (the 1919 sketch's \"within one month of his ninetieth birthday\" fits). Search snippet only.",
+   "title": "Mary Corkins Wheeler, Corkins Ancestors of Vernon G. Corkins (compiled genealogy, 2004 ed.)",
+   "date": "1822-1912",
+   "repository": "Internet Archive (lending library)",
+   "citation": "archive.org full-text search excerpts, corkinsancestors0000unse; snippet only",
+   "url": "https://archive.org/details/corkinsancestors0000unse",
+   "access": "login",
+   "image": null,
+   "transcript": null,
+   "confidence": "Weak"
+  }
+ ],
+ "abramc": [
+  {
+   "claim": "Abram Robertson, 31, born NY, heads dw. 100 next to John B. Robertson (dw. 99); James C., 23, is in his household, and so is a Thomas, 3 (Abram's son, not John B.'s). Relationship to John B. not stated.",
+   "title": "1850 U.S. census, Beverly, Adams Co. IL, p.25, dwellings 99-100",
+   "date": "1850",
+   "repository": "FamilySearch",
+   "citation": "ark:/61903/3:1:S3HT-6WJ9-8CW; p.25, dw. 99-100",
+   "url": "https://www.familysearch.org/ark:/61903/3:1:S3HT-6WJ9-8CW",
+   "access": "login",
+   "image": null,
+   "transcript": "Dw. 100: Abram Robertson 31 NY",
+   "confidence": "Likely"
+  },
+  {
+   "claim": "A. C. Robertson, merchant at Beverly; nativity New York City; came to Adams County 1835.",
+   "title": "A. T. Andreas, Atlas Map of Adams County, Illinois (1872), patrons' list p.34",
+   "date": "1872",
+   "repository": "Internet Archive",
+   "citation": "Andreas, Atlas Map of Adams County (1872), p.34",
+   "url": null,
+   "access": "free",
+   "image": "evidence/a-andreas-atlas-1872-p34-beverly-patrons.jpg",
+   "transcript": null,
+   "confidence": "Proven"
+  },
+  {
+   "claim": "Lydia, daughter of A. C. Robertson of Beverly, married Sanford C. Pitney (later circuit clerk) on 20 Jan 1876; their son Sanford R. was born 9 Nov 1876.",
+   "title": "Past and Present of the City of Quincy and Adams County (1905), Pitney sketch",
+   "date": "1905",
+   "repository": "Internet Archive",
+   "citation": "Collins & Perry, Past and Present (1905), Pitney sketch (OCR only)",
+   "url": "https://archive.org/details/pastpresentofcit00coll",
+   "access": "free",
+   "image": null,
+   "transcript": null,
+   "confidence": "Proven"
+  },
+  {
+   "claim": "Abraham Conrey Robertson, b. 14 Oct 1819, m. Rosina Nash 31 Dec 1846, d. 3 May 1909. Search snippet only.",
+   "title": "Mary Corkins Wheeler, Corkins Ancestors of Vernon G. Corkins (compiled genealogy, 2004 ed.)",
+   "date": "1819-1909",
+   "repository": "Internet Archive (lending library)",
+   "citation": "archive.org full-text search excerpts, corkinsancestors0000unse; snippet only",
+   "url": "https://archive.org/details/corkinsancestors0000unse",
+   "access": "login",
+   "image": null,
+   "transcript": null,
+   "confidence": "Weak"
+  }
+ ],
+ "carrie": [
+  {
+   "claim": "Mrs. Carrie B. Thomas, 92, \"Louisville's oldest citizen\", died at the home of her nephew John Ward; came to the Louisville neighbourhood in 1880 shortly after her marriage; husband John died 1918; three children, two died in infancy, son Homer Ellsworth Thomas died at 24.",
+   "title": "Plattsmouth Journal, 4 Sep 1952, p.13, death of Mrs. Carrie B. Thomas",
+   "date": "4 Sep 1952",
+   "repository": "Nebraska Newspapers (nebnewspapers.unl.edu)",
+   "citation": "Plattsmouth Journal (LCCN 2016270206), 4 Sep 1952, p.13",
+   "url": "https://nebnewspapers.unl.edu/lccn/2016270206/1952-09-04/ed-1/seq-13/",
+   "access": "free",
+   "image": "evidence/g-plattsmouthjournal-1952-p13-carrie-b-thomas-death.jpg",
+   "transcript": "\"Louisville's oldest citizen\"",
+   "confidence": "Proven"
+  },
+  {
+   "claim": "H. B. Robertson of Fowler came to Louisville for the funeral of his brother-in-law John Thomas; Mrs. Thomas was his sister, as was Mrs. J. O. Ward. (The paper prints \"Fowler, Iowa\"; Fowler is in Adams Co., Ill.)",
+   "title": "Plattsmouth Journal, 21 Oct 1918, p.2",
+   "date": "21 Oct 1918",
+   "repository": "Nebraska Newspapers (nebnewspapers.unl.edu)",
+   "citation": "Plattsmouth Journal (LCCN 2016270206), 21 Oct 1918, p.2",
+   "url": "https://nebnewspapers.unl.edu/lccn/2016270206/1918-10-21/ed-1/seq-2/",
+   "access": "free",
+   "image": "evidence/g-plattsmouthjournal-1918-p2-homer-robertson-thomas-funeral.jpg",
+   "transcript": "\"Mrs. Thomas being a sister of Mr. Robertson, as is also Mrs. J. O. Ward\"",
+   "confidence": "Proven"
+  },
+  {
+   "claim": "John Thomas's team, tied at the Louisville Burlington depot, was frightened by a freight and dragged the wagon onto the track; the engine struck it and Mrs. Thomas, in the spring seat, was carried on the engine pilot, frightened but unhurt. Identity with Carrie's husband Likely; other Cass Co. John Thomases not excluded.",
+   "title": "Plattsmouth Journal, 19 Dec 1907, p.5",
+   "date": "19 Dec 1907",
+   "repository": "Nebraska Newspapers (nebnewspapers.unl.edu)",
+   "citation": "Plattsmouth Journal (LCCN 2016270206), 19 Dec 1907, p.5",
+   "url": "https://nebnewspapers.unl.edu/lccn/2016270206/1907-12-19/ed-1/seq-5/",
+   "access": "free",
+   "image": "evidence/g-plattsmouthjournal-1907-p5-john-thomas-wagon-train-accident.jpg",
+   "transcript": "\"was transferred to the pilot of the engine\"",
+   "confidence": "Likely"
+  },
+  {
+   "claim": "John Thomas fell from his hay loft, breaking an arm and a leg; his wife dragged him to the house in a scoop shovel and sent for the doctor. He died about five weeks later. Identity Likely (Louisville farmer).",
+   "title": "Plattsmouth Journal, 9 Sep 1918, p.6",
+   "date": "9 Sep 1918",
+   "repository": "Nebraska Newspapers (nebnewspapers.unl.edu)",
+   "citation": "Plattsmouth Journal (LCCN 2016270206), 9 Sep 1918, p.6",
+   "url": "https://nebnewspapers.unl.edu/lccn/2016270206/1918-09-09/ed-1/seq-6/",
+   "access": "free",
+   "image": "evidence/g-plattsmouthjournal-1918-p6-john-thomas-hay-mow-accident.jpg",
+   "transcript": "\"she took a large scoop shovel, and sitting Mr. Thomas in it dragged the injured man to the house\"",
+   "confidence": "Likely"
+  },
+  {
+   "claim": "Mrs. Carrie Thomas turned 90 and was given a card shower.",
+   "title": "Plattsmouth Journal, 26 Jan 1950, p.11",
+   "date": "26 Jan 1950",
+   "repository": "Nebraska Newspapers (nebnewspapers.unl.edu)",
+   "citation": "Plattsmouth Journal (LCCN 2016270206), 26 Jan 1950, p.11 (OCR only)",
+   "url": "https://nebnewspapers.unl.edu/lccn/2016270206/",
+   "access": "free",
+   "image": null,
+   "transcript": null,
+   "confidence": "Proven"
+  },
+  {
+   "claim": "Her 83-acre farm east of Louisville was sold at auction for $137.50 an acre.",
+   "title": "Plattsmouth Journal, 5 Mar 1953, p.11",
+   "date": "5 Mar 1953",
+   "repository": "Nebraska Newspapers (nebnewspapers.unl.edu)",
+   "citation": "Plattsmouth Journal (LCCN 2016270206), 5 Mar 1953, p.11 (OCR only)",
+   "url": "https://nebnewspapers.unl.edu/lccn/2016270206/",
+   "access": "free",
+   "image": null,
+   "transcript": null,
+   "confidence": "Proven"
+  },
+  {
+   "claim": "\"Catharine\", 11, in James Robenson's household. The 1870 census does not state relationships.",
+   "title": "1870 U.S. census, Beverly, Adams Co. IL, p.26, dwellings 189-191 (\"Robenson\")",
+   "date": "1870",
+   "repository": "FamilySearch",
+   "citation": "ark:/61903/3:1:S3HY-6P9H-3PM; p.26, dw. 189-191",
+   "url": "https://www.familysearch.org/ark:/61903/3:1:S3HY-6P9H-3PM",
+   "access": "login",
+   "image": null,
+   "transcript": null,
+   "confidence": "Likely"
+  },
+  {
+   "claim": "\"Carrie\" in James C. Robertson's household with Matilda, Homer, Willis and Mary.",
+   "title": "1880 U.S. census, Beverly, Adams Co. IL, p.18, James C. Robertson household",
+   "date": "1880",
+   "repository": "FamilySearch",
+   "citation": "ark:/61903/3:1:33SQ-GYBM-SQ; p.18",
+   "url": "https://www.familysearch.org/ark:/61903/3:1:33SQ-GYBM-SQ",
+   "access": "login",
+   "image": null,
+   "transcript": null,
+   "confidence": "Proven"
+  }
+ ],
+ "homerb": [
+  {
+   "claim": "H. B. Robertson, 88, of Fowler, Ill., died Sunday; funeral at Fowler; brother of the late Mrs. J. O. Ward and Mrs. Carrie Thomas; uncle of John Ward.",
+   "title": "Plattsmouth Journal, 3 Dec 1953, p.15",
+   "date": "3 Dec 1953",
+   "repository": "Nebraska Newspapers (nebnewspapers.unl.edu)",
+   "citation": "Plattsmouth Journal (LCCN 2016270206), 3 Dec 1953, p.15",
+   "url": "https://nebnewspapers.unl.edu/lccn/2016270206/1953-12-03/ed-1/seq-15/",
+   "access": "free",
+   "image": "evidence/g-plattsmouthjournal-1953-p15-homer-b-robertson-death.jpg",
+   "transcript": "\"88, of Fowler, Ill.\"",
+   "confidence": "Proven"
+  },
+  {
+   "claim": "H. B. Robertson \"of Fowler\" spent a week at Louisville for the funeral of his brother-in-law John Thomas; Mrs. Thomas and Mrs. J. O. Ward were his sisters.",
+   "title": "Plattsmouth Journal, 21 Oct 1918, p.2",
+   "date": "21 Oct 1918",
+   "repository": "Nebraska Newspapers (nebnewspapers.unl.edu)",
+   "citation": "Plattsmouth Journal (LCCN 2016270206), 21 Oct 1918, p.2",
+   "url": "https://nebnewspapers.unl.edu/lccn/2016270206/1918-10-21/ed-1/seq-2/",
+   "access": "free",
+   "image": "evidence/g-plattsmouthjournal-1918-p2-homer-robertson-thomas-funeral.jpg",
+   "transcript": null,
+   "confidence": "Proven"
+  },
+  {
+   "claim": "Homer B. Robertson heads the household in Ellington twp; \"James C., father, 81, widowed\" lives with him.",
+   "title": "1910 U.S. census, Ellington twp, Adams Co. IL, sheet 10B, Homer B. Robertson household",
+   "date": "1910",
+   "repository": "FamilySearch",
+   "citation": "ark:/61903/3:1:33SQ-GRVP-931T; sh. 10B",
+   "url": "https://www.familysearch.org/ark:/61903/3:1:33SQ-GRVP-931T",
+   "access": "login",
+   "image": null,
+   "transcript": "\"James C., father, 81, Wd\"",
+   "confidence": "Proven"
+  },
+  {
+   "claim": "\"Homer\", 7, in James Robenson's household. The 1870 census does not state relationships.",
+   "title": "1870 U.S. census, Beverly, Adams Co. IL, p.26, dwellings 189-191 (\"Robenson\")",
+   "date": "1870",
+   "repository": "FamilySearch",
+   "citation": "ark:/61903/3:1:S3HY-6P9H-3PM; p.26, dw. 189-191",
+   "url": "https://www.familysearch.org/ark:/61903/3:1:S3HY-6P9H-3PM",
+   "access": "login",
+   "image": null,
+   "transcript": null,
+   "confidence": "Likely"
+  },
+  {
+   "claim": "His father James C. died at Homer's home at Fowler, Adams Co., on Wednesday [2 Apr] 1913 (newspaper transcription; original not seen).",
+   "title": "Quincy Daily Herald, 3 Apr 1913, transcribed on Find a Grave memorial 12957089",
+   "date": "3 Apr 1913",
+   "repository": "Find a Grave",
+   "citation": "Find a Grave 12957089 (newspaper transcription; original not seen)",
+   "url": "https://www.findagrave.com/memorial/12957089",
+   "access": "free",
+   "image": null,
+   "transcript": null,
+   "confidence": "Likely"
+  }
+ ],
+ "mward": [
+  {
+   "claim": "Mrs. J. O. Ward, formerly of Glendale, later of Oconto and Lincoln, died on a Monday at her son Jack Ward's home in Louisville, aged 78; buried in Glendale cemetery beside her husband. No first name given.",
+   "title": "Plattsmouth Journal, 31 Mar 1952, p.6, death of Mrs. J. O. Ward",
+   "date": "31 Mar 1952",
+   "repository": "Nebraska Newspapers (nebnewspapers.unl.edu)",
+   "citation": "Plattsmouth Journal (LCCN 2016270206), 31 Mar 1952, p.6",
+   "url": "https://nebnewspapers.unl.edu/lccn/2016270206/1952-03-31/ed-1/seq-6/",
+   "access": "free",
+   "image": "evidence/g-plattsmouthjournal-1952-p6-mrs-j-o-ward-death.jpg",
+   "transcript": null,
+   "confidence": "Proven"
+  },
+  {
+   "claim": "H. B. Robertson of Fowler is brother of Mrs. Thomas, \"as is also Mrs. J. O. Ward\".",
+   "title": "Plattsmouth Journal, 21 Oct 1918, p.2",
+   "date": "21 Oct 1918",
+   "repository": "Nebraska Newspapers (nebnewspapers.unl.edu)",
+   "citation": "Plattsmouth Journal (LCCN 2016270206), 21 Oct 1918, p.2",
+   "url": "https://nebnewspapers.unl.edu/lccn/2016270206/1918-10-21/ed-1/seq-2/",
+   "access": "free",
+   "image": "evidence/g-plattsmouthjournal-1918-p2-homer-robertson-thomas-funeral.jpg",
+   "transcript": null,
+   "confidence": "Proven"
+  },
+  {
+   "claim": "Homer B. Robertson's death notice calls him brother of the late Mrs. J. O. Ward.",
+   "title": "Plattsmouth Journal, 3 Dec 1953, p.15",
+   "date": "3 Dec 1953",
+   "repository": "Nebraska Newspapers (nebnewspapers.unl.edu)",
+   "citation": "Plattsmouth Journal (LCCN 2016270206), 3 Dec 1953, p.15",
+   "url": "https://nebnewspapers.unl.edu/lccn/2016270206/1953-12-03/ed-1/seq-15/",
+   "access": "free",
+   "image": "evidence/g-plattsmouthjournal-1953-p15-homer-b-robertson-death.jpg",
+   "transcript": null,
+   "confidence": "Proven"
+  },
+  {
+   "claim": "Her first name is probably Mary: Mary is the youngest child in James C.'s 1880 household, and her age at death (78 in 1952) fits. Inference; no notice read gives her first name.",
+   "title": "1880 U.S. census, Beverly, Adams Co. IL, p.18, James C. Robertson household",
+   "date": "1880",
+   "repository": "FamilySearch",
+   "citation": "ark:/61903/3:1:33SQ-GYBM-SQ; p.18",
+   "url": "https://www.familysearch.org/ark:/61903/3:1:33SQ-GYBM-SQ",
+   "access": "login",
+   "image": null,
+   "transcript": null,
+   "confidence": "Likely"
+  },
+  {
+   "claim": "The Wards celebrated their 55th wedding anniversary at Christmas 1948 at Louisville (so married c. Dec 1893, inference); J. O. Ward died of a heart attack at his brother's in Gothenburg on the way home.",
+   "title": "Plattsmouth Journal, 6 Jan 1949, p.4",
+   "date": "6 Jan 1949",
+   "repository": "Nebraska Newspapers (nebnewspapers.unl.edu)",
+   "citation": "Plattsmouth Journal (LCCN 2016270206), 6 Jan 1949, p.4 (OCR only)",
+   "url": "https://nebnewspapers.unl.edu/lccn/2016270206/",
+   "access": "free",
+   "image": null,
+   "transcript": null,
+   "confidence": "Likely"
+  },
+  {
+   "claim": "J. O. Ward was a son of the Cass Co. pioneer Oliver Ward (his brother Henderson's obituary lists him).",
+   "title": "Plattsmouth Journal, 9 Oct 1919, p.6",
+   "date": "9 Oct 1919",
+   "repository": "Nebraska Newspapers (nebnewspapers.unl.edu)",
+   "citation": "Plattsmouth Journal (LCCN 2016270206), 9 Oct 1919, p.6 (OCR only)",
+   "url": "https://nebnewspapers.unl.edu/lccn/2016270206/",
+   "access": "free",
+   "image": null,
+   "transcript": null,
    "confidence": "Proven"
   }
  ]
