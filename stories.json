@@ -170,18 +170,6 @@
    "Revolutionary War verdict (2026-12-07)"
   ]
  },
- "wrob": {
-  "title": "William Robertson, Greenwich Street grocer and china merchant",
-  "paras": [
-   "William Robertson first appears in the 1798 New York directory as \"Wm. grocer, near air-furnace, Greenwich,\" and in 1801 as a grocer at Greenwich Street, corner of Harison. In 1803 Frederick Rhinelander leased a lot on Greenwich Street to \"William Robertson of said City Grocer.\" From 1808-09 until 1822-23 he kept a china store at 226 Greenwich Street, and a lease of 1813 calls him \"of No. 226 Greenwich Street ... Shop keeper.\" In 1805 a Thomas Robertson, cabinet-maker, had lived at the same address; the record does not say how they were related.",
-   "In February 1820 William Robertson and his wife Ann exchanged half shares of two Fourth Ward houses with John B. Robertson and his wife Catharine, by matching deeds. After 1823 William is listed at 226 Greenwich with no trade, which may mean he had retired from the store. He is last listed there in 1833-34 and is gone from the 1834-35 and 1835-36 directories.",
-   "He is the candidate father of John B. Robertson, but the case is only weak to likely. No directory puts the two men at the same address, and none says how they were related. William's disappearance from the directories in 1834 coincides with John B.'s departure for Illinois. If William died then, a New York County will or administration of 1833-36 is the record most likely to name John B. as his son."
-  ],
-  "sources": [
-   "Longworth's, Jones's and Mercein's New York directories, 1798-1836",
-   "NY County conveyances, Liber 137 pp.160-163; Liber 141 pp.430-433"
-  ]
- },
  "georgew": {
   "title": "George W. Robertson, lieutenant of the 3rd Missouri Cavalry",
   "paras": [
@@ -239,6 +227,37 @@
    "Portrait and Biographical Record of Adams County (1892), pp.509-510",
    "Quincy and Adams County (1919), vol. 1, pp.222-223 (OCR)",
    "Corkins Ancestors (compiled genealogy, snippet only)"
+  ]
+ },
+ "ufather": {
+  "title": "John B.'s father: still unknown",
+  "paras": [
+   "No record found yet names John B. Robertson's father. What the records do show is that John B. (born 10 June 1790) and a William Robertson, born about 1787–88 in New York, bought a lot between Roosevelt and Chestnut Streets together by May 1812, when they mortgaged it as \"William Robertson ... Boat Builder and John Robertson ... Shoemaker\". They split it into two houses in 1820, and in 1823 John B. sold William his half. That pattern fits brothers, though no record says so.",
+   "The only William Robertson in New York old enough to be their father is the Greenwich Street grocer and china merchant described below, and nothing yet ties him to either man. A second candidate, the brewer Griffith J. Robertson, was too young: the 1800 and 1810 censuses show no sons of the right ages. The record that would settle it is most likely a will or estate administration in the New York County Surrogate's Court, or a church baptism from 1790.",
+   "William Robertson first appears in the 1798 New York directory as \"Wm. grocer, near air-furnace, Greenwich,\" and in 1801 as a grocer at Greenwich Street, corner of Harison. In 1803 Frederick Rhinelander leased a lot on Greenwich Street to \"William Robertson of said City Grocer.\" From 1808-09 until 1822-23 he kept a china store at 226 Greenwich Street, and a lease of 1813 calls him \"of No. 226 Greenwich Street ... Shop keeper.\" In 1805 a Thomas Robertson, cabinet-maker, had lived at the same address; the record does not say how they were related.",
+   "In February 1820 William Robertson and his wife Ann exchanged half shares of two Fourth Ward houses with John B. Robertson and his wife Catharine, by matching deeds. After 1823 William is listed at 226 Greenwich with no trade, which may mean he had retired from the store. He is last listed there in 1833-34 and is gone from the 1834-35 and 1835-36 directories.",
+   "He is the candidate father of John B. Robertson, but the case is only weak to likely. No directory puts the two men at the same address, and none says how they were related. William's disappearance from the directories in 1834 coincides with John B.'s departure for Illinois. If William died then, a New York County will or administration of 1833-36 is the record most likely to name John B. as his son."
+  ],
+  "sources": [
+   "Longworth's, Jones's and Mercein's New York directories, 1798-1836",
+   "NY County conveyances, Liber 137 pp.160-163; Liber 141 pp.430-433",
+   "NY County mortgages L.27 p.289, L.28 p.77 (1812)",
+   "1800, 1810, 1820, 1850 US census"
+  ]
+ },
+ "wship": {
+  "title": "William Robertson, ship carpenter",
+  "paras": [
+   "William Robertson was born in New York about 1787–88, by his age of 62 in 1850. In March 1812, described as a boat builder, he mortgaged a lot in the Fourth Ward, between Roosevelt and Chestnut Streets, to the administrator of Martha Dill. In May 1812 he and \"John Robertson ... Shoemaker\", who appears to be John B., mortgaged the whole lot together to the New York Society of Journeymen Ship Wrights.",
+   "He married Ann Stout at the Reformed Dutch Church on Christmas Day 1816. In 1820 he and John B. divided the lot by cross-deeds, William keeping the Roosevelt Street house; the census that year finds him there with Ann, two boys and a woman over 45. In 1823 he bought John B.'s Chestnut Street half. By the 1830s he worked as a ship carpenter in partnership with Samuel Webb, \"Webb & Robertson, shipwrights\", 92 Washington Street, and later at 121 Ludlow Street.",
+   "In 1850 he was 62, a ship carpenter with $11,000 in real estate, living with Ann, two daughters and two grandchildren. No record found names his parents. Because he and John B. were born within three years of each other and bought property together, he is shown on the tree as John B.'s probable brother; that link is an inference."
+  ],
+  "sources": [
+   "NY County mortgages L.27 p.289, L.28 p.77",
+   "Conveyances L.114 p.504, L.141 pp.430–436, L.170 p.87",
+   "NYGBR 1940 p.298",
+   "1820 and 1850 US census",
+   "Longworth 1835 p.692"
   ]
  }
 }
