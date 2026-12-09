@@ -3863,6 +3863,18 @@
    "image": "evidence/l-census1820-nyc-ward7-n343-john-b-robertson-crop.jpg",
    "transcript": null,
    "confidence": "Proven"
+  },
+  {
+   "claim": "Will of James Robertson, labourer, of New York: his \"two houses and lot\" bounded by Chesnut Street and Roosevelt Street, 12½ by 120 feet — the same lot William and John mortgaged in 1812 — go after his wife Alice's death to \"my grandson James Robertson one half\" and \"my grandsons William and John Robertson the other half to be equally divided between them\". Executors: wife Alice, William Rhodes merchant, Thomas Moore mariner.",
+   "title": "NY County Wills Liber 43 pp.55–57 (old p.70)",
+   "date": "1799-09-19",
+   "repository": "FamilySearch",
+   "citation": "Will dated 19 Sep 1799, proved 4 Nov 1799; DGS 005517115 imgs 65–66",
+   "url": null,
+   "access": "login",
+   "image": "evidence/q-wills-l43-p56-james-robertson-1799-will-grandsons-william-john.jpg",
+   "transcript": "to my grandson James Robertson one half thereof and my grandsons William and John Robertson the other half",
+   "confidence": "Proven"
   }
  ],
  "cath": [
@@ -6031,6 +6043,18 @@
    "image": "evidence/k-census1850-nyc-ward10-p220-william-robertson-crop.jpg",
    "transcript": "William Robertson 62 M Ship Carpenter $11,000 New York",
    "confidence": "Proven"
+  },
+  {
+   "claim": "Will of James Robertson, labourer, of New York: his \"two houses and lot\" bounded by Chesnut Street and Roosevelt Street, 12½ by 120 feet — the same lot William and John mortgaged in 1812 — go after his wife Alice's death to \"my grandson James Robertson one half\" and \"my grandsons William and John Robertson the other half to be equally divided between them\". Executors: wife Alice, William Rhodes merchant, Thomas Moore mariner.",
+   "title": "NY County Wills Liber 43 pp.55–57 (old p.70)",
+   "date": "1799-09-19",
+   "repository": "FamilySearch",
+   "citation": "Will dated 19 Sep 1799, proved 4 Nov 1799; DGS 005517115 imgs 65–66",
+   "url": null,
+   "access": "login",
+   "image": "evidence/q-wills-l43-p56-james-robertson-1799-will-grandsons-william-john.jpg",
+   "transcript": "to my grandson James Robertson one half thereof and my grandsons William and John Robertson the other half",
+   "confidence": "Proven"
   }
  ],
  "arob": [
@@ -6060,6 +6084,18 @@
   }
  ],
  "ufather": [
+  {
+   "claim": "James Robertson's 1799 will calls William and John his grandsons, so their father was a child of James — most likely a son who died before 1799, or the one son named, Daniel Robertson, stone mason. The will does not say which.",
+   "title": "NY County Wills Liber 43 pp.55–57",
+   "date": "1799",
+   "repository": "FamilySearch",
+   "citation": "DGS 005517115 imgs 65–66",
+   "url": null,
+   "access": "login",
+   "image": "evidence/q-wills-l43-p56-james-robertson-1799-will-grandsons-william-john.jpg",
+   "transcript": null,
+   "confidence": "Likely"
+  },
   {
    "claim": "Frederick Rhinelander leases to \"William Robertson of said City Grocer\" lot no. 7, 4th Ward, fronting Greenwich Street, 21 years.",
    "title": "NY County conveyances Liber 137 pp.160-161, Rhinelander lease to William Robertson",
@@ -6299,6 +6335,70 @@
    "image": null,
    "transcript": null,
    "confidence": "Weak"
+  }
+ ],
+ "jamessr": [
+  {
+   "claim": "Opening of the will: James Robertson of the City of New York, labourer. The only child named is \"my Son Daniel Robertson of New York\", stone mason, beyond what he had already been given.",
+   "title": "NY County Wills Liber 43 p.55",
+   "date": "1799-09-19",
+   "repository": "FamilySearch",
+   "citation": "DGS 005517115 img 65",
+   "url": null,
+   "access": "login",
+   "image": "evidence/q-wills-l43-p55-james-robertson-1799-will-opening-oldp70.jpg",
+   "transcript": null,
+   "confidence": "Proven"
+  },
+  {
+   "claim": "Will of James Robertson, labourer, of New York: his \"two houses and lot\" bounded by Chesnut Street and Roosevelt Street, 12½ by 120 feet — the same lot William and John mortgaged in 1812 — go after his wife Alice's death to \"my grandson James Robertson one half\" and \"my grandsons William and John Robertson the other half to be equally divided between them\". Executors: wife Alice, William Rhodes merchant, Thomas Moore mariner.",
+   "title": "NY County Wills Liber 43 pp.55–57 (old p.70)",
+   "date": "1799-09-19",
+   "repository": "FamilySearch",
+   "citation": "Will dated 19 Sep 1799, proved 4 Nov 1799; DGS 005517115 imgs 65–66",
+   "url": null,
+   "access": "login",
+   "image": "evidence/q-wills-l43-p56-james-robertson-1799-will-grandsons-william-john.jpg",
+   "transcript": "to my grandson James Robertson one half thereof and my grandsons William and John Robertson the other half",
+   "confidence": "Proven"
+  },
+  {
+   "claim": "Alice is to have $75 a year from the rents for life; $375 he received on marrying her is to be secured by a mortgage to heirs she names. The 1812 mortgage by William to the administrator of Martha Dill was for exactly $375, so it was probably that charge (inference).",
+   "title": "NY County Wills Liber 43 p.56",
+   "date": "1799-09-19",
+   "repository": "FamilySearch",
+   "citation": "DGS 005517115 img 66",
+   "url": null,
+   "access": "login",
+   "image": "evidence/q-wills-l43-p56-james-robertson-1799-will-chesnut-roosevelt-lot.jpg",
+   "transcript": null,
+   "confidence": "Proven"
+  },
+  {
+   "claim": "Will proved in the New York County Surrogate's Court, 4 Nov 1799.",
+   "title": "NY County Wills Liber 43 p.57",
+   "date": "1799-11-04",
+   "repository": "FamilySearch",
+   "citation": "DGS 005517115",
+   "url": null,
+   "access": "login",
+   "image": "evidence/q-wills-l43-p57-james-robertson-1799-probate-4nov1799.jpg",
+   "transcript": null,
+   "confidence": "Proven"
+  }
+ ],
+ "daniel": [
+  {
+   "claim": "\"My Son Daniel Robertson of New York\", stone mason, the only child named in his father James's will; he receives a small cash bequest. Whether he was William and John's father is unknown.",
+   "title": "NY County Wills Liber 43 p.55",
+   "date": "1799-09-19",
+   "repository": "FamilySearch",
+   "citation": "DGS 005517115 img 65",
+   "url": null,
+   "access": "login",
+   "image": "evidence/q-wills-l43-p55-james-robertson-1799-will-opening-oldp70.jpg",
+   "transcript": null,
+   "confidence": "Proven"
   }
  ]
 }

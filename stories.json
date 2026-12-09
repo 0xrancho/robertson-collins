@@ -230,9 +230,9 @@
   ]
  },
  "ufather": {
-  "title": "John B.'s father: still unknown",
+  "title": "John B.'s father: a son of James Robertson",
   "paras": [
-   "No record found yet names John B. Robertson's father. What the records do show is that John B. (born 10 June 1790) and a William Robertson, born about 1787–88 in New York, bought a lot between Roosevelt and Chestnut Streets together by May 1812, when they mortgaged it as \"William Robertson ... Boat Builder and John Robertson ... Shoemaker\". They split it into two houses in 1820, and in 1823 John B. sold William his half. That pattern fits brothers, though no record says so.",
+   "No record found yet names John B. Robertson's father, but his grandfather is now known. In 1799 James Robertson, a labourer, left his two houses on a lot between Chestnut and Roosevelt Streets to \"my grandsons William and John Robertson\" (half) and \"my grandson James Robertson\" (half). In 1812 William, a boat builder, and John, a shoemaker, held and mortgaged exactly that lot, and in 1820 they divided it. So John B.'s father was a child of James Robertson: most likely a son who died before 1799, or the one son James names, Daniel Robertson, stone mason.",
    "The only William Robertson in New York old enough to be their father is the Greenwich Street grocer and china merchant described below, and nothing yet ties him to either man. A second candidate, the brewer Griffith J. Robertson, was too young: the 1800 and 1810 censuses show no sons of the right ages. The record that would settle it is most likely a will or estate administration in the New York County Surrogate's Court, or a church baptism from 1790.",
    "William Robertson first appears in the 1798 New York directory as \"Wm. grocer, near air-furnace, Greenwich,\" and in 1801 as a grocer at Greenwich Street, corner of Harison. In 1803 Frederick Rhinelander leased a lot on Greenwich Street to \"William Robertson of said City Grocer.\" From 1808-09 until 1822-23 he kept a china store at 226 Greenwich Street, and a lease of 1813 calls him \"of No. 226 Greenwich Street ... Shop keeper.\" In 1805 a Thomas Robertson, cabinet-maker, had lived at the same address; the record does not say how they were related.",
    "In February 1820 William Robertson and his wife Ann exchanged half shares of two Fourth Ward houses with John B. Robertson and his wife Catharine, by matching deeds. After 1823 William is listed at 226 Greenwich with no trade, which may mean he had retired from the store. He is last listed there in 1833-34 and is gone from the 1834-35 and 1835-36 directories.",
@@ -258,6 +258,19 @@
    "NYGBR 1940 p.298",
    "1820 and 1850 US census",
    "Longworth 1835 p.692"
+  ]
+ },
+ "jamessr": {
+  "title": "James Robertson, labourer, and the houses on Roosevelt Street",
+  "paras": [
+   "James Robertson was a labourer in the City of New York who owned two houses on one lot running from Chestnut Street through to Roosevelt Street, twelve and a half feet wide and a hundred and twenty deep. On 19 September 1799 he made his will, and it was proved on 4 November 1799, so he died that autumn.",
+   "His wife Alice was to have the rents for her life, and $375 she had brought to the marriage was to be secured to heirs of her choosing. After her death the houses were to go to his three grandchildren: \"my grandson James Robertson one half\" and \"my grandsons William and John Robertson the other half to be equally divided between them\". The only child he names is his son Daniel, a stone mason, who had already been provided for.",
+   "Those grandsons William and John are the brothers who held exactly that lot in 1812, mortgaged it together, and divided it in 1820: William the ship carpenter and John B. Robertson, who took the family west to Illinois. That makes James Robertson John B.'s grandfather and Freeman Robertson's 5th-great-grandfather. The will does not say which of James's children was their parent."
+  ],
+  "sources": [
+   "NY County Wills Liber 43 pp.55–57 (1799)",
+   "NY County mortgages L.28 p.77 (1812)",
+   "Conveyances L.141 pp.430–436 (1820)"
   ]
  }
 }
