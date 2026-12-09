@@ -2209,6 +2209,78 @@
    "image": null,
    "transcript": null,
    "confidence": "Weak"
+  },
+  {
+   "claim": "Illinois death certificate: Zachary Taylor Allison, born 20 Sep 1855 in McDonough County, died 10 May 1941 in Riverside Township, Adams County; druggist; husband of Minnie Bridges; parents John Allison and Marie Provine; buried Amherst, Va. The informant was \"Mrs. Floyd Robertson, R.R. 2, Quincy\" (Sudie), which ties him to our line.",
+   "title": "Illinois death certificate, Adams Co., reg. no. 17976",
+   "date": "10 May 1941",
+   "repository": "FamilySearch",
+   "citation": "FS film 004008564 item 2, image 4/738; ark 3:1:3QSQ-G9K1-796V (index 1:1:NQ1J-TW5)",
+   "url": "https://www.familysearch.org/ark:/61903/1:1:NQ1J-TW5",
+   "access": "login",
+   "image": "evidence/u6-il-death-1941-zachary-taylor-allison.jpg",
+   "transcript": "Mrs. Floyd Robertson, R.R. 2 Quincy Ill.",
+   "confidence": "Proven"
+  },
+  {
+   "claim": "County history: John Allison (b. 1819) and \"Manah J. Provine\" had nine children, James A., John A., Zachary T., Matilda J., William B., Louisa, Virgil E., George W. and Annie F. Agrees with the death certificate on Zack's parents.",
+   "title": "History of McDonough County, Illinois (1885), p.715",
+   "date": "1885",
+   "repository": "Internet Archive",
+   "citation": "cu31924028805600 leaf 728",
+   "url": "https://archive.org/details/cu31924028805600/page/n728",
+   "access": "free",
+   "image": "evidence/u6-mcdonough-1885-p715-john-allison-scotland-twp.jpg",
+   "transcript": null,
+   "confidence": "Proven"
+  },
+  {
+   "claim": "1870 census, Scotland Twp, McDonough Co.: Zachary, 14, in the household of John Allison, 50, born Pennsylvania, and Maria, 40, born Indiana. Index only.",
+   "title": "1870 U.S. census, Scotland Twp, McDonough Co. IL",
+   "date": "1870",
+   "repository": "FamilySearch",
+   "citation": "ark:/61903/1:1:M6HD-5FH (index)",
+   "url": "https://www.familysearch.org/ark:/61903/1:1:M6HD-5FH",
+   "access": "login",
+   "image": null,
+   "transcript": null,
+   "confidence": "Likely"
+  },
+  {
+   "claim": "1880 census, Industry: \"Zachary Alison\", 24, single, farmer, living in the household of Sewel Hiatt. Index only (birthplace indexed as Indiana).",
+   "title": "1880 U.S. census, Industry, McDonough Co. IL, ED 161, sheet 408C",
+   "date": "1880",
+   "repository": "FamilySearch",
+   "citation": "ark:/61903/1:1:MXVX-HJY (index)",
+   "url": "https://www.familysearch.org/ark:/61903/1:1:MXVX-HJY",
+   "access": "login",
+   "image": null,
+   "transcript": null,
+   "confidence": "Likely"
+  },
+  {
+   "claim": "1900 census, Industry: \"J T Allison\", born Sep 1855 Illinois, married 1885, wife Minnie M., children Bernice S. and Gordon. Later censuses (index only) place Zack and Minnie in Nueces Co., Texas (1910, 1920) and Amherst Co., Virginia (1930, 1940).",
+   "title": "U.S. censuses 1900–1940 (indexes)",
+   "date": "1900–1940",
+   "repository": "FamilySearch",
+   "citation": "FamilySearch census indexes",
+   "url": null,
+   "access": "login",
+   "image": null,
+   "transcript": null,
+   "confidence": "Likely"
+  },
+  {
+   "claim": "The FamilySearch tree gives a marriage to Minnie Bridges on 12 Oct 1884 at Industry; no marriage record was found, and the 1900 census says they married in 1885.",
+   "title": "FamilySearch Family Tree, Zachery Taylor Allison 2ZS7-2XT",
+   "date": "",
+   "repository": "FamilySearch (tree)",
+   "citation": "tree 2ZS7-2XT",
+   "url": null,
+   "access": "tree-only",
+   "image": null,
+   "transcript": null,
+   "confidence": "Weak"
   }
  ],
  "sudie": [
@@ -4581,6 +4653,42 @@
    "image": null,
    "transcript": null,
    "confidence": "Weak"
+  },
+  {
+   "claim": "Licence to marry Mary Johnson, 9 Sep 1767.",
+   "title": "Names of Persons for whom Marriage Licenses were issued ... previous to 1784 (1860), p.82",
+   "date": "9 Sep 1767",
+   "repository": "Internet Archive",
+   "citation": "namesofpersonsfo00newyuoft leaf 93",
+   "url": "https://archive.org/details/namesofpersonsfo00newyuoft/page/n93",
+   "access": "free",
+   "image": "evidence/u4-ny-marriage-licenses-1860-p82-william-conrey-mary-johnson-1767.jpg",
+   "transcript": null,
+   "confidence": "Likely"
+  },
+  {
+   "claim": "Obituary: \"Mr. William Conrey, an old and respectable inhabitant of this city, aged 84\", so born 1732–33. The same page reports \"Mr. William Conrey, to Mrs. H. Stakes\" married, probably his son William the cabinetmaker (inference).",
+   "title": "New-York Weekly Museum, 26 Apr 1817, p.8",
+   "date": "26 Apr 1817",
+   "repository": "Internet Archive",
+   "citation": "sim_ladies-weekly-museum-or-polite-repository-of-amusement_1817-04-26_5_26 (PDF p.8)",
+   "url": "https://archive.org/details/sim_ladies-weekly-museum-or-polite-repository-of-amusement_1817-04-26_5_26",
+   "access": "free",
+   "image": "evidence/u4-ny-weekly-museum-1817-04-26-p8-william-conrey-death-and-marriage.jpg",
+   "transcript": "Mr. William Conrey, an old and respectable inhabitant of this city, aged 84",
+   "confidence": "Proven"
+  },
+  {
+   "claim": "Probably a son of John Conrey of Middletown NJ, whose 1774 will names sons William, Peter and Jonathan (see jconrey).",
+   "title": "Calendar of New Jersey Wills vol. VI, Lib. 26 p.392",
+   "date": "1774",
+   "repository": "Internet Archive",
+   "citation": "documentsrelatin35newj leaf 92",
+   "url": "https://archive.org/details/documentsrelatin35newj/page/n92",
+   "access": "free",
+   "image": "evidence/u4-nj-calendar-wills-v6-p91-john-conrey-middletown-1774-sons-william-peter-jonathan.jpg",
+   "transcript": null,
+   "confidence": "Likely"
   }
  ],
  "isaach": [
@@ -5385,6 +5493,102 @@
    "image": "evidence/t-stamford-probate-v7-p93-james-ferris-jr-1788-b-two-young-children.jpg",
    "transcript": "bringing up Two young Children",
    "confidence": "Likely"
+  },
+  {
+   "claim": "Lexington Alarm, April 1775: James Ferris, 6 days, in the Greenwich company that marched toward New York. Which James Ferris is not shown.",
+   "title": "Record of Service of Connecticut Men in the War of the Revolution (1889), pp.11–12",
+   "date": "Apr 1775",
+   "repository": "Internet Archive",
+   "citation": "recordofserviceo00conn leaves 34–35",
+   "url": "https://archive.org/details/recordofserviceo00conn/page/n35",
+   "access": "free",
+   "image": "evidence/u4-ct-record-of-service-1889-p12-greenwich-lexington-alarm-james-ferris.jpg",
+   "transcript": null,
+   "confidence": "Proven"
+  },
+  {
+   "claim": "\"Jeams Ferris, 2d\", Capt. George Peck's company, 9th militia regiment at New York, marched 13 Aug, discharged 27 Sep 1776. The \"2d\" shows more than one James in Greenwich.",
+   "title": "Record of Service of Connecticut Men (1889), pp.457–458",
+   "date": "1776",
+   "repository": "Internet Archive",
+   "citation": "recordofserviceo00conn leaves 480–481",
+   "url": "https://archive.org/details/recordofserviceo00conn/page/n481",
+   "access": "free",
+   "image": "evidence/u4-ct-record-of-service-1889-p458-jeams-ferris-2d-1776.jpg",
+   "transcript": "Jeams Ferris, 2d",
+   "confidence": "Proven"
+  },
+  {
+   "claim": "\"James Ferris, Sargt.\", Capt. George Peck's company, Col. John Mead's regiment, at Greenwich and Westchester, 1 Nov 1776–23 Jan 1777. This overlaps the Smith-company sergeancy, so probably a second James; Mead names Peck \"of Greenwich, Old Town\" (likely James c.1732–1810, inference).",
+   "title": "Record of Service of Connecticut Men (1889), p.490",
+   "date": "1776–77",
+   "repository": "Internet Archive",
+   "citation": "recordofserviceo00conn leaf 513",
+   "url": "https://archive.org/details/recordofserviceo00conn/page/n513",
+   "access": "free",
+   "image": "evidence/u4-ct-record-of-service-1889-p490-peek-co-james-ferris-sargt-1776-77.jpg",
+   "transcript": null,
+   "confidence": "Proven"
+  },
+  {
+   "claim": "Mead's company list: \"Smith, Charles, Captain, of Stanwich\", with Sergeants Jeremiah Chapman, James Ferris and Nathaniel Ferris. Places the Smith-company sergeant in Stanwich, the place Deborah was \"of\" (inference).",
+   "title": "Mead, Ye Historie of ye Town of Greenwich (1911), p.134",
+   "date": "1911",
+   "repository": "Internet Archive",
+   "citation": "yehistorieofyeto00mead_0 leaf 173",
+   "url": "https://archive.org/details/yehistorieofyeto00mead_0/page/n173",
+   "access": "free",
+   "image": "evidence/u4-mead-greenwich-1911-p134-capt-charles-smith-of-stanwich-sgt-james-ferris.jpg",
+   "transcript": null,
+   "confidence": "Likely"
+  },
+  {
+   "claim": "Mead's Ferris genealogy gives at least three Greenwich James Ferrises: James (about 1732–1810) with a son James d. before 1812; Nathaniel of Stanwich's son James, d. before 1807; and Samuel's son James, d. before 1807. Secondary compilation.",
+   "title": "Mead, Ye Historie of ye Town of Greenwich (1911), p.541",
+   "date": "1911",
+   "repository": "Internet Archive",
+   "citation": "yehistorieofyeto00mead_0 leaf 630",
+   "url": "https://archive.org/details/yehistorieofyeto00mead_0/page/n630",
+   "access": "free",
+   "image": "evidence/u4-mead-greenwich-1911-p541-james-ferris-1732-1810-son-james-d-before-1812.jpg",
+   "transcript": null,
+   "confidence": "Likely"
+  },
+  {
+   "claim": "DAR Patriot Index lists two James Ferrises of the right age, neither ours as printed: \"b c. 1732 d 5- -1810 m Mary\" (soldier, CT) and \"b 7-30-1734 d 2-25-1780 m Charity Thomas\" (PS NY).",
+   "title": "DAR Patriot Index (1966; 4th ptg 1973), p.234",
+   "date": "1966",
+   "repository": "Internet Archive",
+   "citation": "darpatriotindexm00daug leaf 249",
+   "url": "https://archive.org/details/darpatriotindexm00daug/page/n249",
+   "access": "free",
+   "image": "evidence/u5-dar-patriot-index-1966-p234-ferris-james-1734-1780-charity-thomas.jpg",
+   "transcript": null,
+   "confidence": "Proven"
+  },
+  {
+   "claim": "DAR lineage book: the James Ferris of 1734–1780 was a Westchester militiaman captured by the Queen's Rangers and held in the Sugar House; widow Charity. Different widow and place, so he is not ours.",
+   "title": "DAR Lineage Book vol. 18, no. 17698, p.255",
+   "date": "1897",
+   "repository": "Internet Archive",
+   "citation": "lineagebook1817daug leaf 278",
+   "url": "https://archive.org/details/lineagebook1817daug/page/n278",
+   "access": "free",
+   "image": "evidence/u5-dar-lineage-book-v18-p255-james-ferris-1734-1780-westchester.jpg",
+   "transcript": null,
+   "confidence": "Proven"
+  },
+  {
+   "claim": "Lead: the SAR membership-application index holds a \"James Ferris\", died 1780, spouse \"Mary Ferris\", on two applications (records 1054694 and 815747), and a \"Sergeant James Ferris\" died 1807. Index fields only; the applications were not read.",
+   "title": "SAR Membership Applications index (Ancestry collection 2204)",
+   "date": "",
+   "repository": "Ancestry",
+   "citation": "records 1054694, 815747, 340197",
+   "url": "https://www.ancestry.com/discoveryui-content/view/1054694:2204",
+   "access": "login",
+   "image": null,
+   "transcript": null,
+   "confidence": "Weak"
   }
  ],
  "georgew": [
@@ -6419,6 +6623,30 @@
    "image": null,
    "transcript": null,
    "confidence": "Weak"
+  },
+  {
+   "claim": "1790 census, Montgomerie Ward: \"Robertson, William\", one man 16 or over, one boy under 16, one woman; Robert Robertson (perhaps the co-executor) on the same page. Likely William the mariner, Catharine and son William (b. 1789). Only one boy is listed, which is mildly against John B. (b. June 1790) being William's son.",
+   "title": "Heads of Families at the First Census, 1790: New York (1908), p.120",
+   "date": "1790",
+   "repository": "Internet Archive",
+   "citation": "headsoffamiliesa07unit leaf 139",
+   "url": "https://archive.org/details/headsoffamiliesa07unit/page/n139",
+   "access": "free",
+   "image": "evidence/u1-census1790-nyc-montgomery-p120-william-robertson-1-1-1.jpg",
+   "transcript": null,
+   "confidence": "Likely"
+  },
+  {
+   "claim": "No Revolutionary record found for him: no William Robertson on the Jersey prison-ship list (R pages read), none of New York in the Continental letter-of-marque bonds, nor among Marine Society members 1770–1802.",
+   "title": "A Christmas Reminder (1888), pp.48–51",
+   "date": "1776–1783",
+   "repository": "Internet Archive",
+   "citation": "christmasreminde00soci leaves 53–56",
+   "url": "https://archive.org/details/christmasreminde00soci/page/n53",
+   "access": "free",
+   "image": "evidence/u1-christmas-reminder-1888-p48-49-r-names.jpg",
+   "transcript": null,
+   "confidence": "Likely"
   }
  ],
  "jamessr": [
@@ -6493,6 +6721,18 @@
    "image": "evidence/s-longworth-1799-p194-jonathan-conrey-15-chesnut.jpg",
    "transcript": null,
    "confidence": "Likely"
+  },
+  {
+   "claim": "Fernow, NY State Archives vol. 15 p.242: a Daniel Robertson and a James Robertson in Capt. Daniel Neven's company of Malcom's Additional Continental Regiment (Lt. Col. Aaron Burr), both first mustered Nov 1777 and enlisted for the war; James made corporal Dec 1777. The regiment took in some New York City men. Nothing ties these soldiers to our labourer and stonecutter.",
+   "title": "Malcom's Additional Continental Regiment, muster rolls (Fernow vol. 15)",
+   "date": "1777–1779",
+   "repository": "Internet Archive",
+   "citation": "Documents Relating to the Colonial History of NY vol. 15 p.242",
+   "url": null,
+   "access": "free",
+   "image": "evidence/u2-fernow-v15-p242-malcom-nevens-co-daniel-james-robertson.jpg",
+   "transcript": null,
+   "confidence": "Weak"
   }
  ],
  "daniel": [
@@ -6519,6 +6759,18 @@
    "image": "evidence/s-longworth-1799-p331-daniel-robertson-stonecutter.jpg",
    "transcript": null,
    "confidence": "Likely"
+  },
+  {
+   "claim": "Fernow, NY State Archives vol. 15 p.242: a Daniel Robertson and a James Robertson in Capt. Daniel Neven's company of Malcom's Additional Continental Regiment (Lt. Col. Aaron Burr), both first mustered Nov 1777 and enlisted for the war; James made corporal Dec 1777. The regiment took in some New York City men. Nothing ties these soldiers to our labourer and stonecutter.",
+   "title": "Malcom's Additional Continental Regiment, muster rolls (Fernow vol. 15)",
+   "date": "1777–1779",
+   "repository": "Internet Archive",
+   "citation": "Documents Relating to the Colonial History of NY vol. 15 p.242",
+   "url": null,
+   "access": "free",
+   "image": "evidence/u2-fernow-v15-p242-malcom-nevens-co-daniel-james-robertson.jpg",
+   "transcript": null,
+   "confidence": "Weak"
   }
  ],
  "crasbridge": [
@@ -6545,6 +6797,676 @@
    "image": "evidence/t-wills-l41-p310-oldp429-william-robertson-mariner-1792-bequests.jpg",
    "transcript": "to my beloved wife Catherine during her widowhood",
    "confidence": "Proven"
+  },
+  {
+   "claim": "Why Thomas and Catharine Rasbridge are probably her parents (inference): the surname is rare, theirs is the only Rasbridge family in New York records 1778–1807, and Thomas lived until 1807, so the Catharine who married in 1787 was not his wife and is most simply their daughter, named for her mother. No record names her as their daughter.",
+   "title": "Synthesis of Trinity registers, directories and probate",
+   "date": "1778–1807",
+   "repository": "Trinity Church Archives",
+   "citation": "see trasbridge evidence",
+   "url": null,
+   "access": "free",
+   "image": null,
+   "transcript": null,
+   "confidence": "Likely"
+  },
+  {
+   "claim": "1790 census, Montgomerie Ward: William Robertson, one man 16 or over, one boy under 16, one woman. The only William Robertson household in the city of that shape; it fits William, Catharine and their son William (b. 1789).",
+   "title": "Heads of Families at the First Census, 1790: New York (1908), p.120",
+   "date": "1790",
+   "repository": "Internet Archive",
+   "citation": "headsoffamiliesa07unit leaf 139",
+   "url": "https://archive.org/details/headsoffamiliesa07unit/page/n139",
+   "access": "free",
+   "image": "evidence/u1-census1790-nyc-montgomery-p120-william-robertson-1-1-1.jpg",
+   "transcript": null,
+   "confidence": "Likely"
+  },
+  {
+   "claim": "\"Moore widow Catherine, 22 Chesnut\" in 1813: a widow Catherine Moore on the street where James Robertson's houses, left to her sons, stood.",
+   "title": "Longworth's New York Directory, 1813 (38th), p.232",
+   "date": "1813",
+   "repository": "Internet Archive",
+   "citation": "longworthsameric3818long leaf 243",
+   "url": "https://archive.org/details/longworthsameric3818long/page/n243",
+   "access": "free",
+   "image": "evidence/u3-longworth-nyc-directory-1813-p232-moore-widow-catherine-22-chesnut.jpg",
+   "transcript": "Moore widow Catherine, 22 Chesnut",
+   "confidence": "Likely"
+  },
+  {
+   "claim": "\"Moore widow Catherine, 22 Chesnut\" again in 1815.",
+   "title": "Longworth's New York Directory, 1815 (40th), p.316",
+   "date": "1815",
+   "repository": "Internet Archive",
+   "citation": "longworthsameric4018long leaf 325",
+   "url": "https://archive.org/details/longworthsameric4018long/page/n325",
+   "access": "free",
+   "image": "evidence/u1-longworth-1815-p316-moore-widow-catherine-22-chesnut.jpg",
+   "transcript": "Moore widow Catherine, 22 Chesnut",
+   "confidence": "Likely"
+  },
+  {
+   "claim": "\"Moore Widow Catharine, 40 Lumber\" in 1805, the year Thomas Moore, mariner, is gone from the directory. Possibly her; not proven.",
+   "title": "Jones's New-York Mercantile and General Directory, 1805, p.301",
+   "date": "1805",
+   "repository": "Internet Archive",
+   "citation": "jonessnewyorkmer00jone leaf 320",
+   "url": "https://archive.org/details/jonessnewyorkmer00jone/page/n320",
+   "access": "free",
+   "image": "evidence/u1-jones-1805-p301-moore-widow-catharine-40-lumber.jpg",
+   "transcript": null,
+   "confidence": "Weak"
+  },
+  {
+   "claim": "In 1817–18 the directory has \"Moore widow Margaret, 11 Chesnut\" and no Catherine: a different widow or a misprint. Unresolved.",
+   "title": "Longworth's New York Directory, 1817, p.317",
+   "date": "1817",
+   "repository": "Internet Archive",
+   "citation": "longworthsameric1817newy leaf 344",
+   "url": "https://archive.org/details/longworthsameric1817newy/page/n344",
+   "access": "free",
+   "image": "evidence/u1-longworth-1817-p317-moore-widow-margaret-11-chesnut.jpg",
+   "transcript": null,
+   "confidence": "Weak"
+  }
+ ],
+ "jallison": [
+  {
+   "claim": "County history: John Allison, son of John, was born in Washington County, Pennsylvania, on 31 January 1819 and married \"Manah J. Provine\" on 30 December 1847; their nine children include Zachary T.",
+   "title": "History of McDonough County, Illinois (1885), p.715",
+   "date": "1885",
+   "repository": "Internet Archive",
+   "citation": "cu31924028805600 leaf 728",
+   "url": "https://archive.org/details/cu31924028805600/page/n728",
+   "access": "free",
+   "image": "evidence/u6-mcdonough-1885-p715-john-allison-scotland-twp.jpg",
+   "transcript": null,
+   "confidence": "Proven"
+  },
+  {
+   "claim": "1870 census, Scotland Twp: John Allison, 50, born Pennsylvania; Maria, 40, born Indiana; James 21, John 18, Andrew 16, Zachary 14, Clotilda 12, William 10, Louisa 8, Virgil 6, George 3. Index only.",
+   "title": "1870 U.S. census, Scotland Twp, McDonough Co. IL, dwelling 20",
+   "date": "1870",
+   "repository": "FamilySearch",
+   "citation": "ark:/61903/1:1:M6HD-5FH (index)",
+   "url": "https://www.familysearch.org/ark:/61903/1:1:M6HD-5FH",
+   "access": "login",
+   "image": null,
+   "transcript": null,
+   "confidence": "Likely"
+  },
+  {
+   "claim": "California county birth and death records name \"John Allison & Maria (J.) Provine\" as parents of six of Zack's siblings (Andrew G., George W., Dollie Clotilda J. Knight, Virgil E., William B., Annie F.). Index only.",
+   "title": "California County Birth and Death Records (index)",
+   "date": "",
+   "repository": "FamilySearch",
+   "citation": "FamilySearch index",
+   "url": null,
+   "access": "login",
+   "image": null,
+   "transcript": null,
+   "confidence": "Likely"
+  },
+  {
+   "claim": "County history sketch of John Allison Jr. of Walnut Grove Twp: \"son of John and Maria (Provine) Allison\", whose parents were living in Scotland Twp in 1885. OCR text only.",
+   "title": "History of McDonough County, Illinois (1885), p.1033",
+   "date": "1885",
+   "repository": "Internet Archive",
+   "citation": "cu31924028805600 (OCR text)",
+   "url": "https://archive.org/details/cu31924028805600",
+   "access": "free",
+   "image": null,
+   "transcript": null,
+   "confidence": "Likely"
+  },
+  {
+   "claim": "Death 29 Dec 1899 at Mesa, Arizona, and birthplace Strabane Twp come from the FamilySearch tree only; no record seen.",
+   "title": "FamilySearch Family Tree, John Allison 2ZS7-L7C",
+   "date": "",
+   "repository": "FamilySearch (tree)",
+   "citation": "tree 2ZS7-L7C",
+   "url": null,
+   "access": "tree-only",
+   "image": null,
+   "transcript": null,
+   "confidence": "Weak"
+  }
+ ],
+ "mprovine": [
+  {
+   "claim": "Zack's death certificate gives his mother's maiden name as \"Marie Provine\", birthplace unknown.",
+   "title": "Illinois death certificate, Adams Co., reg. no. 17976",
+   "date": "10 May 1941",
+   "repository": "FamilySearch",
+   "citation": "FS film 004008564 item 2, image 4/738",
+   "url": "https://www.familysearch.org/ark:/61903/1:1:NQ1J-TW5",
+   "access": "login",
+   "image": "evidence/u6-il-death-1941-zachary-taylor-allison.jpg",
+   "transcript": "Marie Provine",
+   "confidence": "Proven"
+  },
+  {
+   "claim": "Ira Bridges notes the death of \"Mrs John Allison\" on 17 June 1897; she had visited Minnie in 1895–96 and \"left for home\". That she is Zack's mother is inference.",
+   "title": "Ira C. Bridges journal, book 1",
+   "date": "17 Jun 1897",
+   "repository": "Ira's journal",
+   "citation": "transcriptions/ira-journal-pp180-253.md lines 624–626",
+   "url": null,
+   "access": "offline",
+   "image": null,
+   "transcript": "Mrs John Allison Died",
+   "confidence": "Likely"
+  },
+  {
+   "claim": "Family history: Sarah Walker, born 1800, married Alexander Provine in Indiana on 18 June 1829; their children were Maria, Sarah and William W. Provine. Sarah was a granddaughter of Robert Telford (b. Tyrone 1733, d. Kentucky 1823). OCR text only.",
+   "title": "Maxwell History and Genealogy (Houston, 1916), pp.380–382",
+   "date": "1916",
+   "repository": "Internet Archive",
+   "citation": "maxwellhistoryge00hous (OCR text)",
+   "url": "https://archive.org/details/maxwellhistoryge00hous",
+   "access": "free",
+   "image": null,
+   "transcript": null,
+   "confidence": "Likely"
+  }
+ ],
+ "jallisonsr": [
+  {
+   "claim": "County history: \"In May, 1835, John Allison, Jr., came to Industry township\"; in December he moved to section 31, Scotland Twp, and died 29 Dec 1852. He was a son of James Allison, who \"was a judge in Washington county\" for twenty years. The same book gives his death as 1859 on p.715, and its birth year (\"1871\") is a misprint.",
+   "title": "History of McDonough County, Illinois (1885), p.731",
+   "date": "1885",
+   "repository": "Internet Archive",
+   "citation": "cu31924028805600 leaf 744",
+   "url": "https://archive.org/details/cu31924028805600/page/n744",
+   "access": "free",
+   "image": "evidence/u6-mcdonough-1885-p731-john-allison-jr-1835.jpg",
+   "transcript": "In May, 1835, John Allison, Jr., came to Industry township",
+   "confidence": "Likely"
+  },
+  {
+   "claim": "1850 census, McDonough Co., p.305, family 1056: John Allison, 69, farmer, born Pennsylvania; Jane, 61, born Maryland; with Andrew, Margaret, Jane Standers (23) and others. Read on the image.",
+   "title": "1850 U.S. census, McDonough Co. IL, p.305, dwelling/family 1056",
+   "date": "9 Oct 1850",
+   "repository": "FamilySearch",
+   "citation": "ark:/61903/1:1:M8R3-84C; image 459/492",
+   "url": "https://www.familysearch.org/ark:/61903/1:1:M8R3-84C",
+   "access": "login",
+   "image": null,
+   "transcript": null,
+   "confidence": "Proven"
+  },
+  {
+   "claim": "Washington County history: \"William and John Allison, sons of James Allison, Sr., emigrated in 1834 to McDonough County, Ill., where they lived and died.\" OCR text only.",
+   "title": "Crumrine, History of Washington County, Pennsylvania (1882), pp.707–708",
+   "date": "1882",
+   "repository": "Internet Archive",
+   "citation": "historyofwashing00crum (OCR text)",
+   "url": "https://archive.org/details/historyofwashing00crum",
+   "access": "free",
+   "image": null,
+   "transcript": null,
+   "confidence": "Likely"
+  },
+  {
+   "claim": "Second Washington County history, sketch of Jonathan Allison: of Col. James's children, John \"in 1834 went to Illinois, where his descendants are yet to be found\".",
+   "title": "Beers, Commemorative Biographical Record of Washington County, Pennsylvania (1893), p.204",
+   "date": "1893",
+   "repository": "Internet Archive",
+   "citation": "commemorativebio00jhbe_0 leaf 209",
+   "url": "https://archive.org/details/commemorativebio00jhbe_0/page/n209",
+   "access": "free",
+   "image": "evidence/u6-beers-1893-p204-james-allison-children.jpg",
+   "transcript": null,
+   "confidence": "Likely"
+  }
+ ],
+ "janeallison": [
+  {
+   "claim": "Jane, 61, born Maryland, is listed second in John Allison's household (he 69, born Pennsylvania). Her maiden name is not given; the tree's \"Sarah Jane Lutton, d. 1849\" conflicts with this and has no source.",
+   "title": "1850 U.S. census, McDonough Co. IL, p.305, dwelling/family 1056",
+   "date": "9 Oct 1850",
+   "repository": "FamilySearch",
+   "citation": "ark:/61903/1:1:M8R3-84C; image 459/492",
+   "url": "https://www.familysearch.org/ark:/61903/1:1:M8R3-84C",
+   "access": "login",
+   "image": null,
+   "transcript": null,
+   "confidence": "Proven"
+  }
+ ],
+ "colallison": [
+  {
+   "claim": "State account of James Allison, late sub-lieutenant of Washington County: £2 2s paid to sundry persons for summoning officers to rendezvous \"in order to march against the Sanduskies\", and pay for his service as sub-lieutenant from 9 July 1782 to 1 April 1783. Shows he raised men for the 1782 Sandusky expedition; it does not show that he marched.",
+   "title": "Pennsylvania Archives, 3rd ser., vol. 7 (1896), p.142",
+   "date": "1782–83",
+   "repository": "Internet Archive",
+   "citation": "pennsylvaniaser307harruoft leaf 151",
+   "url": "https://archive.org/details/pennsylvaniaser307harruoft/page/n151",
+   "access": "free",
+   "image": "evidence/u6-pa-archives-s3v7-p142-james-allison-sub-lieutenant.jpg",
+   "transcript": "for summoning officers to rendezvous at certain places, in order to march against the Sanduskies",
+   "confidence": "Proven"
+  },
+  {
+   "claim": "Civil list: \"James Allison (vice Leet, resigned) March 30, 1782\" among the sub-lieutenants of Washington County; county commissioner 1 Nov 1784; associate judge commissioned 17 Aug 1791. OCR text only.",
+   "title": "Crumrine, History of Washington County, Pennsylvania (1882), civil lists",
+   "date": "1882",
+   "repository": "Internet Archive",
+   "citation": "historyofwashing00crum (OCR text)",
+   "url": "https://archive.org/details/historyofwashing00crum",
+   "access": "free",
+   "image": null,
+   "transcript": null,
+   "confidence": "Likely"
+  },
+  {
+   "claim": "A 3d Battalion, Washington County militia return (Capt. Charles Bildernack's company) was sworn \"before me this 30th day Septr. 1782. JAMES ALLISON.\" OCR text only.",
+   "title": "Pennsylvania Archives, 6th ser., vol. 2",
+   "date": "1782",
+   "repository": "Internet Archive",
+   "citation": "6thpennsylvaniaarch02harruoft (OCR text)",
+   "url": "https://archive.org/details/6thpennsylvaniaarch02harruoft",
+   "access": "free",
+   "image": null,
+   "transcript": null,
+   "confidence": "Likely"
+  },
+  {
+   "claim": "Will of James Allison of Washington County, dated 18 July 1820, proved 24 Aug 1820: wife Mary; the mansion tract to son Andrew; lots to sons William and Thomas; \"to my son John Allison his heirs and assigns forever\" the part of plot No. 5 he lives on; legacies to son James, son George and the Craighead and McElroy families.",
+   "title": "Washington Co. PA Will Book 3, pp.373–376 (typescript copy)",
+   "date": "18 Jul 1820",
+   "repository": "FamilySearch",
+   "citation": "DGS 5537969 images 200–201 (Pennsylvania Probate Records)",
+   "url": null,
+   "access": "login",
+   "image": "evidence/u6-washington-pa-willbook3-p373-james-allison-1820-a.jpg",
+   "transcript": "to my son John Allison his heirs and assigns forever",
+   "confidence": "Proven"
+  },
+  {
+   "claim": "Second page of the will and its probate, 24 Aug 1820 (\"James Allison, Esquire, late of the County\"). The right edge of the capture is partly cut.",
+   "title": "Washington Co. PA Will Book 3, p.375",
+   "date": "24 Aug 1820",
+   "repository": "FamilySearch",
+   "citation": "DGS 5537969 image 201",
+   "url": null,
+   "access": "login",
+   "image": "evidence/u6-washington-pa-willbook3-p375-james-allison-1820-b.jpg",
+   "transcript": null,
+   "confidence": "Proven"
+  },
+  {
+   "claim": "Will index: an entry for James [surname cut off] probated 24 Aug 1820, vol. 3, p.373, matching the Allison will.",
+   "title": "Washington Co. PA Index to Wills A–L",
+   "date": "1820",
+   "repository": "FamilySearch",
+   "citation": "DGS 5537966 image 19",
+   "url": null,
+   "access": "login",
+   "image": "evidence/u6-washington-pa-will-index-a-j.jpg",
+   "transcript": null,
+   "confidence": "Likely"
+  },
+  {
+   "claim": "Settlement and family: Col. James Allison came from Cecil Co., Maryland, in the fall of 1773, wintered at the Forks of the Yough and settled on Chartiers Creek in spring 1774; married a daughter of James Bradford; justice, assemblyman, elder under Rev. John McMillan, associate judge until his death aged 77; eight children. OCR text only (secondary).",
+   "title": "Crumrine, History of Washington County, Pennsylvania (1882), pp.707–708",
+   "date": "1882",
+   "repository": "Internet Archive",
+   "citation": "historyofwashing00crum (OCR text)",
+   "url": "https://archive.org/details/historyofwashing00crum",
+   "access": "free",
+   "image": null,
+   "transcript": null,
+   "confidence": "Likely"
+  },
+  {
+   "claim": "Family sketch (secondary): grandfather James Allison, native of Ireland, came to Washington County from Cecil Co., Maryland, on 26 Oct 1773; associate judge; member of the Supreme Executive Council 1789; voted for abolition; ruling elder of McMillan's church; trustee of Jefferson College.",
+   "title": "Beers, Commemorative Biographical Record of Washington County, Pennsylvania (1893), pp.204–205",
+   "date": "1893",
+   "repository": "Internet Archive",
+   "citation": "commemorativebio00jhbe_0 leaf 209",
+   "url": "https://archive.org/details/commemorativebio00jhbe_0/page/n209",
+   "access": "free",
+   "image": "evidence/u6-beers-1893-p204-james-allison-children.jpg",
+   "transcript": null,
+   "confidence": "Likely"
+  },
+  {
+   "claim": "Memorial of his son James Allison Jr. (secondary): \"Immediately after the revolutionary war\" his father represented Washington County in the legislature, voted for the abolition act of 1788, and the family kept his 1792 abolition-society certificate. OCR text only.",
+   "title": "History of Beaver County (Bausman, 1904), p.338, and a Beaver memorial",
+   "date": "1904",
+   "repository": "Internet Archive",
+   "citation": "cu31924083543821 (OCR text)",
+   "url": "https://archive.org/details/cu31924083543821",
+   "access": "free",
+   "image": null,
+   "transcript": null,
+   "confidence": "Likely"
+  },
+  {
+   "claim": "1778: the Virginia (Yohogania County) court attached road viewers, James Allison among them, for contempt; James Allison located \"in Chartiers\". OCR text only.",
+   "title": "Canonsburg Centennial volume",
+   "date": "1778",
+   "repository": "Internet Archive",
+   "citation": "(OCR text)",
+   "url": null,
+   "access": "free",
+   "image": null,
+   "transcript": null,
+   "confidence": "Weak"
+  },
+  {
+   "claim": "Death 24 July 1820. Find a Grave index seen through FamilySearch; no grave image seen.",
+   "title": "Find a Grave index (via FamilySearch)",
+   "date": "1820",
+   "repository": "Find a Grave",
+   "citation": "index entry via FamilySearch",
+   "url": null,
+   "access": "login",
+   "image": null,
+   "transcript": null,
+   "confidence": "Likely"
+  }
+ ],
+ "mbradford": [
+  {
+   "claim": "Her husband's will of 18 July 1820 names his wife as Mary and provides her a clock, maintenance and a servant, to be kept by son Andrew.",
+   "title": "Washington Co. PA Will Book 3, pp.373–376 (typescript copy)",
+   "date": "18 Jul 1820",
+   "repository": "FamilySearch",
+   "citation": "DGS 5537969 images 200–201",
+   "url": null,
+   "access": "login",
+   "image": "evidence/u6-washington-pa-willbook3-p373-james-allison-1820-a.jpg",
+   "transcript": null,
+   "confidence": "Proven"
+  },
+  {
+   "claim": "Col. James Allison married a daughter of James Bradford; David Bradford of the Whiskey Insurrection was her brother. OCR text only (secondary). Beers (1893) calls her Jane.",
+   "title": "Crumrine, History of Washington County, Pennsylvania (1882), pp.707–708",
+   "date": "1882",
+   "repository": "Internet Archive",
+   "citation": "historyofwashing00crum (OCR text)",
+   "url": "https://archive.org/details/historyofwashing00crum",
+   "access": "free",
+   "image": null,
+   "transcript": null,
+   "confidence": "Likely"
+  },
+  {
+   "claim": "Lead only: WikiTree gives a marriage of James Allison and Mary Bradford in 1769, Cecil Co., Maryland; the FamilySearch tree gives her as Mary Jane Bradford, 1748–1833.",
+   "title": "WikiTree Allison-1585; FamilySearch tree 94N3-9RN",
+   "date": "1769",
+   "repository": "FamilySearch (tree)",
+   "citation": "WikiTree Allison-1585; tree 94N3-9RN",
+   "url": null,
+   "access": "tree-only",
+   "image": null,
+   "transcript": null,
+   "confidence": "Weak"
+  }
+ ],
+ "trasbridge": [
+  {
+   "claim": "Printed list of Trinity baptisms: Thomas and Catherine Rasbridge, parents of Eleanor (sponsor Phebe Kelly, 20 Dec 1778) and Ann (sponsor Lawrence Kelly, 6 May 1781).",
+   "title": "O'Brien, In Old New York: the Irish dead in Trinity and St. Paul's churchyards (1928), p.189",
+   "date": "1778–1781",
+   "repository": "Internet Archive",
+   "citation": "inoldnewyork0000mich leaf 236",
+   "url": "https://archive.org/details/inoldnewyork0000mich/page/n236",
+   "access": "free",
+   "image": "evidence/u3-obrien-irish-dead-trinity-1928-p189-rasbridge-baptisms-1778-1781.jpg",
+   "transcript": null,
+   "confidence": "Proven"
+  },
+  {
+   "claim": "Trinity baptisms: Eleanor, born 13 Nov 1778, baptized 20 Dec 1778, father Thos., mother Cath. (sponsors James Croker, Phebe Kelley, Mary Leonard); Ann, born 25 Mar 1781, baptized 6 May 1781, father Thomas, mother Catharine (sponsors Lawrence Kelly, Phebe Sice, Margaret Sice). From the database; original not seen.",
+   "title": "Trinity Church registers (database)",
+   "date": "1778–1781",
+   "repository": "Trinity Church Archives",
+   "citation": "Trinity database ids 48121, 958 (baptism)",
+   "url": null,
+   "access": "free",
+   "image": null,
+   "transcript": null,
+   "confidence": "Proven"
+  },
+  {
+   "claim": "Trinity burial of \"Child, Rasbridge's\", parent Mr. Rasbridge, aged 21 months, 6 Sep 1780, Trinity Churchyard. By age this is Eleanor (inference).",
+   "title": "Trinity Church registers (database)",
+   "date": "6 Sep 1780",
+   "repository": "Trinity Church Archives",
+   "citation": "Trinity database id 12871 (burial)",
+   "url": null,
+   "access": "free",
+   "image": null,
+   "transcript": null,
+   "confidence": "Likely"
+  },
+  {
+   "claim": "New York marriage licence for John Briggs and Ruth Duncan, 13 Oct 1778: \"bondsmen: Thomas Rasbridge, of N.Y., and said John\". Places Thomas in the British-occupied city.",
+   "title": "The Archives of the Briggs Family (1880), p.116",
+   "date": "13 Oct 1778",
+   "repository": "Internet Archive",
+   "citation": "archivesofbriggs00brig leaf 141",
+   "url": "https://archive.org/details/archivesofbriggs00brig/page/n141",
+   "access": "free",
+   "image": "evidence/u3-briggs-archives-1880-p116-ny-marriage-bond-1778-bondsman-thomas-rasbridge.jpg",
+   "transcript": "bondsmen: Thomas Rasbridge, of N.Y., and said John",
+   "confidence": "Proven"
+  },
+  {
+   "claim": "1790 census, New York City, East Ward: \"Brassbridge, Thomas\", one free white male 16 or over, one free white female. That Brassbridge is Rasbridge is likely (rare name, same city).",
+   "title": "Heads of Families at the First Census, 1790: New York (1908), p.118",
+   "date": "1790",
+   "repository": "Internet Archive",
+   "citation": "cu31924090247028 leaf 123",
+   "url": "https://archive.org/details/cu31924090247028/page/n123",
+   "access": "free",
+   "image": "evidence/u3-census-1790-nyc-east-ward-p118-brassbridge-thomas.jpg",
+   "transcript": null,
+   "confidence": "Likely"
+  },
+  {
+   "claim": "\"Rasbridge, Thomas, tavern and boarding-house, 72 Congress-street\".",
+   "title": "Duncan, New-York Directory and Register for 1794, p.152",
+   "date": "1794",
+   "repository": "Internet Archive",
+   "citation": "newyorkdirectory00dunc leaf 169",
+   "url": "https://archive.org/details/newyorkdirectory00dunc/page/n169",
+   "access": "free",
+   "image": "evidence/u3-duncan-nyc-directory-1794-p152-rasbridge-thomas-tavern-72-congress-st.jpg",
+   "transcript": "Rasbridge, Thomas, tavern and boarding-house, 72 Congress-street",
+   "confidence": "Proven"
+  },
+  {
+   "claim": "\"Rasbridge, Thomas, tavern, 78 Pine\" in Longworth's directories for 1799, 1800 and 1801 (1800 page cut at the gutter).",
+   "title": "Longworth's New York Directory, 1799 p.326; 1800 p.307; 1801 p.257",
+   "date": "1799–1801",
+   "repository": "Internet Archive",
+   "citation": "bim_eighteenth-century_longworths-american-alm_longworth-david_1799 leaf 329; 1800 leaf 310; longworthsameric2618long leaf 260",
+   "url": "https://archive.org/details/longworthsameric2618long/page/n260",
+   "access": "free",
+   "image": "evidence/u3-longworth-nyc-directory-1799-p326-rasbridge-thomas-tavern-78-pine.jpg",
+   "transcript": "Rasbridge, Thomas, tavern, 78 Pine",
+   "confidence": "Proven"
+  },
+  {
+   "claim": "Letters of administration, 17 Sep 1794, on the estate of \"Thomas Rasbridge, Jr., New York City, mariner\", intestate, granted to his \"Father, Thomas, same place\".",
+   "title": "New-York Historical Society Collections 1905 (Abstracts of Wills vol. 14), p.361",
+   "date": "17 Sep 1794",
+   "repository": "Internet Archive",
+   "citation": "collectionsforye38newyuoft leaf 380",
+   "url": "https://archive.org/details/collectionsforye38newyuoft/page/n380",
+   "access": "free",
+   "image": "evidence/u3-nyhs-coll-v38-abstracts-wills-p361-admin-thomas-rasbridge-jr-1794.jpg",
+   "transcript": "Thomas Rasbridge, Jr., New York City, mariner",
+   "confidence": "Proven"
+  },
+  {
+   "claim": "Trinity burial of Thomas Rasbridge, 9 Apr 1807, aged 67 years, so born about 1740.",
+   "title": "Trinity Church registers (database)",
+   "date": "9 Apr 1807",
+   "repository": "Trinity Church Archives",
+   "citation": "Trinity database id 6367 (burial)",
+   "url": null,
+   "access": "free",
+   "image": null,
+   "transcript": null,
+   "confidence": "Likely"
+  },
+  {
+   "claim": "No Rasbridge (or variant) found in New York in the Revolution (vols. 1–2 and supplement), Sabine's Loyalists, the Ontario Loyalist-claim abstracts, the DAR Patriot Index or LoC newspapers 1770–1830. Searched by OCR text; a negative result.",
+   "title": "Revolutionary and Loyalist rolls (negative search)",
+   "date": "",
+   "repository": "Internet Archive",
+   "citation": "see u3-rasbridge.md coverage log",
+   "url": null,
+   "access": "free",
+   "image": null,
+   "transcript": null,
+   "confidence": "Likely"
+  },
+  {
+   "claim": "Lead only: in 18th-century English parish indexes the surname clusters on the Sussex and Kent coasts (Chichester, Sidlesham, West Dean, Dover, Deptford). No baptism of a Thomas Rasbridge c.1735–45 found.",
+   "title": "FreeREG parish register index (England)",
+   "date": "1729–1786",
+   "repository": "FreeREG",
+   "citation": "freereg.org.uk searches",
+   "url": null,
+   "access": "free",
+   "image": null,
+   "transcript": null,
+   "confidence": "Weak"
+  }
+ ],
+ "crasbridgesr": [
+  {
+   "claim": "Trinity baptisms name the mother of Eleanor (1778) as \"Cath.\" and of Ann (1781) as Catharine, wife of Thomas Rasbridge. Her maiden name is not given.",
+   "title": "Trinity Church registers (database)",
+   "date": "1778–1781",
+   "repository": "Trinity Church Archives",
+   "citation": "Trinity database ids 48121, 958 (baptism)",
+   "url": null,
+   "access": "free",
+   "image": null,
+   "transcript": null,
+   "confidence": "Proven"
+  },
+  {
+   "claim": "A Catharine Rasbridge was the victim in an assault-and-battery case; \"People's witnesses: Catharine Rasbridge, Henry O'Neil\". Seen only in OCR; date within 1797–1801 not read. Since the daughter was Mrs Robertson from 1787, this is probably the mother (inference).",
+   "title": "Kenneth Scott, New York City Court Records, 1797–1801 (1988)",
+   "date": "1797–1801",
+   "repository": "Internet Archive (lending library)",
+   "citation": "newyorkcitycourt00scot (OCR snippet)",
+   "url": "https://archive.org/details/newyorkcitycourt00scot",
+   "access": "login",
+   "image": null,
+   "transcript": null,
+   "confidence": "Weak"
+  }
+ ],
+ "tmoore": [
+  {
+   "claim": "\"Moore, Thomas, mariner, Gibbs'-alley\" in 1801; the same entry in 1798 (OCR only). He is the only Thomas Moore, mariner, in either year, so very probably the executor of James Robertson's 1799 will.",
+   "title": "Longworth's New York Directory, 1801, p.236",
+   "date": "1801",
+   "repository": "Internet Archive",
+   "citation": "longworthsameric2618long leaf 239; 1798: longworthsameric1798newy (OCR)",
+   "url": "https://archive.org/details/longworthsameric2618long/page/n239",
+   "access": "free",
+   "image": "evidence/u1-longworth-1801-p236-thomas-moore-mariner-gibbs-alley.jpg",
+   "transcript": "Moore, Thomas, mariner, Gibbs'-alley",
+   "confidence": "Likely"
+  },
+  {
+   "claim": "No Thomas Moore, mariner, in the 1805 directory, which lists a \"Widow Catharine\" Moore at 40 Lumber St. Suggests (does not prove) that he died between 1801 and 1805.",
+   "title": "Jones's New-York Mercantile and General Directory, 1805, p.301",
+   "date": "1805",
+   "repository": "Internet Archive",
+   "citation": "jonessnewyorkmer00jone leaf 320",
+   "url": "https://archive.org/details/jonessnewyorkmer00jone/page/n320",
+   "access": "free",
+   "image": "evidence/u1-jones-1805-p301-moore-widow-catharine-40-lumber.jpg",
+   "transcript": null,
+   "confidence": "Weak"
+  },
+  {
+   "claim": "No Revolutionary record can be tied to him: the Jersey prison-ship list has about eight Thomas Moores, too common a name to claim; a Thomas Moore joined the Marine Society in 1770, probably too old to be ours.",
+   "title": "A Christmas Reminder (1888) Jersey list; The Marine Society of the City of New York (1933)",
+   "date": "1770–1783",
+   "repository": "Internet Archive",
+   "citation": "christmasreminde00soci; marinesoc00mari (OCR)",
+   "url": null,
+   "access": "free",
+   "image": null,
+   "transcript": null,
+   "confidence": "Weak"
+  }
+ ],
+ "jconrey": [
+  {
+   "claim": "Will of John Conrey of Middletown, Monmouth Co., yeoman, 28 June 1774, proved 27 April 1784: sons William (2s.), Peter and Jonathan; daughters Ann and Mary; grandson \"John Conrey, son of Jonathan\"; daughter Sarah by his \"last wife, Ann\"; Peter Conrey administrator. Printed abstract.",
+   "title": "Calendar of New Jersey Wills vol. VI (NJ Archives 1st ser. vol. 35), Lib. 26 p.392, printed p.91",
+   "date": "28 Jun 1774",
+   "repository": "Internet Archive",
+   "citation": "documentsrelatin35newj leaf 92",
+   "url": "https://archive.org/details/documentsrelatin35newj/page/n92",
+   "access": "free",
+   "image": "evidence/u4-nj-calendar-wills-v6-p91-john-conrey-middletown-1774-sons-william-peter-jonathan.jpg",
+   "transcript": null,
+   "confidence": "Proven"
+  },
+  {
+   "claim": "Why his son William is William Conrey the NYC cartman (inference): Find a Grave gives the cartman a Middletown NJ birthplace and birth in 1732, his 1817 obituary says aged 84, and Jonathan and Peter Conrey both appear in New York beside him.",
+   "title": "Synthesis of NJ will, Find a Grave and NYC records",
+   "date": "1774–1817",
+   "repository": "Internet Archive",
+   "citation": "see wconrey evidence",
+   "url": null,
+   "access": "free",
+   "image": null,
+   "transcript": null,
+   "confidence": "Likely"
+  },
+  {
+   "claim": "Jonathan Conrey witnessed the will of Garret Schotler, \"late of the City of New York, Painter\", dated 9 May 1781 (proved 26 Sep 1785), and is described as \"Jonathan Conrey, of N. Y. City, Cartman\". The description comes from the 1785 probate; where the will was signed is not stated.",
+   "title": "NYHS Collections 1904 (Abstracts of Wills vol. 13), Lib. 38 p.165, printed p.201",
+   "date": "9 May 1781",
+   "repository": "Internet Archive",
+   "citation": "collectionsforye37newyuoft leaf 214",
+   "url": "https://archive.org/details/collectionsforye37newyuoft/page/n214",
+   "access": "free",
+   "image": "evidence/u4-nyhs-abstracts-wills-v37-p201-schotler-1781-witness-jonathan-conrey-cartman.jpg",
+   "transcript": "Jonathan Conrey, of N. Y. City, Cartman",
+   "confidence": "Proven"
+  },
+  {
+   "claim": "First Baptist Church, New York: dispersed during the war, its meeting house used as a stable; on 29 Apr 1788 Jonathan Conrey was elected deacon and declined; he served on the committee that called Benjamin Foster in July 1788; Peter Conrey was elected deacon in 1808; Jonathan \"deceased\" by 1813. OCR text only.",
+   "title": "Parkinson, Jubilee Sermon ... First Baptist Church in the City of New-York (1813)",
+   "date": "1788–1813",
+   "repository": "Internet Archive",
+   "citation": "jubileesermonco00park (OCR text)",
+   "url": "https://archive.org/details/jubileesermonco00park",
+   "access": "free",
+   "image": null,
+   "transcript": null,
+   "confidence": "Likely"
+  }
+ ],
+ "mjohnson": [
+  {
+   "claim": "Marriage licence issued 9 Sep 1767 to William Conrey and Mary Johnson (M.B. vol. XII p.32). That this is William the cartman is likely: his wife was Mary and their son Abraham was born in 1772.",
+   "title": "Names of Persons for whom Marriage Licenses were issued ... previous to 1784 (1860), p.82",
+   "date": "9 Sep 1767",
+   "repository": "Internet Archive",
+   "citation": "namesofpersonsfo00newyuoft leaf 93",
+   "url": "https://archive.org/details/namesofpersonsfo00newyuoft/page/n93",
+   "access": "free",
+   "image": "evidence/u4-ny-marriage-licenses-1860-p82-william-conrey-mary-johnson-1767.jpg",
+   "transcript": null,
+   "confidence": "Likely"
   }
  ]
 }
