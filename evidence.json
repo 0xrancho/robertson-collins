@@ -7763,6 +7763,18 @@
    "image": "evidence/c7-jdj-1958-12-14-p4-archie-collins-asst-principal.jpg",
    "transcript": null,
    "confidence": "Likely"
+  },
+  {
+   "claim": "'A. V. Collins, principal of Nebo high school', on the committee planning Community Unit District 10, to combine the Pearl, Nebo, Milton and Pittsfield high schools.",
+   "title": "Jacksonville Daily Journal, 24 Mar 1949",
+   "date": "1949-03-24",
+   "repository": "Internet Archive",
+   "citation": "jacksonville-daily-journal-1949-03-24 (snippet)",
+   "url": "https://archive.org/details/jacksonville-daily-journal-1949-03-24",
+   "access": "free",
+   "image": null,
+   "transcript": "A. V. Collins, principal of Nebo high school",
+   "confidence": "Likely"
   }
  ],
  "c_leota": [
@@ -7812,6 +7824,18 @@
    "access": "free",
    "image": null,
    "transcript": null,
+   "confidence": "Likely"
+  },
+  {
+   "claim": "Her father's two 1950 Who's Who sketches list his children: 'Wilma, Elma, Kenneth, William, Leota' (Chicago) and Wilma Mae, Elma Marie, Kenneth Wilbur, William Roswell, 'Leota Louise' (Politics).",
+   "title": "Who's Who in Chicago and Illinois (1950); Who's Who in United States Politics (1950)",
+   "date": "1950",
+   "repository": "Internet Archive",
+   "citation": "whoswhoinchicago0000vari; whoswhoinuniteds0000unse (lending-restricted; snippets)",
+   "url": "https://archive.org/details/whoswhoinuniteds0000unse",
+   "access": "offline",
+   "image": null,
+   "transcript": "Leota Louise",
    "confidence": "Likely"
   }
  ],
@@ -7863,6 +7887,30 @@
    "image": null,
    "transcript": null,
    "confidence": "Likely"
+  },
+  {
+   "claim": "'Collins, Sherman (Minnie Neese) Ch Archie, *Bertha, *Vinza': owner of 253 acres, Secs. 28–29, Martinsburg twp, Pleasant Hill R.R. 2, Farmers telephone; in the county since 1864; owned a Ford.",
+   "title": "Prairie Farmer's Directory of Pike and Calhoun Counties, Illinois (1919)",
+   "date": "1919",
+   "repository": "Internet Archive",
+   "citation": "prairiefarmersdi00inprai (OCR read)",
+   "url": "https://archive.org/details/prairiefarmersdi00inprai",
+   "access": "free",
+   "image": null,
+   "transcript": "Collins, Sherman (Minnie Neese) Ch Archie, *Bertha, *Vinza",
+   "confidence": "Proven"
+  },
+  {
+   "claim": "1950 census, Pleasant Hill village: Sherman L. Collins, 85, unable to work, and wife Minnie I., 79, married. He died two weeks later.",
+   "title": "1950 U.S. census, Pleasant Hill village, Pike Co. IL, ED 75-42, sheet 21, lines 12–13",
+   "date": "1950-04",
+   "repository": "National Archives",
+   "citation": "image 43290879-Illinois-032197-0023",
+   "url": "https://1950census.archives.gov/",
+   "access": "free",
+   "image": "evidence/c8-1950-census-pleasant-hill-ed75-42-sheet21-sherman-minnie-collins.jpg",
+   "transcript": null,
+   "confidence": "Proven"
   }
  ],
  "c_minnie": [
@@ -7901,6 +7949,18 @@
    "image": null,
    "transcript": null,
    "confidence": "Weak"
+  },
+  {
+   "claim": "1950 census, Pleasant Hill village: Sherman L. Collins, 85, unable to work, and wife Minnie I., 79, married. He died two weeks later.",
+   "title": "1950 U.S. census, Pleasant Hill village, Pike Co. IL, ED 75-42, sheet 21, lines 12–13",
+   "date": "1950-04",
+   "repository": "National Archives",
+   "citation": "image 43290879-Illinois-032197-0023",
+   "url": "https://1950census.archives.gov/",
+   "access": "free",
+   "image": "evidence/c8-1950-census-pleasant-hill-ed75-42-sheet21-sherman-minnie-collins.jpg",
+   "transcript": null,
+   "confidence": "Proven"
   }
  ],
  "c_vinza": [
@@ -7989,6 +8049,30 @@
    "image": null,
    "transcript": null,
    "confidence": "Weak"
+  },
+  {
+   "claim": "1950 census, rural Pleasant Hill twp: Bertha Ator, head, 56, widowed, born Illinois; clerk in a grocery store, 48 hours a week; completed grade 12; in 1949 worked 24 weeks and earned $575 (rest of household $600); same house a year earlier; son Bernard L., 20, born Missouri, service-station attendant. First entered on sheet 75 and struck out.",
+   "title": "1950 U.S. census, Pleasant Hill twp, Pike Co. IL, ED 75-43, sheet 76, lines 1–2",
+   "date": "1950-04",
+   "repository": "National Archives",
+   "citation": "images 43290879-Illinois-032198-0026 (sheet 76) and -0025 (struck entry, sheet 75)",
+   "url": "https://1950census.archives.gov/",
+   "access": "free",
+   "image": "evidence/c8-1950-census-pike-ed75-43-sheet76-bertha-ator.jpg",
+   "transcript": null,
+   "confidence": "Proven"
+  },
+  {
+   "claim": "'Ator, Floyd (Bertha Collins)', Pittsfield R.R. 2, renting 240 acres in Sec. 7, Hardin twp, from W. E. Williams; in the county since 1894; owned a Ford. Sherman Collins's entry lists children 'Archie, *Bertha, *Vinza' (asterisk = left home).",
+   "title": "Prairie Farmer's Directory of Pike and Calhoun Counties, Illinois (1919)",
+   "date": "1919",
+   "repository": "Internet Archive",
+   "citation": "prairiefarmersdi00inprai (OCR read)",
+   "url": "https://archive.org/details/prairiefarmersdi00inprai",
+   "access": "free",
+   "image": null,
+   "transcript": "Ator, Floyd (Bertha Collins)",
+   "confidence": "Proven"
   }
  ],
  "c_floydator": [
@@ -8015,6 +8099,30 @@
    "image": null,
    "transcript": null,
    "confidence": "Likely"
+  },
+  {
+   "claim": "Coroner's certificate of death: Floyd Ator, Pleasant Hill, Pike Co., died 2 Jul 1944, aged 49, married; wife Bertha Ator, informant; father John K. Ator, mother Mina Elliot; cause drowning, accidental; coroner R. Young; burial Hannan [cemetery], Pike. FamilySearch transcript read; image not zoomed.",
+   "title": "Illinois death certificate (coroner's), July 1944",
+   "date": "1944-07-02",
+   "repository": "FamilySearch",
+   "citation": "Death Certificates July 1944; ark 3:1:3QS7-L9GX-1FZH",
+   "url": "https://www.familysearch.org/ark:/61903/3:1:3QS7-L9GX-1FZH",
+   "access": "login",
+   "image": null,
+   "transcript": "Drowning",
+   "confidence": "Likely"
+  },
+  {
+   "claim": "'Ator, Floyd (Bertha Collins)', Pittsfield R.R. 2, renting 240 acres in Sec. 7, Hardin twp, from W. E. Williams; in the county since 1894; owned a Ford. Sherman Collins's entry lists children 'Archie, *Bertha, *Vinza' (asterisk = left home).",
+   "title": "Prairie Farmer's Directory of Pike and Calhoun Counties, Illinois (1919)",
+   "date": "1919",
+   "repository": "Internet Archive",
+   "citation": "prairiefarmersdi00inprai (OCR read)",
+   "url": "https://archive.org/details/prairiefarmersdi00inprai",
+   "access": "free",
+   "image": null,
+   "transcript": "Ator, Floyd (Bertha Collins)",
+   "confidence": "Proven"
   }
  ],
  "c_bernard": [
@@ -8091,6 +8199,18 @@
    "image": null,
    "transcript": "John Collins and Polly Ann Collins his wife",
    "confidence": "Proven"
+  },
+  {
+   "claim": "Alexander Couch sketch: a John Collins born 17 Mar 1826; children by his first marriage 'William Campbell, Amy A., John W., Joseph S. and Sherman A. Collins'; by his second wife Ruth E.: Eunice, Emma O., Austin. Day and month match John (b. 17 Mar 1827); 'Sherman A.' differs from Sherman L./F.",
+   "title": "Past and Present of Pike County, Illinois (1906), Alexander Couch sketch",
+   "date": "1906",
+   "repository": "Internet Archive",
+   "citation": "pastpresentofpik00mass (OCR read)",
+   "url": "https://archive.org/details/pastpresentofpik00mass",
+   "access": "free",
+   "image": null,
+   "transcript": "William Campbell, Amy A., John W., Joseph S. and Sherman A. Collins",
+   "confidence": "Likely"
   }
  ],
  "c_pollyann": [
@@ -8128,6 +8248,18 @@
    "access": "login",
    "image": "evidence/c2b-pike-il-tract-index-ne-sec20-t6s-r3w-barnett-collins-john-daniels.jpg",
    "transcript": null,
+   "confidence": "Weak"
+  },
+  {
+   "claim": "John Daniels bought 47 acres from Barnett and Amy Collins on 9 Jun 1852, on Barnett's own quarter-section, a year after John Collins married Polly Ann Daniels. The deed states no kinship and names no Daniels wife or child, so John Daniels as her father or brother stays Weak.",
+   "title": "Pike Co. IL Deed Records, 1852–1853, pp.[442]–443, instrument 20310",
+   "date": "1852-06-09",
+   "repository": "FamilySearch",
+   "citation": "Deed Records: Pike, Deeds 1852–1853, image 28 of 692; ark 3:1:3Q9M-C3QT-DWV8",
+   "url": "https://www.familysearch.org/ark:/61903/3:1:3Q9M-C3QT-DWV8",
+   "access": "login",
+   "image": "evidence/c9-pike-il-deed-1852-barnett-amy-collins-to-john-daniels.jpg",
+   "transcript": "B. Collins to Jno. Daniels",
    "confidence": "Weak"
   }
  ],
@@ -8227,6 +8359,18 @@
    "image": "evidence/c2-1820-pike-oh-p390-daniel-collins-row.jpg",
    "transcript": null,
    "confidence": "Weak"
+  },
+  {
+   "claim": "Deed, 9 Jun 1852: 'Barnett Collins and Amy Collins his wife', of Pike Co., sell to John Daniels of Pike Co., for $400, the SW¼ SE¼ Sec. 17 T6S R3W (40 acres) and seven acres off the north corner of the W½ NE¼ Sec. 20; signed Barnett Collins and Amey Collins; Amy examined apart, relinquishing dower; recorded 10 Jun 1852. A plain sale: no relationship to Daniels is stated.",
+   "title": "Pike Co. IL Deed Records, 1852–1853, pp.[442]–443, instrument 20310",
+   "date": "1852-06-09",
+   "repository": "FamilySearch",
+   "citation": "Deed Records: Pike, Deeds 1852–1853, image 28 of 692; ark 3:1:3Q9M-C3QT-DWV8",
+   "url": "https://www.familysearch.org/ark:/61903/3:1:3Q9M-C3QT-DWV8",
+   "access": "login",
+   "image": "evidence/c9-pike-il-deed-1852-barnett-amy-collins-to-john-daniels.jpg",
+   "transcript": "B. Collins to Jno. Daniels",
+   "confidence": "Proven"
   }
  ],
  "c_amy": [
@@ -8289,6 +8433,18 @@
    "image": "evidence/c2b-1830-rush-in-p298-barnet-collens-row.jpg",
    "transcript": null,
    "confidence": "Likely"
+  },
+  {
+   "claim": "Deed, 9 Jun 1852: 'Barnett Collins and Amy Collins his wife', of Pike Co., sell to John Daniels of Pike Co., for $400, the SW¼ SE¼ Sec. 17 T6S R3W (40 acres) and seven acres off the north corner of the W½ NE¼ Sec. 20; signed Barnett Collins and Amey Collins; Amy examined apart, relinquishing dower; recorded 10 Jun 1852. A plain sale: no relationship to Daniels is stated.",
+   "title": "Pike Co. IL Deed Records, 1852–1853, pp.[442]–443, instrument 20310",
+   "date": "1852-06-09",
+   "repository": "FamilySearch",
+   "citation": "Deed Records: Pike, Deeds 1852–1853, image 28 of 692; ark 3:1:3Q9M-C3QT-DWV8",
+   "url": "https://www.familysearch.org/ark:/61903/3:1:3Q9M-C3QT-DWV8",
+   "access": "login",
+   "image": "evidence/c9-pike-il-deed-1852-barnett-amy-collins-to-john-daniels.jpg",
+   "transcript": "B. Collins to Jno. Daniels",
+   "confidence": "Proven"
   }
  ],
  "c_jesseduncan": [
@@ -8587,6 +8743,18 @@
    "image": "evidence/c3-1888-hist-putnam-co-mo-p1125-philip-b-williams.jpg",
    "transcript": "son of Garet and Charity (Beamer) Williams",
    "confidence": "Likely"
+  },
+  {
+   "claim": "Certificate and Record of Death of Matilda Neece, married, born Virginia 9 Nov 1840, died at Nebo 28 Apr 1910, aged 69 y 4 m 19 d, 47 years in the state; father Garett Williams, born Virginia; mother's maiden name Charity Beemer, born Virginia; informant Wash Neese, Nebo; buried Greenpond 29 Apr 1910. Read on the image.",
+   "title": "Pike Co. IL Death Record No. 3, p.14",
+   "date": "1910-04-28",
+   "repository": "FamilySearch",
+   "citation": "Pike, Death Records 1910–1917, film 005204691 item 3, image 38 of 254; ark 3:1:33S7-LB2G-PML",
+   "url": "https://www.familysearch.org/ark:/61903/3:1:33S7-LB2G-PML",
+   "access": "login",
+   "image": "evidence/c9-pike-il-death-1910-matilda-neece-father-garett-williams-mother-charity-beemer.jpg",
+   "transcript": "Garett Williams",
+   "confidence": "Proven"
   }
  ],
  "c_henryneese": [
@@ -8717,6 +8885,18 @@
    "image": "evidence/c3-1888-hist-putnam-co-mo-p1125-philip-b-williams.jpg",
    "transcript": "son of Garet and Charity (Beamer) Williams",
    "confidence": "Likely"
+  },
+  {
+   "claim": "Certificate and Record of Death of Matilda Neece, married, born Virginia 9 Nov 1840, died at Nebo 28 Apr 1910, aged 69 y 4 m 19 d, 47 years in the state; father Garett Williams, born Virginia; mother's maiden name Charity Beemer, born Virginia; informant Wash Neese, Nebo; buried Greenpond 29 Apr 1910. Read on the image.",
+   "title": "Pike Co. IL Death Record No. 3, p.14",
+   "date": "1910-04-28",
+   "repository": "FamilySearch",
+   "citation": "Pike, Death Records 1910–1917, film 005204691 item 3, image 38 of 254; ark 3:1:33S7-LB2G-PML",
+   "url": "https://www.familysearch.org/ark:/61903/3:1:33S7-LB2G-PML",
+   "access": "login",
+   "image": "evidence/c9-pike-il-death-1910-matilda-neece-father-garett-williams-mother-charity-beemer.jpg",
+   "transcript": "Garett Williams",
+   "confidence": "Proven"
   }
  ],
  "c_charity": [
@@ -8743,6 +8923,18 @@
    "image": null,
    "transcript": null,
    "confidence": "Weak"
+  },
+  {
+   "claim": "Certificate and Record of Death of Matilda Neece, married, born Virginia 9 Nov 1840, died at Nebo 28 Apr 1910, aged 69 y 4 m 19 d, 47 years in the state; father Garett Williams, born Virginia; mother's maiden name Charity Beemer, born Virginia; informant Wash Neese, Nebo; buried Greenpond 29 Apr 1910. Read on the image.",
+   "title": "Pike Co. IL Death Record No. 3, p.14",
+   "date": "1910-04-28",
+   "repository": "FamilySearch",
+   "citation": "Pike, Death Records 1910–1917, film 005204691 item 3, image 38 of 254; ark 3:1:33S7-LB2G-PML",
+   "url": "https://www.familysearch.org/ark:/61903/3:1:33S7-LB2G-PML",
+   "access": "login",
+   "image": "evidence/c9-pike-il-death-1910-matilda-neece-father-garett-williams-mother-charity-beemer.jpg",
+   "transcript": "Garett Williams",
+   "confidence": "Proven"
   }
  ],
  "c_samuelwilliams": [
@@ -8893,6 +9085,174 @@
    "image": null,
    "transcript": null,
    "confidence": "Likely"
+  },
+  {
+   "claim": "Who's Who sketch: born Patriot, Ohio, 11 Jan 1878, son of Benjamin F. and Sarah E. (Jasper) Thornton; m. Ida Smith 22 Sep 1901; children Wilma, Elma, Kenneth, William, Leota; taught in Ohio 1896–97 and in Pike Co. IL 1898–1908; cashier, Bank of Nebo, 1903–05; real estate broker from 1918; postmaster 1922–33; Illinois House from 1949.",
+   "title": "Who's Who in Chicago and Illinois (1950)",
+   "date": "1950",
+   "repository": "Internet Archive",
+   "citation": "whoswhoinchicago0000vari (lending-restricted; full-text snippets chained)",
+   "url": "https://archive.org/details/whoswhoinchicago0000vari",
+   "access": "offline",
+   "image": null,
+   "transcript": "m. Ida Smith, Sept. 22, 1901",
+   "confidence": "Likely"
+  },
+  {
+   "claim": "Dr. R. R. Pollock, a 10th Iowa Infantry veteran practising at Nebo since 1871, established the Bank of Nebo in 1903 and built a two-story brick bank building with the post office and a store on the ground floor; in 1906 Nebo had two banks, Minier Brothers and the Bank of Nebo (R. R. Pollock president, his son Roy cashier). Thornton was its cashier 1903–05 (Who's Who 1950); the 1950 Politics Who's Who calls it the 'Pollock Bank'.",
+   "title": "Past and Present of Pike County, Illinois (1906), Pollock sketch and list of banks",
+   "date": "1906",
+   "repository": "Internet Archive",
+   "citation": "pastpresentofpik00mass (full text)",
+   "url": "https://archive.org/details/pastpresentofpik00mass",
+   "access": "free",
+   "image": null,
+   "transcript": "in 1903 … established the Bank of Nebo, and erected a large neat brick bank building, two stories in height",
+   "confidence": "Proven"
+  },
+  {
+   "claim": "Senate confirmed W. J. Thornton as postmaster at Nebo, Ill., nominated in place of J. D. Harpole, whose commission had expired in January 1920.",
+   "title": "Congressional Record, Oct–Nov 1921",
+   "date": "1921",
+   "repository": "Internet Archive",
+   "citation": "sim_congressional-record-proceedings-and-debates_november-10-23-1921_61 (snippet)",
+   "url": "https://archive.org/details/sim_congressional-record-proceedings-and-debates_november-10-23-1921_61",
+   "access": "free",
+   "image": null,
+   "transcript": "in place of J. D. Harpole",
+   "confidence": "Likely"
+  },
+  {
+   "claim": "Senate confirmed his reappointment as postmaster at Nebo in October 1925 and again in December 1929.",
+   "title": "Congressional Record, 1925 and 1929",
+   "date": "1925; 1929",
+   "repository": "Internet Archive",
+   "citation": "Congressional Record volumes …march-04-december-18-1925_67 and …december-02-21-1929_72 (snippets)",
+   "url": null,
+   "access": "free",
+   "image": null,
+   "transcript": null,
+   "confidence": "Likely"
+  },
+  {
+   "claim": "Virginia D. Wall nominated postmaster at Nebo in place of W. J. Thornton, resigned.",
+   "title": "Congressional Record, Jan–Feb 1934",
+   "date": "1934",
+   "repository": "Internet Archive",
+   "citation": "Congressional Record volume …january-23-february-09-1934_78 (snippet)",
+   "url": null,
+   "access": "free",
+   "image": null,
+   "transcript": "to be postmaster at Nebo, Ill., in place of W. J. Thornton, resigned",
+   "confidence": "Likely"
+  },
+  {
+   "claim": "Filed on the last filing day for the Republican nomination for Congress, Twentieth District; the paper noted he had been postmaster at Nebo for 15 years.",
+   "title": "Chicago Daily Tribune, 17 Feb 1930",
+   "date": "1930-02-17",
+   "repository": "Internet Archive",
+   "citation": "per_chicago-daily-tribune_1930-02-17_89_41 (OCR read)",
+   "url": "https://archive.org/details/per_chicago-daily-tribune_1930-02-17_89_41",
+   "access": "free",
+   "image": null,
+   "transcript": "has been postmaster at Nebo for 15",
+   "confidence": "Proven"
+  },
+  {
+   "claim": "Congress, Twentieth District, 4 Nov 1930: Henry T. Rainey (Dem.) 37,537, William J. Thornton (Rep.) 20,262; Rainey carried all ten counties, Pike 5,176 to 3,625.",
+   "title": "Official Vote of the State of Illinois, General Election Nov. 4, 1930, p.41",
+   "date": "1930-11-04",
+   "repository": "Internet Archive",
+   "citation": "officialvoteofst193038illi leaf 46",
+   "url": "https://archive.org/details/officialvoteofst193038illi",
+   "access": "free",
+   "image": "evidence/c8-official-vote-1930-general-p41-il20-thornton-rainey.jpg",
+   "transcript": null,
+   "confidence": "Proven"
+  },
+  {
+   "claim": "Same 1930 Twentieth District result, Rainey 37,537 to Thornton 20,262.",
+   "title": "Clerk of the House, Statistics of the Congressional Election of 1930, p.5",
+   "date": "1930-11-04",
+   "repository": "Clerk of the U.S. House",
+   "citation": "clerk.house.gov, 1930election.pdf, p.5 (image-only PDF)",
+   "url": null,
+   "access": "free",
+   "image": "evidence/c8-clerk-1930-election-p5-il20-rainey-thornton.jpg",
+   "transcript": null,
+   "confidence": "Proven"
+  },
+  {
+   "claim": "Congress, Twentieth District, 8 Nov 1932: Rainey 48,612, Thornton 27,540; Rainey carried every county, Pike 7,404 to 4,356.",
+   "title": "Official Vote of the State of Illinois, General Election Nov. 8, 1932, p.42",
+   "date": "1932-11-08",
+   "repository": "Internet Archive",
+   "citation": "officialvoteofst193038illi leaf 145",
+   "url": "https://archive.org/details/officialvoteofst193038illi",
+   "access": "free",
+   "image": "evidence/c8-official-vote-1932-general-p42-il20-thornton-rainey.jpg",
+   "transcript": null,
+   "confidence": "Proven"
+  },
+  {
+   "claim": "Same 1932 Twentieth District result, Rainey 48,612 to Thornton 27,540.",
+   "title": "Clerk of the House, Statistics of the Congressional Election of 1932, p.9",
+   "date": "1932-11-08",
+   "repository": "Clerk of the U.S. House",
+   "citation": "clerk.house.gov, 1932election.pdf, p.9 (image-only PDF)",
+   "url": null,
+   "access": "free",
+   "image": "evidence/c8-clerk-1932-election-p9-il20-rainey-thornton.jpg",
+   "transcript": null,
+   "confidence": "Proven"
+  },
+  {
+   "claim": "Republican primary for Congress, Twentieth District, 14 Apr 1936: Harry C. Montgomery 10,890, W. J. Thornton 6,551; Thornton carried only Pike, 1,650 to 998. Page read on the image; identity rests on same name, district and home county.",
+   "title": "Official Vote of the State of Illinois, Primary Election April 14, 1936, p.104",
+   "date": "1936-04-14",
+   "repository": "Internet Archive",
+   "citation": "officialvoteofst193038illi leaf 447",
+   "url": "https://archive.org/details/officialvoteofst193038illi",
+   "access": "free",
+   "image": "evidence/c8-official-vote-1936-primary-p104-il20-thornton.jpg",
+   "transcript": null,
+   "confidence": "Likely"
+  },
+  {
+   "claim": "Illinois House, 36th District (Adams, Calhoun, Pike, Scott), 2 Nov 1948: Thornton elected to the Republican seat with 28,507 votes over the sitting Republican H. B. Ihnen of Quincy, 27,800½ (cumulative voting).",
+   "title": "Official Vote of the State of Illinois, General Election Nov. 2, 1948, p.40",
+   "date": "1948-11-02",
+   "repository": "Internet Archive",
+   "citation": "officialvote194048illi leaf 488",
+   "url": "https://archive.org/details/officialvote194048illi",
+   "access": "free",
+   "image": "evidence/c8-official-vote-1948-general-p40-36th-district-thornton.jpg",
+   "transcript": null,
+   "confidence": "Proven"
+  },
+  {
+   "claim": "Illinois House, 36th District, 7 Nov 1950: Thornton first in the district with 34,549½; H. B. Ihnen 33,560; W. Roy Donohoo 30,536; William F. Gibbs 22,924.",
+   "title": "Official Vote of the State of Illinois, General Election Nov. 7, 1950, p.35",
+   "date": "1950-11-07",
+   "repository": "Internet Archive",
+   "citation": "officialvote1950illi leaf 36",
+   "url": "https://archive.org/details/officialvote1950illi",
+   "access": "free",
+   "image": "evidence/c8-official-vote-1950-general-p35-36th-district-thornton.jpg",
+   "transcript": null,
+   "confidence": "Proven"
+  },
+  {
+   "claim": "1950 census, Nebo village, 21 Apr 1950: W. J. Thornton, head, 72, married, born Ohio, occupation 'State Representative', industry 'State House'; the family had been away for several weeks and a neighbour gave the details.",
+   "title": "1950 U.S. census, Nebo, Pike Co. IL, ED 75-47, sheet 15, line 1",
+   "date": "1950-04-21",
+   "repository": "National Archives",
+   "citation": "image 43290879-Illinois-032202-0016",
+   "url": "https://1950census.archives.gov/",
+   "access": "free",
+   "image": "evidence/c8-1950-census-nebo-ed75-47-sheet15-wj-thornton-state-rep.jpg",
+   "transcript": "State Representative",
+   "confidence": "Proven"
   }
  ],
  "c_idasmith": [
@@ -8931,6 +9291,18 @@
    "image": null,
    "transcript": "daughter of the late State Representative William J. and Ida Mae Smith Thornton",
    "confidence": "Proven"
+  },
+  {
+   "claim": "W. J. Thornton's sketch: 'm. Ida Smith, Sept. 22, 1901' (a family tree has 17 Sep 1901).",
+   "title": "Who's Who in Chicago and Illinois (1950)",
+   "date": "1901-09-22",
+   "repository": "Internet Archive",
+   "citation": "whoswhoinchicago0000vari (lending-restricted; snippet)",
+   "url": "https://archive.org/details/whoswhoinchicago0000vari",
+   "access": "offline",
+   "image": null,
+   "transcript": "m. Ida Smith, Sept. 22, 1901",
+   "confidence": "Likely"
   }
  ],
  "c_benthornton": [
@@ -8981,6 +9353,18 @@
    "image": null,
    "transcript": null,
    "confidence": "Likely"
+  },
+  {
+   "claim": "Two independent 1950 sketches of W. J. Thornton name his parents: 's. Benjamin F. and Sarah E. (Jasper) T.' (Chicago) and 'Benjamin Franklin and Sarah Elizabeth (Jasper)' (Politics). Both are self-reported; they agree with the SS Numident.",
+   "title": "Who's Who in Chicago and Illinois (1950); Who's Who in United States Politics (1950)",
+   "date": "1950",
+   "repository": "Internet Archive",
+   "citation": "whoswhoinchicago0000vari; whoswhoinuniteds0000unse (lending-restricted; snippets)",
+   "url": "https://archive.org/details/whoswhoinchicago0000vari",
+   "access": "offline",
+   "image": null,
+   "transcript": "s. Benjamin F. and Sarah E. (Jasper) T.",
+   "confidence": "Proven"
   }
  ],
  "c_sarahjasper": [
@@ -9007,6 +9391,18 @@
    "image": null,
    "transcript": null,
    "confidence": "Likely"
+  },
+  {
+   "claim": "Two independent 1950 sketches of W. J. Thornton name his parents: 's. Benjamin F. and Sarah E. (Jasper) T.' (Chicago) and 'Benjamin Franklin and Sarah Elizabeth (Jasper)' (Politics). Both are self-reported; they agree with the SS Numident.",
+   "title": "Who's Who in Chicago and Illinois (1950); Who's Who in United States Politics (1950)",
+   "date": "1950",
+   "repository": "Internet Archive",
+   "citation": "whoswhoinchicago0000vari; whoswhoinuniteds0000unse (lending-restricted; snippets)",
+   "url": "https://archive.org/details/whoswhoinchicago0000vari",
+   "access": "offline",
+   "image": null,
+   "transcript": "s. Benjamin F. and Sarah E. (Jasper) T.",
+   "confidence": "Proven"
   }
  ],
  "c_wjtthornton": [
@@ -9453,6 +9849,18 @@
    "image": "evidence/c1-pike1880-p608-william-e-smith.jpg",
    "transcript": "His parents were Amasa and Sarah (Sikes) Smith",
    "confidence": "Proven"
+  },
+  {
+   "claim": "Final settlement, Court of Probate, 19 Apr 1841: Nathan Allison, executor, has $93.16 for distribution; the court orders $10.35½ paid for each heir's share of the personal estate of her or his deceased father: to Reuben A. J. Scranton for his wife Sarah, late Sarah Allison; to 'William E. Smith in right of his wife Mary Smith, late Mary Allison'; to Daniel Crapman [Cropman?] for his wife Rachel, late Rachel Allison; to Amasa Smith as guardian of the minors Adam, Daniel, Henry, Charles and Benjamin; the share of Louisa Allison, minor, kept by the executor. The widow is not named.",
+   "title": "Pike Co. IL Probate Records, 19 Apr 1841, pp.280–281 (image)",
+   "date": "1841-04-19",
+   "repository": "FamilySearch",
+   "citation": "Probate records 1821–1873, Pike Co. IL; DGS 7656320 item 1, images 72–73; ark 3:1:3Q9M-C95P-9K66",
+   "url": "https://www.familysearch.org/ark:/61903/3:1:3Q9M-C95P-9K66",
+   "access": "login",
+   "image": "evidence/c9-pike-il-probate-1841-p280-benjamin-allison-distribution-mary-smith-late-allison.jpg",
+   "transcript": "William E. Smith in right of his wife Mary Smith, late Mary Allison",
+   "confidence": "Proven"
   }
  ],
  "c_pollyallison": [
@@ -9478,6 +9886,18 @@
    "access": "free",
    "image": null,
    "transcript": "a son of William and Mary Allison Smith",
+   "confidence": "Proven"
+  },
+  {
+   "claim": "Final settlement, Court of Probate, 19 Apr 1841: Nathan Allison, executor, has $93.16 for distribution; the court orders $10.35½ paid for each heir's share of the personal estate of her or his deceased father: to Reuben A. J. Scranton for his wife Sarah, late Sarah Allison; to 'William E. Smith in right of his wife Mary Smith, late Mary Allison'; to Daniel Crapman [Cropman?] for his wife Rachel, late Rachel Allison; to Amasa Smith as guardian of the minors Adam, Daniel, Henry, Charles and Benjamin; the share of Louisa Allison, minor, kept by the executor. The widow is not named.",
+   "title": "Pike Co. IL Probate Records, 19 Apr 1841, pp.280–281 (image)",
+   "date": "1841-04-19",
+   "repository": "FamilySearch",
+   "citation": "Probate records 1821–1873, Pike Co. IL; DGS 7656320 item 1, images 72–73; ark 3:1:3Q9M-C95P-9K66",
+   "url": "https://www.familysearch.org/ark:/61903/3:1:3Q9M-C95P-9K66",
+   "access": "login",
+   "image": "evidence/c9-pike-il-probate-1841-p280-benjamin-allison-distribution-mary-smith-late-allison.jpg",
+   "transcript": "William E. Smith in right of his wife Mary Smith, late Mary Allison",
    "confidence": "Proven"
   }
  ],
@@ -9529,6 +9949,54 @@
    "image": "evidence/c6-ohio-roster-v2-p40-benjamin-allison.jpg",
    "transcript": null,
    "confidence": "Likely"
+  },
+  {
+   "claim": "Final settlement, Court of Probate, 19 Apr 1841: Nathan Allison, executor, has $93.16 for distribution; the court orders $10.35½ paid for each heir's share of the personal estate of her or his deceased father: to Reuben A. J. Scranton for his wife Sarah, late Sarah Allison; to 'William E. Smith in right of his wife Mary Smith, late Mary Allison'; to Daniel Crapman [Cropman?] for his wife Rachel, late Rachel Allison; to Amasa Smith as guardian of the minors Adam, Daniel, Henry, Charles and Benjamin; the share of Louisa Allison, minor, kept by the executor. The widow is not named.",
+   "title": "Pike Co. IL Probate Records, 19 Apr 1841, pp.280–281 (image)",
+   "date": "1841-04-19",
+   "repository": "FamilySearch",
+   "citation": "Probate records 1821–1873, Pike Co. IL; DGS 7656320 item 1, images 72–73; ark 3:1:3Q9M-C95P-9K66",
+   "url": "https://www.familysearch.org/ark:/61903/3:1:3Q9M-C95P-9K66",
+   "access": "login",
+   "image": "evidence/c9-pike-il-probate-1841-p280-benjamin-allison-distribution-mary-smith-late-allison.jpg",
+   "transcript": "William E. Smith in right of his wife Mary Smith, late Mary Allison",
+   "confidence": "Proven"
+  },
+  {
+   "claim": "'In Matters of the Estate of Benjamin Ellison Decd': Nathan Allison, executor of Benjamin Allison deceased, to advertise for final settlement in January 1840. An executor means Benjamin left a will; no copy was found (Pike will records begin 1850). Transcript read; page not zoomed.",
+   "title": "Pike Co. IL Probate Record 1837–1840, p.525, 26 Oct 1839",
+   "date": "1839-10-26",
+   "repository": "FamilySearch",
+   "citation": "DGS 7656319 item 3; ark 3:1:3Q9M-C95P-93N9-V",
+   "url": "https://www.familysearch.org/ark:/61903/3:1:3Q9M-C95P-93N9-V",
+   "access": "login",
+   "image": null,
+   "transcript": "In Matters of the Estate of Benjamin Ellison Decd",
+   "confidence": "Likely"
+  },
+  {
+   "claim": "Warrant, 13 Jun 1840, to David Wilson, John Sutton and F. A. Collard to appraise 'the goods, Chattles and personal Estate of Benjamin Allison late of the County of Pike deceased'; oath 17 Jun 1840. Transcript read.",
+   "title": "Pike Co. IL Probate Record 1839–1843, appraisers' warrant",
+   "date": "1840-06-13",
+   "repository": "FamilySearch",
+   "citation": "DGS 7656319 item 4; ark 3:1:3Q9M-C95P-93FF-K",
+   "url": "https://www.familysearch.org/ark:/61903/3:1:3Q9M-C95P-93FF-K",
+   "access": "login",
+   "image": null,
+   "transcript": "Benjamin Allison late of the County of Pike deceased",
+   "confidence": "Likely"
+  },
+  {
+   "claim": "A living Benjamin Allison bought at the 17 Sep 1807 sale of the late Benjamin Allison's goods at Gallipolis (a mare for $61, an ax, a pair of overalls), with 'the widow Allison' and Daniel Allison. Same name and household circle; no page names him as son, so the father–son link is Likely. His own 1841 heirs include a Daniel and a Rachel, the names of the 1807 administrators.",
+   "title": "Gallia Co. OH, Wills 1803–1824, p.149: sale bill of Benjamin Allison's estate (image)",
+   "date": "1807-09-17",
+   "repository": "FamilySearch",
+   "citation": "Wills, Journals, etc., Gallia, Wills 1803–1824, image 87; ark 3:1:3QSQ-G9MK-PDT7",
+   "url": "https://www.familysearch.org/ark:/61903/3:1:3QSQ-G9MK-PDT7",
+   "access": "login",
+   "image": "evidence/c9-gallia-oh-wills-1803-24-p149-benjamin-allison-sale-1807.jpg",
+   "transcript": "Benjamin Allison",
+   "confidence": "Likely"
   }
  ],
  "c_benallison": [
@@ -9567,6 +10035,42 @@
    "image": "evidence/c6-1790-census-ny-warwick-p148-benjamin-allison.jpg",
    "transcript": null,
    "confidence": "Likely"
+  },
+  {
+   "claim": "Inventory of 'Benjamin Allisson late of the Township of Gallipolis', appraised 29 Aug 1807 by Andrew Boggs, Hezekiah Frazer and James Boggs, exhibited 30 Nov 1807; includes a woman's saddle and a spinning wheel; total about $253. He died without a will. Transcript read.",
+   "title": "Gallia Co. OH, Wills 1803–1824, p.102: 'Benjamin Allissons Estate'",
+   "date": "1807-08-29",
+   "repository": "FamilySearch",
+   "citation": "Wills, Journals, etc., Gallia, Wills 1803–1824; ark 3:1:3QS7-L9MK-P8TB",
+   "url": "https://www.familysearch.org/ark:/61903/3:1:3QS7-L9MK-P8TB",
+   "access": "login",
+   "image": null,
+   "transcript": "Benjamin Allisson late of the Township of Gallipolis",
+   "confidence": "Likely"
+  },
+  {
+   "claim": "'Public Vendue of the personal property of the late Benjamin Allison Deceased made this 17th September [1807]': buyers include 'the widow Allison' (dresser, wares, spinning wheel, plow, bed, side saddle, mare and colt, cows, hogs), a living 'Benjamin Allison' (a mare $61, an ax, a pair of overalls) and 'Daniel Allison' (a heifer); total $269.19; signed off by 'the said Daniel & Rachel', administrators.",
+   "title": "Gallia Co. OH, Wills 1803–1824, p.149: sale bill of Benjamin Allison's estate (image)",
+   "date": "1807-09-17",
+   "repository": "FamilySearch",
+   "citation": "Wills, Journals, etc., Gallia, Wills 1803–1824, image 87; ark 3:1:3QSQ-G9MK-PDT7",
+   "url": "https://www.familysearch.org/ark:/61903/3:1:3QSQ-G9MK-PDT7",
+   "access": "login",
+   "image": "evidence/c9-gallia-oh-wills-1803-24-p149-benjamin-allison-sale-1807.jpg",
+   "transcript": "the widow Allison",
+   "confidence": "Proven"
+  },
+  {
+   "claim": "Court of Common Pleas, 5–7 Sep 1808: 'Daniel Allison and Rachel Allison administrator and administratrix on the Estate of the late Benjamin Allison Deceased' return the sale bill. Transcript read.",
+   "title": "Gallia Co. OH Court of Common Pleas, Sept. 1808",
+   "date": "1808-09",
+   "repository": "FamilySearch",
+   "citation": "Gallia Wills 1803–1824 volume; ark 3:1:3QSQ-G9MK-PDT1",
+   "url": "https://www.familysearch.org/ark:/61903/3:1:3QSQ-G9MK-PDT1",
+   "access": "login",
+   "image": null,
+   "transcript": "Daniel Allison and Rachel Allison administrator and administratrix",
+   "confidence": "Likely"
   }
  ],
  "c_rachelallison": [
@@ -9580,6 +10084,30 @@
    "access": "free",
    "image": "evidence/c6-ohio-roster-v2-p40-benjamin-allison.jpg",
    "transcript": "Srvd pvt in Capt Richard Balys Co of Orange co Milit (Florida & Warwick precinct)",
+   "confidence": "Likely"
+  },
+  {
+   "claim": "'Public Vendue of the personal property of the late Benjamin Allison Deceased made this 17th September [1807]': buyers include 'the widow Allison' (dresser, wares, spinning wheel, plow, bed, side saddle, mare and colt, cows, hogs), a living 'Benjamin Allison' (a mare $61, an ax, a pair of overalls) and 'Daniel Allison' (a heifer); total $269.19; signed off by 'the said Daniel & Rachel', administrators.",
+   "title": "Gallia Co. OH, Wills 1803–1824, p.149: sale bill of Benjamin Allison's estate (image)",
+   "date": "1807-09-17",
+   "repository": "FamilySearch",
+   "citation": "Wills, Journals, etc., Gallia, Wills 1803–1824, image 87; ark 3:1:3QSQ-G9MK-PDT7",
+   "url": "https://www.familysearch.org/ark:/61903/3:1:3QSQ-G9MK-PDT7",
+   "access": "login",
+   "image": "evidence/c9-gallia-oh-wills-1803-24-p149-benjamin-allison-sale-1807.jpg",
+   "transcript": "the widow Allison",
+   "confidence": "Proven"
+  },
+  {
+   "claim": "Court of Common Pleas, 5–7 Sep 1808: 'Daniel Allison and Rachel Allison administrator and administratrix on the Estate of the late Benjamin Allison Deceased' return the sale bill. Transcript read.",
+   "title": "Gallia Co. OH Court of Common Pleas, Sept. 1808",
+   "date": "1808-09",
+   "repository": "FamilySearch",
+   "citation": "Gallia Wills 1803–1824 volume; ark 3:1:3QSQ-G9MK-PDT1",
+   "url": "https://www.familysearch.org/ark:/61903/3:1:3QSQ-G9MK-PDT1",
+   "access": "login",
+   "image": null,
+   "transcript": "Daniel Allison and Rachel Allison administrator and administratrix",
    "confidence": "Likely"
   }
  ],
@@ -9619,6 +10147,30 @@
    "image": "evidence/c5b-peck1908-rochester-p1039-samuel-children-amasa-sally-sykes.jpg",
    "transcript": "Amasa (2) married Sally Sykes of Watertown, New York",
    "confidence": "Likely"
+  },
+  {
+   "claim": "DAR typescript copied 14 Feb 1937 from the Clark family Bible at Henderson and from gravestones: Samuel Smith 'came from Spencertown' to live with his son Sylvester and died 17 Apr 1827 (age blurred, 83rd or 85th year); 'Samuel Smith and his wife Abigail Wright were the parents of' Sylvester, Deacon Daniel of Rodman, 'Amasa, who moved to the west', Samuel, Abigail Langworthy, Lydia Schillinger, Sally Mills, Anna Ruff Ely, Polly Priest and Mercy Smith Millard. Independent of Peck 1908; a compiled account, the Bible itself not filmed.",
+   "title": "DAR Genealogical Records Committee, 'Sylvester Smith Family, Henderson, New York' (1937), p.156",
+   "date": "1937-02-14",
+   "repository": "FamilySearch",
+   "citation": "Family Bible Records 1700–1900 (DAR GRC) image group, image 1527 of 1547; ark 3:1:3Q9M-CSK7-P5CR; copied by Mary Porter Smith, Capt. Wendell Wolfe Chapter NSDAR",
+   "url": "https://www.familysearch.org/ark:/61903/3:1:3Q9M-CSK7-P5CR",
+   "access": "login",
+   "image": "evidence/c9-dar-grc-1937-henderson-ny-p156-samuel-smith-children-amasa.jpg",
+   "transcript": "Amasa, who moved to the west",
+   "confidence": "Likely"
+  },
+  {
+   "claim": "Final settlement of Benjamin Allison's estate, 19 Apr 1841: 'Amasa Smith Guardian of Adam Allison, Daniel Allison, Henry Allison, Charles Allison and Benjamin Allison minor heirs of Benjamin deceased' receives $51.75 for the five. First record tying Amasa to the Allison household; it does not name his wife.",
+   "title": "Pike Co. IL Probate Records, 19 Apr 1841, p.281 (image)",
+   "date": "1841-04-19",
+   "repository": "FamilySearch",
+   "citation": "Probate records 1821–1873, Pike Co. IL; DGS 7656320 item 1, image 73; ark 3:1:3Q9M-C95P-9K8M",
+   "url": "https://www.familysearch.org/ark:/61903/3:1:3Q9M-C95P-9K8M",
+   "access": "login",
+   "image": "evidence/c9-pike-il-probate-1841-p281-amasa-smith-guardian-allison-minors.jpg",
+   "transcript": "Amasa Smith Guardian of Adam Allison, Daniel Allison, Henry Allison, Charles Allison and Benjamin Allison minor heirs of Benjamin deceased",
+   "confidence": "Proven"
   }
  ],
  "c_sarahsikes": [
@@ -9683,6 +10235,18 @@
    "image": "evidence/c5-genbiogrec1928-v11-smith-silas-samuel-daniel.jpg",
    "transcript": null,
    "confidence": "Weak"
+  },
+  {
+   "claim": "DAR typescript copied 14 Feb 1937 from the Clark family Bible at Henderson and from gravestones: Samuel Smith 'came from Spencertown' to live with his son Sylvester and died 17 Apr 1827 (age blurred, 83rd or 85th year); 'Samuel Smith and his wife Abigail Wright were the parents of' Sylvester, Deacon Daniel of Rodman, 'Amasa, who moved to the west', Samuel, Abigail Langworthy, Lydia Schillinger, Sally Mills, Anna Ruff Ely, Polly Priest and Mercy Smith Millard. Independent of Peck 1908; a compiled account, the Bible itself not filmed.",
+   "title": "DAR Genealogical Records Committee, 'Sylvester Smith Family, Henderson, New York' (1937), p.156",
+   "date": "1937-02-14",
+   "repository": "FamilySearch",
+   "citation": "Family Bible Records 1700–1900 (DAR GRC) image group, image 1527 of 1547; ark 3:1:3Q9M-CSK7-P5CR; copied by Mary Porter Smith, Capt. Wendell Wolfe Chapter NSDAR",
+   "url": "https://www.familysearch.org/ark:/61903/3:1:3Q9M-CSK7-P5CR",
+   "access": "login",
+   "image": "evidence/c9-dar-grc-1937-henderson-ny-p156-samuel-smith-children-amasa.jpg",
+   "transcript": "Amasa, who moved to the west",
+   "confidence": "Likely"
   }
  ],
  "c_abigailwright": [
@@ -9696,6 +10260,18 @@
    "access": "free",
    "image": "evidence/c5b-peck1908-rochester-p1036-silas-hannah-gazine-children.jpg",
    "transcript": null,
+   "confidence": "Likely"
+  },
+  {
+   "claim": "DAR typescript copied 14 Feb 1937 from the Clark family Bible at Henderson and from gravestones: Samuel Smith 'came from Spencertown' to live with his son Sylvester and died 17 Apr 1827 (age blurred, 83rd or 85th year); 'Samuel Smith and his wife Abigail Wright were the parents of' Sylvester, Deacon Daniel of Rodman, 'Amasa, who moved to the west', Samuel, Abigail Langworthy, Lydia Schillinger, Sally Mills, Anna Ruff Ely, Polly Priest and Mercy Smith Millard. Independent of Peck 1908; a compiled account, the Bible itself not filmed.",
+   "title": "DAR Genealogical Records Committee, 'Sylvester Smith Family, Henderson, New York' (1937), p.156",
+   "date": "1937-02-14",
+   "repository": "FamilySearch",
+   "citation": "Family Bible Records 1700–1900 (DAR GRC) image group, image 1527 of 1547; ark 3:1:3Q9M-CSK7-P5CR; copied by Mary Porter Smith, Capt. Wendell Wolfe Chapter NSDAR",
+   "url": "https://www.familysearch.org/ark:/61903/3:1:3Q9M-CSK7-P5CR",
+   "access": "login",
+   "image": "evidence/c9-dar-grc-1937-henderson-ny-p156-samuel-smith-children-amasa.jpg",
+   "transcript": "Amasa, who moved to the west",
    "confidence": "Likely"
   }
  ],
@@ -9773,6 +10349,18 @@
    "image": "evidence/c5-nehgr1847-p344-henri-gachet.jpg",
    "transcript": "Maitre Henry Gachet, charpentier de naivre a Baston",
    "confidence": "Proven"
+  },
+  {
+   "claim": "Henri (Henry) Gashet's will, 8 Mar 1737/8, leaves £25 to 'my daughter Hannah Smith', so Henri had a married daughter Hannah Smith living in March 1738. The will does not name her husband; that she is the Hannah (Gushee) Smith who married Jasiel Smith rests on Lothrop 1902.",
+   "title": "Will of Henry Gashet, Bristol Co. Probate 9:60 (image)",
+   "date": "1738-03-08",
+   "repository": "FamilySearch",
+   "citation": "Probate records 1687–1916, Bristol Co. MA, vol. 9 pp.59–61; FS film 461884, DGS 7703532, images 338–339 (and 345)",
+   "url": "https://www.familysearch.org/ark:/61903/3:1:3Q9M-C9Y5-RTK1",
+   "access": "login",
+   "image": "evidence/c9-bristol-probate-v9-p60-gashet-will-dau-hannah-smith.jpg",
+   "transcript": "I give and bequeath unto my daughter Hannah Smith",
+   "confidence": "Proven"
   }
  ],
  "c_henrigachet": [
@@ -9813,18 +10401,6 @@
    "confidence": "Proven"
   },
   {
-   "claim": "Henri's will, 8 Mar 1737, Bristol Co. Probate 9:59–61 (cited by Ullmann, NEHGR 162, 2008) should name his married daughters; it has not been read. Until it is, Hannah (Gachet) Smith as Henri's (not David's) daughter is Weak.",
-   "title": "Will of Henry Gashet, Bristol Co. Probate 9:59–61",
-   "date": "1737-03-08",
-   "repository": "courthouse (Bristol Co. probate) / FamilySearch",
-   "citation": "Bristol Co. Probate 9:59–61",
-   "url": null,
-   "access": "offline",
-   "image": null,
-   "transcript": null,
-   "confidence": "Weak"
-  },
-  {
    "claim": "Family tradition: Carole (Collins) Robertson said her mother Leota told of 'a famous French Huguenot that was the beginning of their family tree'.",
    "title": "Family tradition (recorded 2026-12-09)",
    "date": null,
@@ -9835,6 +10411,18 @@
    "image": null,
    "transcript": null,
    "confidence": "Weak"
+  },
+  {
+   "claim": "Will of 'Henry Gashet of Taunton … yeoman being sixty two years old', 8 Mar 1737/8: wife Sarah (house room, half the produce, a cow); son Daniel residuary heir and sole executor; £25 each, paid by Daniel, to daughters Sarah Pitts, Abigail Jones, Mercy Perry, Hannah Smith, Martha C[rossman?], Elizabeth Perry and Susanah Gashet (youngest, unmarried); grandson Henry Gashet his gun, sword and cane. Proved 18 Apr 1738; letters to Daniel. Read on the page images.",
+   "title": "Will of Henry Gashet, Bristol Co. Probate 9:59–61 (image)",
+   "date": "1738-03-08",
+   "repository": "FamilySearch",
+   "citation": "Probate records 1687–1916, Bristol Co. MA, vol. 9 pp.59–61; FS film 461884, DGS 7703532, images 338–339 (and 345)",
+   "url": "https://www.familysearch.org/ark:/61903/3:1:3Q9M-C9Y5-RTK1",
+   "access": "login",
+   "image": "evidence/c9-bristol-probate-v9-p60-gashet-will-dau-hannah-smith.jpg",
+   "transcript": "I give and bequeath unto my daughter Hannah Smith the sum of twenty five Pounds to be paid her by my said son Daniel within four years after my decease",
+   "confidence": "Proven"
   }
  ],
  "c_sarahhaskins": [
@@ -9860,6 +10448,18 @@
    "access": "free",
    "image": "evidence/c5-nehgr1847-p344-henri-gachet.jpg",
    "transcript": "Maitre Henry Gachet, charpentier de naivre a Baston",
+   "confidence": "Proven"
+  },
+  {
+   "claim": "Henri's will, 8 Mar 1737/8, provides for his wife Sarah (house room, half the produce, a cow) and gives her goods to the youngest daughter Susanah after her death. That she is the Sarah Haskins he married in 1697 is not stated in the will.",
+   "title": "Will of Henry Gashet, Bristol Co. Probate 9:59–60 (image)",
+   "date": "1738-03-08",
+   "repository": "FamilySearch",
+   "citation": "Probate records 1687–1916, Bristol Co. MA, vol. 9 pp.59–61; FS film 461884, DGS 7703532, images 338–339 (and 345)",
+   "url": "https://www.familysearch.org/ark:/61903/3:1:3Q9M-C9Y5-RTK1",
+   "access": "login",
+   "image": "evidence/c9-bristol-probate-v9-p60-gashet-will-wife-sarah-daus.jpg",
+   "transcript": null,
    "confidence": "Proven"
   }
  ],
