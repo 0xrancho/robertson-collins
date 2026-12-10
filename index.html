@@ -91,6 +91,11 @@ button{font:inherit}
 <section class="band" id="explore" style="max-width:none;padding-top:8px">
 <h2>Explore the tree</h2>
 <p class="lede" style="margin-bottom:12px">Click a person to centre the tree on them. Their dates and records appear in the panel, and their story and every source open from there.</p>
+<div class="xsearch" role="search">
+ <label for="xq">Find a person</label>
+ <div class="xqbox"><input id="xq" type="search" placeholder="Type a name, a town or a year" autocomplete="off" spellcheck="false" role="combobox" aria-autocomplete="list" aria-expanded="false" aria-controls="xqres">
+ <ul id="xqres" role="listbox" aria-label="Matching people" hidden></ul></div>
+</div>
 <nav class="xjump" id="xjump" aria-label="Jump to a person"></nav>
 <div class="xwrap">
   <div id="FamilyChart" class="f3 xchart"></div>
@@ -131,6 +136,18 @@ button{font:inherit}
 #FamilyChart .card{cursor:pointer}
 #FamilyChart path.link{stroke:var(--line)!important;stroke-width:1.4}
 #FamilyChart path.link.f3-path-to-main{stroke:var(--accent)!important;stroke-width:3.5}
+/* search box: above the jump row */
+.xsearch{display:flex;flex-wrap:wrap;align-items:center;gap:8px 12px;margin:0 0 12px}
+.xsearch label{font-weight:700;font-size:15px}
+.xqbox{position:relative;flex:1 1 280px;max-width:520px}
+.xqbox input{width:100%;box-sizing:border-box;font:inherit;font-size:17px;padding:10px 14px;min-height:46px;border:1.5px solid color-mix(in srgb,var(--ink) 35%,transparent);border-radius:8px;background:var(--card);color:var(--ink)}
+.xqbox input:focus{outline:3px solid var(--accent);outline-offset:1px}
+#xqres{position:absolute;z-index:30;left:0;right:0;top:calc(100% + 4px);margin:0;padding:4px;list-style:none;background:var(--card);border:1px solid var(--rule);border-radius:8px;box-shadow:0 6px 20px rgb(0 0 0/.18);max-height:min(60vh,420px);overflow:auto}
+#xqres li{padding:8px 10px;border-radius:6px;cursor:pointer;line-height:1.3}
+#xqres li[aria-selected=true],#xqres li:hover{background:color-mix(in srgb,var(--accent) 16%,var(--card))}
+#xqres li b{display:block;font-size:16px}
+#xqres li span{display:block;font-size:13.5px;color:var(--soft)}
+#xqres li.none{cursor:default;color:var(--soft)}
 /* jump row: grouped, above the canvas */
 .xjump{display:flex;flex-wrap:wrap;align-items:center;gap:8px;margin:0 0 12px}
 .xjump>*{flex:none}
@@ -486,6 +503,39 @@ function focus(id,opts={}){ if(!chart)return; chart.updateMainId(id); chart.upda
  if(!label){ const s=document.createElement('span'); s.className='jlab'; s.textContent=id; jump.appendChild(s); return; }
  if(!byId[id]) return;
  const b=document.createElement('button'); b.type='button'; b.textContent=label; b.dataset.id=id; b.setAttribute('aria-pressed','false'); b.addEventListener('click',()=>focus(id)); jump.appendChild(b);});
+// Search: every word typed must appear in the person's name, dates, role or records; name matches rank first.
+(()=>{ const q=document.getElementById('xq'), res=document.getElementById('xqres');
+ const norm=t=>String(t||'').normalize('NFD').replace(/[̀-ͯ]/g,'').toLowerCase();
+ const IDX=data.map(o=>{const d=o.data; const name=norm(nm(o.id));
+  const alt=norm(o.rels.spouses.filter(x=>byId[x]).map(x=>byId[x].data["last name"]).join(' ')); // married surnames
+  return {id:o.id,name,alt,toks:(name+' '+alt).split(/[^a-z0-9]+/).filter(Boolean),rest:norm([d.dates,d.status,(d.rec||[]).join(' ')].join(' '))};});
+ // close spellings: one letter off for words of 4+ letters, two off for 7+
+ const near=(a,b)=>{const k=a.length>=7?2:a.length>=4?1:0; if(!k||Math.abs(a.length-b.length)>k) return false;
+  let prev=[...Array(b.length+1).keys()]; for(let i=1;i<=a.length;i++){const cur=[i]; let lo=i;
+   for(let j=1;j<=b.length;j++){cur[j]=Math.min(prev[j]+1,cur[j-1]+1,prev[j-1]+(a[i-1]===b[j-1]?0:1)); lo=Math.min(lo,cur[j]);}
+   if(lo>k) return false; prev=cur;} return prev[b.length]<=k;};
+ let hits=[], sel=-1;
+ const close=()=>{res.hidden=true; q.setAttribute('aria-expanded','false'); q.removeAttribute('aria-activedescendant'); sel=-1;};
+ const mark=i=>{sel=i; [...res.children].forEach((li,k)=>li.setAttribute('aria-selected',String(k===i)));
+  if(i>=0){q.setAttribute('aria-activedescendant','xq'+i); res.children[i].scrollIntoView({block:'nearest'});} else q.removeAttribute('aria-activedescendant');};
+ const pick=id=>{ close(); q.value=''; focus(id,{reveal:true}); };
+ function run(){ const words=norm(q.value).split(/[\s,]+/).filter(Boolean); if(!words.length){close(); return;}
+  hits=IDX.map(x=>{ let sc=0; for(const w of words){ if(x.name.includes(w)) sc+=x.toks.some(p=>p.startsWith(w))?3:2; else if(x.alt.includes(w)) sc+=1.5; else if(x.rest.includes(w)) sc+=1; else if(x.name.split(/[^a-z0-9]+/).some(t=>near(w,t))) sc+=1.4; else if(x.alt.split(' ').some(t=>near(w,t))) sc+=1; else return null; } return {id:x.id,sc}; })
+   .filter(Boolean).sort((a,b)=>b.sc-a.sc||nm(a.id).localeCompare(nm(b.id))).slice(0,15);
+  res.innerHTML=hits.length?hits.map((h,i)=>{const d=byId[h.id].data; const sub=[d.dates,REL[h.id]||d.status].filter(Boolean).join(' · ');
+   return `<li id="xq${i}" role="option" aria-selected="false" data-id="${esc(h.id)}"><b>${esc(nm(h.id))}</b>${sub?`<span>${esc(sub)}</span>`:''}</li>`;}).join('')
+   :'<li class="none" role="option" aria-disabled="true">No one on the tree matches that yet.</li>';
+  res.hidden=false; q.setAttribute('aria-expanded','true'); mark(hits.length?0:-1); }
+ q.addEventListener('input',run); q.addEventListener('focus',()=>{ if(q.value.trim()) run(); });
+ q.addEventListener('keydown',e=>{ if(res.hidden&&e.key!=='Escape') { if(e.key==='ArrowDown') run(); else return; }
+  if(e.key==='ArrowDown'){e.preventDefault(); if(hits.length) mark((sel+1)%hits.length);}
+  else if(e.key==='ArrowUp'){e.preventDefault(); if(hits.length) mark((sel-1+hits.length)%hits.length);}
+  else if(e.key==='Enter'){e.preventDefault(); if(sel>=0&&hits[sel]) pick(hits[sel].id);}
+  else if(e.key==='Escape'){ if(!res.hidden){e.preventDefault(); e.stopPropagation(); close();} else q.value=''; } });
+ res.addEventListener('mousedown',e=>e.preventDefault());
+ res.addEventListener('click',e=>{const li=e.target.closest('li[data-id]'); if(li) pick(li.dataset.id);});
+ q.addEventListener('blur',()=>setTimeout(close,120));
+})();
 document.querySelectorAll('.linebtn').forEach(b=>b.addEventListener('click',()=>{ focus(b.dataset.go); document.getElementById('explore').scrollIntoView({behavior:matchMedia('(prefers-reduced-motion:reduce)').matches?'auto':'smooth'}); }));
 // Cards as keyboard buttons: Tab reaches each person, Enter or Space centres the tree on them.
 function focusCard(id){ const c=document.querySelector(`#FamilyChart .card[data-id="${CSS.escape(id)}"]`); if(c) c.focus({preventScroll:true}); }
