@@ -10569,7 +10569,7 @@
  ],
  "f_grover": [
   {
-   "claim": "Muriel was born 25 Mar 1914 in Ursa to Grover L. and Jennie Daugherty Frazier; brothers Kenneth, Melvin E. and Thomas predeceased her; a sister survived her.",
+   "claim": "Muriel was born 25 Mar 1914 in Ursa to Grover L. and Jennie Daugherty Frazier; brothers Kenneth, Melvin E. and Thomas predeceased her; sister Enid Humphrey survived her.",
    "title": "Obituary of Muriel E. Robertson, Niebur Funeral Homes",
    "date": "2015",
    "repository": "Niebur Funeral Homes",
@@ -11010,6 +11010,18 @@
    "access": "free",
    "image": null,
    "transcript": null,
+   "confidence": "Proven"
+  }
+ ],
+ "f_enid": [
+  {
+   "claim": "Enid Humphrey died 1 Sep 2016; born 13 Sep 1920 in Ursa township, daughter of Grover and Jennie Daugherty Frazier; raised from infancy by her father and grandparents Thomas J. and Belle Frazier; m. James E. Humphrey 16 Jan 1943, Chicago; Quincy High School 1938; B.S. and M.S., Western Illinois University; taught 34 years, retired 1981; buried Calvary Cemetery.",
+   "title": "Obituary of Enid Humphrey, Hansen-Spear Funeral Home",
+   "date": "2016-09",
+   "repository": "Hansen-Spear Funeral Home",
+   "citation": "hansenspear.com obituary 27610507",
+   "url": "https://www.hansenspear.com/obituaries/Enid-Humphrey?obId=27610507",
+   "access": "free",
    "confidence": "Proven"
   }
  ]

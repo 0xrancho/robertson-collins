@@ -387,7 +387,8 @@ const people=[
  ['f_susanwright','Susan','Wright','F','b. Illinois','Muriel\'s great-grandmother — likely',['Named as mother on daughter Julia\'s 1936 death certificate and on the 1882 marriage record'],[],['f_henryfurry']],
  ['f_melvin','Melvin Eugene','Frazier','M','b. 1 Apr 1916, Illinois · d. 11 Feb 2008, Adams Co. IL','Muriel\'s brother',['Predeceased Muriel (her 2015 obituary)','Social Security Death Index; buried New Providence Cemetery'],['f_grover','f_jennie'],[]],
  ['f_kenneth','Kenneth Eldred','Frazier','M','b. c.1913, Illinois · d. before 2015','Muriel\'s brother',['Predeceased Muriel (her 2015 obituary)','1920 census, age 7; WWII draft registration, Ursa, 1940'],['f_grover','f_jennie'],[]],
- ['f_thomasg','Thomas George','Frazier','M','b. c.1918, Illinois · d. before 2015','Muriel\'s brother',['Predeceased Muriel (her 2015 obituary)','1920 census, age 1; WWII draft registration, Ursa, 1940'],['f_grover','f_jennie'],[]]
+ ['f_thomasg','Thomas George','Frazier','M','b. c.1918, Illinois · d. before 2015','Muriel\'s brother',['Predeceased Muriel (her 2015 obituary)','1920 census, age 1; WWII draft registration, Ursa, 1940'],['f_grover','f_jennie'],[]],
+ ['f_enid','Enid E.','Frazier','F','b. 13 Sep 1920, Ursa twp, Adams Co. IL · d. 1 Sep 2016, Quincy IL','Muriel\'s sister; teacher 34 years',['Obituary, Hansen-Spear Funeral Home, 2016: daughter of Grover and Jennie Daugherty Frazier','Raised by her father and grandparents Thomas J. and Belle Frazier after her mother\'s death','m. James E. Humphrey of Ursa, 16 Jan 1943, Chicago','1930 census, Ursa (Enid, 9); 1940 census (Enid, 19)'],['f_grover','f_jennie'],[]]
 ];
 const byId={}; const data=people.map(([id,f,l,g,dates,status,rec,parents,spouses,route])=>{
  const o={id,data:{"first name":f,"last name":l,gender:g,dates,status,route:route||'',rec},rels:{parents:[...parents],spouses:[...spouses],children:[]}}; byId[id]=o; return o;});
