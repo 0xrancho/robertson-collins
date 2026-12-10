@@ -7589,6 +7589,18 @@
    "image": null,
    "transcript": null,
    "confidence": "Proven"
+  },
+  {
+   "claim": "1950 census, City of Pittsfield, Pike Co. IL: Gaylord Robertson, 40, head, farmer; wife Muriel E., 36; four children aged 10–15 including Gaylord Jr., 13, son (Bud).",
+   "title": "1950 U.S. census, Pittsfield, Pike Co. IL, ED 75-32, sheet 27, lines 21–26",
+   "date": "1950-04-18",
+   "repository": "National Archives (1950census.archives.gov)",
+   "citation": "ED 75-32, sheet 27, lines 21–26; image 43290879-Illinois-032187-0029",
+   "url": "https://1950census.archives.gov/",
+   "access": "free",
+   "image": "evidence/f2-1950-census-pike-ed75-32-robertson.jpg",
+   "transcript": "Robertson, Gaylord — Head — W M 40 — Illinois — Farmer; Muriel E — Wife — 36; Gaylord Jr — Son — 13",
+   "confidence": "Proven"
   }
  ],
  "c_carol": [
@@ -7652,6 +7664,18 @@
    "access": "login",
    "image": null,
    "transcript": null,
+   "confidence": "Proven"
+  },
+  {
+   "claim": "Mike V. Collins died 14 Jan 2021 at Lincolnshire Memory Care, Decatur IL, aged 74; born 6 Mar 1946 Pittsfield, son of Archie and Leota Collins; B.A. Western Illinois University, M.A. Sangamon State University; U.S. Air Force, mainly Turkey and Offutt AFB; special assistant to Congressman Paul Findley two years; Illinois State Board of Elections, Illinois EPA, Dept. of Energy and Natural Resources, Dept. of Natural Resources 1975–2002; survived by his sister Carole; private interment Nebo Cemetery.",
+   "title": "Obituary of Mike V. Collins, State Journal-Register",
+   "date": "2021-01-19",
+   "repository": "Legacy.com",
+   "citation": "State Journal-Register obituary, 19–21 Jan 2021, legacy.com id 9336042 (Niebur Funeral Home, Pittsfield)",
+   "url": "https://www.legacy.com/us/obituaries/sj-r/name/mike-collins-obituary?id=9336042",
+   "access": "free",
+   "image": null,
+   "transcript": "served in the United States Air Force, primarily in Turkey and Omaha, NE at Offutt Air Force Base",
    "confidence": "Proven"
   }
  ],
@@ -10541,6 +10565,452 @@
    "image": "evidence/c6-conway-1892-life-of-paine-v1-p5-sister-elizabeth.jpg",
    "transcript": null,
    "confidence": "Weak"
+  }
+ ],
+ "f_grover": [
+  {
+   "claim": "Muriel was born 25 Mar 1914 in Ursa to Grover L. and Jennie Daugherty Frazier; brothers Kenneth, Melvin E. and Thomas predeceased her; a sister survived her.",
+   "title": "Obituary of Muriel E. Robertson, Niebur Funeral Homes",
+   "date": "2015",
+   "repository": "Niebur Funeral Homes",
+   "citation": "nieburfh.com obituary, read 2026-12-09",
+   "url": "https://www.nieburfh.com/obituary/Muriel-Robertson",
+   "access": "free",
+   "image": null,
+   "transcript": "\"She was born March 25, 1914 in Ursa, IL to Grover L. and Jennie Daugherty Frazier.\"",
+   "confidence": "Proven"
+  },
+  {
+   "claim": "Grover L. Frazier, 22, married Jennie P. Daugherty, 22, on 3 Jan 1912 at Mendon; his parents T. J. Frazier and Mary Belle Woodruff; hers Geo Daugherty and Susan Furry (index).",
+   "title": "Illinois, County Marriages, 1810-1940",
+   "date": "1912",
+   "repository": "FamilySearch",
+   "citation": "Grover L Frazier and Jennie P Daugherty, 03 Jan 1912",
+   "url": "https://www.familysearch.org/ark:/61903/1:1:Q288-VRKM",
+   "access": "free",
+   "image": null,
+   "transcript": null,
+   "confidence": "Proven"
+  },
+  {
+   "claim": "1920 census, Ursa twp ED 62 sheet 13A: Grover 29, Jennie 29, Kenneth 7, Muriel 5, Melvin 3 10/12, Thomas 1 5/12.",
+   "title": "United States Census, 1920",
+   "date": "1920",
+   "repository": "NARA T625 via FamilySearch",
+   "citation": "Ursa Twp, Adams, IL, ED 62, sheet 13A, line 1",
+   "url": "https://www.familysearch.org/ark:/61903/1:1:MJ9R-QDJ",
+   "access": "free",
+   "image": null,
+   "transcript": null,
+   "confidence": "Proven"
+  },
+  {
+   "claim": "1930 census, Ursa: Grover L. with mother Belle 71 and children Kenneth E. 17, 'Nauriel' E. 16, Melvin E. 14, Thomas G. 11; no wife.",
+   "title": "United States Census, 1930",
+   "date": "1930",
+   "repository": "NARA T626 via FamilySearch",
+   "citation": "Ursa, ED 63, sheet 13A, line 33",
+   "url": "https://www.familysearch.org/ark:/61903/1:1:XSRQ-1J1",
+   "access": "free",
+   "image": null,
+   "transcript": null,
+   "confidence": "Proven"
+  },
+  {
+   "claim": "Grover L., born 16 Dec 1890, youngest child of Thomas J. and Belle; farm partner with his father; married Jennie Daugherty; children Kennett, Merle, Melvin and Thomas G.",
+   "title": "Wilcox, Quincy and Adams County History and Representative Men (1919), vol. 2",
+   "date": "1919",
+   "repository": "Internet Archive (quincyadamscount21wilc)",
+   "citation": "pp. 812-813",
+   "url": "https://archive.org/details/quincyadamscount21wilc/page/813",
+   "access": "free",
+   "image": "evidence/f1-wilcox1919-p813-thomas-j-frazier.jpg",
+   "transcript": "\"This son married Jennie Daugherty, and their four children are Kennett, Merle, Melvin and Thomas G.\"",
+   "confidence": "Proven"
+  },
+  {
+   "claim": "Grover Lee Frazier died 25 Feb 1959 (Adams County death card index).",
+   "title": "Illinois, Adams County, Card Index to Deaths, 1877-1990",
+   "date": "1959",
+   "repository": "FamilySearch",
+   "citation": "Grover Lee Frazier, 25 Feb 1959",
+   "url": "https://www.familysearch.org/ark:/61903/1:1:QKQL-PWH2",
+   "access": "free",
+   "image": null,
+   "transcript": null,
+   "confidence": "Proven"
+  }
+ ],
+ "f_jennie": [
+  {
+   "claim": "Mrs. Jennie Frazier died 13 Jun 1923 in Ursa township, aged 32y 7m 25d, born 18 Oct 1890; father Geo Daugherty (Penn.), mother Julia Furry (Ill.); cause tuberculosis of the bowels; informant Grover Frazier; buried New Providence 15 Jun 1923; undertaker A. W. Daugherty, Quincy.",
+   "title": "Illinois, Deaths and Stillbirths, 1916-1948 (certificate image read)",
+   "date": "1923",
+   "repository": "FamilySearch",
+   "citation": "State cert. 23082, Adams Co. reg. 32",
+   "url": "https://www.familysearch.org/ark:/61903/1:1:N3B7-BQ4",
+   "access": "free",
+   "image": "evidence/f1-jennie-frazier-death-cert-1923.jpg",
+   "transcript": "\"Tuberculosis of Bowels\"",
+   "confidence": "Proven"
+  },
+  {
+   "claim": "1900 census, Mendon: George and Julia M. Daugherty with Susan M. 17, Martha A. 14, George H. 12, Jennie P. 10, Julia N. 5, Myrtle 3.",
+   "title": "United States Census, 1900",
+   "date": "1900",
+   "repository": "NARA T623 via FamilySearch",
+   "citation": "Mendon, Adams, IL",
+   "url": "https://www.familysearch.org/ark:/61903/1:1:MSSM-PS6",
+   "access": "free",
+   "image": null,
+   "transcript": null,
+   "confidence": "Proven"
+  }
+ ],
+ "f_thomasj": [
+  {
+   "claim": "Thomas Jefferson Frazier, farmer, born 25 Jun 1857 at Ursa, died 23 Mar 1930 in Ursa township; father Lemuel Frazier (Ky.), mother Eva Ahalt (Md.).",
+   "title": "Illinois, Deaths and Stillbirths, 1916-1948",
+   "date": "1930",
+   "repository": "FamilySearch",
+   "citation": "cert. 31",
+   "url": "https://www.familysearch.org/ark:/61903/1:1:NQY3-4Z7",
+   "access": "free",
+   "image": null,
+   "transcript": null,
+   "confidence": "Proven"
+  },
+  {
+   "claim": "Biography of Thomas J. Frazier: son of Lemuel G. and Eva M. (Ahalt) Frazier; the farm was the Michael Daugherty farm; 1904 barn; married Belle Woodruff 15 Jun 1881; children Mabel E., Ida M., Grover L.",
+   "title": "Wilcox, Quincy and Adams County History and Representative Men (1919), vol. 2",
+   "date": "1919",
+   "repository": "Internet Archive",
+   "citation": "pp. 812-813",
+   "url": "https://archive.org/details/quincyadamscount21wilc/page/812",
+   "access": "free",
+   "image": "evidence/f1-wilcox1919-p812-thomas-j-frazier.jpg",
+   "transcript": "\"Thomas J. Frazier is just naturally a good farmer, a good business man and a good all around citizen.\"",
+   "confidence": "Proven"
+  },
+  {
+   "claim": "Earlier biography of Thomas J. Frazier, with a full-page photograph 'T. J. Frazier and Family' (parents, two daughters, and Grover as a boy).",
+   "title": "Collins & Perry, Past and Present of the City of Quincy and Adams County (1905)",
+   "date": "1905",
+   "repository": "Internet Archive (pastpresentofcit00coll)",
+   "citation": "pp. 724-725 and plate",
+   "url": null,
+   "access": "free",
+   "image": "evidence/f1-collins-perry1905-plate-tj-frazier-and-family.jpg",
+   "transcript": null,
+   "confidence": "Proven"
+  },
+  {
+   "claim": "1860 census, Ursa: Lemuel (indexed 'Samuel') Frazier 45 Ky, Eva M. 38 Ky, with Theophilus 16, Montgomery 14, Mary S. 12, Josephine 9, Alexander 6, Ida 1 — and Thomas, 2.",
+   "title": "United States Census, 1860",
+   "date": "1860",
+   "repository": "NARA M653 via FamilySearch",
+   "citation": "Ursa, Adams, IL",
+   "url": "https://www.familysearch.org/ark:/61903/1:1:MX4V-YYL",
+   "access": "free",
+   "image": null,
+   "transcript": null,
+   "confidence": "Likely"
+  }
+ ],
+ "f_belle": [
+  {
+   "claim": "Belle Frazier died 22 Apr 1939 in Ellington township, aged 80, born 3 Feb 1859 at Ursa; father Freeman Woodruff, mother Francis Harrison; buried New Providence.",
+   "title": "Illinois, Deaths and Stillbirths, 1916-1948",
+   "date": "1939",
+   "repository": "FamilySearch",
+   "citation": "cert. 64",
+   "url": "https://www.familysearch.org/ark:/61903/1:1:NQSF-7LC",
+   "access": "free",
+   "image": null,
+   "transcript": null,
+   "confidence": "Proven"
+  },
+  {
+   "claim": "Thomas J. Frazier married Aura Bell Woodruff, 23, at Ursa on 15 Jun 1881; his parents Lemuel and Eva M. Ahalt; hers Freeman Woodruff and Fanny Harrison (index).",
+   "title": "Illinois, County Marriages, 1810-1940",
+   "date": "1881",
+   "repository": "FamilySearch",
+   "citation": "15 Jun 1881",
+   "url": "https://www.familysearch.org/ark:/61903/1:1:Q288-FXQF",
+   "access": "free",
+   "image": null,
+   "transcript": null,
+   "confidence": "Proven"
+  }
+ ],
+ "f_lemuel": [
+  {
+   "claim": "Lemuel G. Frazier born at Cynthiana, Harrison Co. KY, 18 Feb 1811, son of George and Lucretia (Blackburn) Frazier; arrived in Adams County 13 Apr 1827; died 5 Oct 1880; coroner; Christian Church.",
+   "title": "Wilcox, Quincy and Adams County History and Representative Men (1919), vol. 2",
+   "date": "1919",
+   "repository": "Internet Archive",
+   "citation": "pp. 812, 1342-1343",
+   "url": "https://archive.org/details/quincyadamscount21wilc/page/1343",
+   "access": "free",
+   "image": "evidence/f1-wilcox1919-p1343-lemuel-g-frazier.jpg",
+   "transcript": null,
+   "confidence": "Likely"
+  }
+ ],
+ "f_eva": [
+  {
+   "claim": "Eva M. Ahalt born in Frederick County, Maryland, 10 Sep 1829, daughter of Isaac and Margaret (Remsberg) Ahalt; a small girl when her family came to Ursa township; died 9 Dec 1902.",
+   "title": "Wilcox, Quincy and Adams County History and Representative Men (1919), vol. 2",
+   "date": "1919",
+   "repository": "Internet Archive",
+   "citation": "pp. 812-813, 1343",
+   "url": "https://archive.org/details/quincyadamscount21wilc/page/1343",
+   "access": "free",
+   "image": "evidence/f1-wilcox1919-p1343-lemuel-g-frazier.jpg",
+   "transcript": null,
+   "confidence": "Likely"
+  }
+ ],
+ "f_george": [
+  {
+   "claim": "1850 census, Quincy south ward: George Frazier, 73, born Pennsylvania, in the household of Thomas Jasper 36 and Polly A. Jasper 29.",
+   "title": "United States Census, 1850",
+   "date": "1850",
+   "repository": "NARA M432 via FamilySearch",
+   "citation": "Quincy south ward, dwelling 107",
+   "url": "https://www.familysearch.org/ark:/61903/1:1:M85F-LXH",
+   "access": "free",
+   "image": null,
+   "transcript": null,
+   "confidence": "Likely"
+  },
+  {
+   "claim": "George Frazier, of Scotch-Irish ancestry, set out from Cynthiana, Kentucky, with grown sons and daughters by wagon; the family arrived in Ursa township in April 1827; five sons, three daughters; daughter Polly Ann married Thomas Jasper of Quincy.",
+   "title": "Wilcox, Quincy and Adams County History and Representative Men (1919), vol. 2",
+   "date": "1919",
+   "repository": "Internet Archive",
+   "citation": "p. 1342",
+   "url": "https://archive.org/details/quincyadamscount21wilc/page/1342",
+   "access": "free",
+   "image": "evidence/f1-wilcox1919-p1342-alexander-r-frazier.jpg",
+   "transcript": null,
+   "confidence": "Likely"
+  }
+ ],
+ "f_lucretia": [
+  {
+   "claim": "George Frazier married Polly Blackburn, Harrison County, Kentucky, 1805, page 414 (index).",
+   "title": "Kentucky, County Marriages, 1786-1965",
+   "date": "1805",
+   "repository": "FamilySearch",
+   "citation": "George Frazier and Polly Blackburn, 1805",
+   "url": "https://www.familysearch.org/ark:/61903/1:1:V5Z4-15P",
+   "access": "free",
+   "image": null,
+   "transcript": null,
+   "confidence": "Likely"
+  }
+ ],
+ "f_freeman": [
+  {
+   "claim": "Co. B, 78th Illinois Infantry: Freeman Woodruff of Ursa, first sergeant 9 Aug 1862, promoted 2nd lieutenant 20 Apr 1863, 1st lieutenant 15 Mar 1864, mustered out 7 Jun 1865.",
+   "title": "Report of the Adjutant General of the State of Illinois, vol. 5 (1901)",
+   "date": "1901",
+   "repository": "Internet Archive (reportofadjutant05illi1)",
+   "citation": "p. 6, Company B",
+   "url": null,
+   "access": "free",
+   "image": "evidence/f1-ilagr-vol5-78th-ill-cob-officers-woodruff.jpg",
+   "transcript": null,
+   "confidence": "Proven"
+  },
+  {
+   "claim": "Captain Freeman Woodruff, born Butler Co. OH 22 Jul 1822, son of Timothy Woodruff and Abigail Seward; came to Adams County 1838; married Frances Harrison 28 Dec 1844; died 14 Jan 1905; enlisted leaving his threshing machine in the field.",
+   "title": "Collins & Perry, Past and Present of the City of Quincy and Adams County (1905)",
+   "date": "1905",
+   "repository": "Internet Archive (pastpresentofcit00coll)",
+   "citation": "Freeman Woodruff sketch and plate",
+   "url": null,
+   "access": "free",
+   "image": "evidence/f1-collins-perry1905-capt-freeman-woodruff-sketch.jpg",
+   "transcript": "\"leaving his machine in the field he started for the front\"",
+   "confidence": "Likely"
+  }
+ ],
+ "f_frances": [
+  {
+   "claim": "Frances Harrison born 29 Dec 1825, daughter of John and Frances (Butler) Harrison, natives of Ohio, of Ursa township.",
+   "title": "Collins & Perry, Past and Present of the City of Quincy and Adams County (1905)",
+   "date": "1905",
+   "repository": "Internet Archive",
+   "citation": "Freeman Woodruff sketch",
+   "url": null,
+   "access": "free",
+   "image": "evidence/f1-collins-perry1905-plate-mr-mrs-freeman-woodruff.jpg",
+   "transcript": null,
+   "confidence": "Likely"
+  }
+ ],
+ "f_georged": [
+  {
+   "claim": "George Daugherty, retired farmer, born Philadelphia 24 Jun 1858, died 21 Feb 1926 Mendon twp; father John Daugherty (Ireland), mother Jane Green (Ireland).",
+   "title": "Illinois, Deaths and Stillbirths, 1916-1948",
+   "date": "1926",
+   "repository": "FamilySearch",
+   "citation": "cn 7590",
+   "url": "https://www.familysearch.org/ark:/61903/1:1:NQR8-RD5",
+   "access": "free",
+   "image": null,
+   "transcript": null,
+   "confidence": "Proven"
+  },
+  {
+   "claim": "1860 census, Mendon: John Dougherty 30 Ireland, Jane 27 Ireland, James 5 Pa, John 3 Pa, George 2 Pa.",
+   "title": "United States Census, 1860",
+   "date": "1860",
+   "repository": "NARA M653 via FamilySearch",
+   "citation": "Mendon, p. 473",
+   "url": "https://www.familysearch.org/ark:/61903/1:1:MX4K-ZS7",
+   "access": "free",
+   "image": null,
+   "transcript": null,
+   "confidence": "Likely"
+  },
+  {
+   "claim": "George Dougherty, 24, married Julia M. Ferry [Furry], 24, 22 Feb 1882 at Mendon; his parents James Dougherty and Jane Aikens; hers Henry Ferry and Susan Wright (index).",
+   "title": "Illinois, County Marriages, 1810-1940",
+   "date": "1882",
+   "repository": "FamilySearch",
+   "citation": "22 Feb 1882",
+   "url": "https://www.familysearch.org/ark:/61903/1:1:Q288-FLKZ",
+   "access": "free",
+   "image": null,
+   "transcript": null,
+   "confidence": "Proven"
+  }
+ ],
+ "f_julia": [
+  {
+   "claim": "Julia May Daugherty, born Mendon 9 Jan 1859, died Quincy 15 Feb 1936; father Henry Furry, mother Susan Wright; buried Stahl cemetery, Gilmer.",
+   "title": "Illinois, Deaths and Stillbirths, 1916-1948",
+   "date": "1936",
+   "repository": "FamilySearch",
+   "citation": "cn 5101",
+   "url": "https://www.familysearch.org/ark:/61903/1:1:N3CT-7BN",
+   "access": "free",
+   "image": null,
+   "transcript": null,
+   "confidence": "Proven"
+  }
+ ],
+ "f_johnd": [
+  {
+   "claim": "1880 census, Mendon: John Dougherty 63 Ireland, Jane 50 Ireland, with George, Thomas 19, Martha J. 17, William 12, Mary A. 6.",
+   "title": "United States Census, 1880",
+   "date": "1880",
+   "repository": "NARA T9 via FamilySearch",
+   "citation": "Mendon ED 17, sheet 270A",
+   "url": "https://www.familysearch.org/ark:/61903/1:1:MXNM-K54",
+   "access": "free",
+   "image": null,
+   "transcript": null,
+   "confidence": "Likely"
+  },
+  {
+   "claim": "Death notice: John Dougherty, born 25 Dec 1816, died 26 Dec 1894; married Jane Aiken 10 May 1854 (index of the notice; page not read).",
+   "title": "NewspaperArchive Vital Records index (Quincy Weekly Whig, 3 Jan 1895)",
+   "date": "1895",
+   "repository": "FamilySearch",
+   "citation": "",
+   "url": "https://www.familysearch.org/ark:/61903/1:1:X418-J8PK",
+   "access": "free",
+   "image": null,
+   "transcript": null,
+   "confidence": "Likely"
+  }
+ ],
+ "f_janeaiken": [
+  {
+   "claim": "Jane named as wife in the 1860 and 1880 censuses (born Ireland) and as Jane Aiken in the 1895 death notice index; Jane Aikens on George's 1882 marriage; Jane Rikins on son Thomas's death certificate; Jane Green on George's.",
+   "title": "Census and vital records (see John Dougherty)",
+   "date": "1860-1926",
+   "repository": "FamilySearch",
+   "citation": "",
+   "url": "https://www.familysearch.org/ark:/61903/1:1:X418-J8PK",
+   "access": "free",
+   "image": null,
+   "transcript": null,
+   "confidence": "Likely"
+  }
+ ],
+ "f_henryfurry": [
+  {
+   "claim": "Henry Furry, father of Julia May Daugherty, named on her 1936 death certificate; on another child's certificate born Pennsylvania; Find a Grave index gives death 22 Feb 1888, Mendon Cemetery.",
+   "title": "Illinois, Deaths and Stillbirths; Find a Grave Index",
+   "date": "1888-1936",
+   "repository": "FamilySearch",
+   "citation": "",
+   "url": "https://www.familysearch.org/ark:/61903/1:1:N3CT-7BX",
+   "access": "free",
+   "image": null,
+   "transcript": null,
+   "confidence": "Likely"
+  }
+ ],
+ "f_susanwright": [
+  {
+   "claim": "Susan Wright named as Julia's mother on Julia's 1936 death certificate and on the 1882 marriage record.",
+   "title": "Illinois, Deaths and Stillbirths, 1916-1948",
+   "date": "1936",
+   "repository": "FamilySearch",
+   "citation": "",
+   "url": "https://www.familysearch.org/ark:/61903/1:1:N3CT-7BN",
+   "access": "free",
+   "image": null,
+   "transcript": null,
+   "confidence": "Likely"
+  }
+ ],
+ "f_melvin": [
+  {
+   "claim": "Melvin E. Frazier, born 1 Apr 1916, died 11 Feb 2008, Adams County (SSDI); Muriel's obituary lists him among brothers who predeceased her.",
+   "title": "United States, Social Security Death Index",
+   "date": "2008",
+   "repository": "FamilySearch",
+   "citation": "",
+   "url": "https://www.familysearch.org/ark:/61903/1:1:VSSB-TJ3",
+   "access": "free",
+   "image": null,
+   "transcript": null,
+   "confidence": "Proven"
+  }
+ ],
+ "f_kenneth": [
+  {
+   "claim": "Muriel's 2015 obituary: preceded in death by three brothers, Kenneth, Melvin E. and Thomas Frazier.",
+   "title": "Obituary of Muriel E. Robertson, Niebur Funeral Homes",
+   "date": "2015",
+   "repository": "Niebur Funeral Homes",
+   "citation": "",
+   "url": "https://www.nieburfh.com/obituary/Muriel-Robertson",
+   "access": "free",
+   "image": null,
+   "transcript": null,
+   "confidence": "Proven"
+  }
+ ],
+ "f_thomasg": [
+  {
+   "claim": "Muriel's 2015 obituary: preceded in death by three brothers, Kenneth, Melvin E. and Thomas Frazier.",
+   "title": "Obituary of Muriel E. Robertson, Niebur Funeral Homes",
+   "date": "2015",
+   "repository": "Niebur Funeral Homes",
+   "citation": "",
+   "url": "https://www.nieburfh.com/obituary/Muriel-Robertson",
+   "access": "free",
+   "image": null,
+   "transcript": null,
+   "confidence": "Proven"
   }
  ]
 }
