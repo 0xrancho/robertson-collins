@@ -743,6 +743,18 @@
    "image": "evidence/greene-il-1849-allen-j-bridges-final-account-p468-469.jpg",
    "transcript": null,
    "confidence": "Proven"
+  },
+  {
+   "claim": "A War of 1812 index card names \"Bridges, Allen J.\", private, 4th Regiment (Booth's), Georgia Militia. This is the younger Allen J. Bridges (Likely); it separates him from the pensioner of W8159, born 1756.",
+   "title": "War of 1812 service index card, Allen J. Bridges, 4th (Booth's) Georgia Militia",
+   "date": "1812-1815",
+   "repository": "NARA",
+   "citation": "National Archives Catalog, NAID 70853160; image 1",
+   "url": "https://catalog.archives.gov/id/70853160",
+   "access": "free",
+   "image": "evidence/70853160-0001.jpg",
+   "transcript": null,
+   "confidence": "Likely"
   }
  ],
  "fleming": [
@@ -914,6 +926,30 @@
    "access": "free",
    "image": null,
    "transcript": "Bridges Green W. e. Aug. 15, '62, transf. 33d Ill. Inf.",
+   "confidence": "Proven"
+  },
+  {
+   "claim": "Service index card: Green W. Bridges, private, Co. C (not Co. B), 122nd Illinois Infantry, cross-referenced to Co. E, 33rd Illinois Infantry.",
+   "title": "Index card, Green W. Bridges, 122nd Illinois Infantry",
+   "date": "1862-1865",
+   "repository": "NARA",
+   "citation": "National Archives Catalog, NAID 49142682; image 1",
+   "url": "https://catalog.archives.gov/id/49142682",
+   "access": "free",
+   "image": "evidence/49142682-0001.jpg",
+   "transcript": null,
+   "confidence": "Proven"
+  },
+  {
+   "claim": "Pension index: Co. E 33rd Ill. Inf., enlisted 15 Aug 1862, additional service Co. C 122nd; invalid application 395,259 filed 1880, certificate 515,419; died 18 Nov 1925 at Kane, Ill.",
+   "title": "Organization Index to Pension Files (T289), Illinois, 33rd Ill. Inf.",
+   "date": "1880-1925",
+   "repository": "NARA",
+   "citation": "National Archives Catalog, NAID 411438519; image 71",
+   "url": "https://catalog.archives.gov/id/411438519",
+   "access": "free",
+   "image": null,
+   "transcript": null,
    "confidence": "Proven"
   }
  ],
@@ -1223,6 +1259,18 @@
    "image": null,
    "transcript": null,
    "confidence": "Proven"
+  },
+  {
+   "claim": "A James Carr served as private and fifer in the 3rd Regiment (Roulston's) West Tennessee Militia, the regiment named on the Macoupin Co. 1812 bounty-land list. That he is Elizabeth's husband is not shown.",
+   "title": "War of 1812 service index cards, James Carr, 3rd (Roulston's) West Tennessee Militia",
+   "date": "1812-1815",
+   "repository": "NARA",
+   "citation": "National Archives Catalog, NAID 70932706; images 1-2",
+   "url": "https://catalog.archives.gov/id/70932706",
+   "access": "free",
+   "image": "evidence/70932706-0001.jpg",
+   "transcript": null,
+   "confidence": "Weak"
   }
  ],
  "wineford": [
@@ -3633,6 +3681,18 @@
    "image": null,
    "transcript": null,
    "confidence": "Weak"
+  },
+  {
+   "claim": "The 23 Mar 1780 bond for \"the Brigg called Enterprize\", Rufus Gardner commander, owners James Vanuxem and Lardner Clark, 12 guns, 75 men. Bonds name the commander, owners and sureties but no crew, so they cannot place Michael aboard. Every privateer Race Horse bonded through Congress was from Massachusetts.",
+   "title": "Papers of the Continental Congress, Ships' Bonds for Letters of Marque and Reprisal, vol. 4",
+   "date": "1780",
+   "repository": "NARA",
+   "citation": "National Archives Catalog, NAID 503011480; image 190",
+   "url": "https://catalog.archives.gov/id/503011480",
+   "access": "free",
+   "image": "evidence/503011480-0190.jpg",
+   "transcript": null,
+   "confidence": "Proven"
   }
  ],
  "johnb": [
@@ -3958,6 +4018,42 @@
    "access": "login",
    "image": "evidence/t-cayuga-estate-box20-img1443-abraham-conrey-petition-1849-b-heirs-catherine-robertson.jpg",
    "transcript": "Catherine Robertson wife of John B. Robertson of Beverly, Adams County in the State of Illinois",
+   "confidence": "Proven"
+  },
+  {
+   "claim": "Beverly post office: John B. Robertson appointed postmaster 29 Dec 1837.",
+   "title": "Record of Appointment of Postmasters, Adams Co. IL (NARA M841)",
+   "date": "1837",
+   "repository": "NARA",
+   "citation": "National Archives Catalog, NAID 78735195; ledger p.472 (image 1)",
+   "url": "https://catalog.archives.gov/id/78735195",
+   "access": "free",
+   "image": "evidence/78735195-0001.jpg",
+   "transcript": "\"Beverly ... John B. Robertson ... 29 Dec 1837\"",
+   "confidence": "Proven"
+  },
+  {
+   "claim": "Abraham High succeeded him 7 Nov 1850; John B. Robertson was reappointed 11 Jan 1851.",
+   "title": "Record of Appointment of Postmasters, Adams Co. IL (NARA M841)",
+   "date": "1850-1851",
+   "repository": "NARA",
+   "citation": "National Archives Catalog, NAID 78735195; image 2",
+   "url": "https://catalog.archives.gov/id/78735195",
+   "access": "free",
+   "image": "evidence/78735195-0002.jpg",
+   "transcript": null,
+   "confidence": "Proven"
+  },
+  {
+   "claim": "Peter M. Robertson succeeded John B. Robertson as Beverly postmaster on 19 Apr 1876. Peter's relationship to him is not stated.",
+   "title": "Record of Appointment of Postmasters, Adams Co. IL (NARA M841)",
+   "date": "1876",
+   "repository": "NARA",
+   "citation": "National Archives Catalog, NAID 78735195; image 3",
+   "url": "https://catalog.archives.gov/id/78735195",
+   "access": "free",
+   "image": "evidence/78735195-0003.jpg",
+   "transcript": null,
    "confidence": "Proven"
   }
  ],
@@ -5109,6 +5205,18 @@
    "image": null,
    "transcript": null,
    "confidence": "Weak"
+  },
+  {
+   "claim": "Pension S.41813 belongs to a different William Manlove: aged 70 in Aug 1818 in Montgomery Co., Ohio (born c.1748), enlisted Kent Co. DE under Capt. Nathan Adams, Col. Haslet, and was still drawing his pension after 1818. Ours died by 1809.",
+   "title": "Revolutionary War pension file S.41813, William Manlove, Del.",
+   "date": "1818",
+   "repository": "NARA",
+   "citation": "National Archives Catalog, NAID 144131089; pp. 6-7",
+   "url": "https://catalog.archives.gov/id/144131089",
+   "access": "free",
+   "image": "evidence/144131089-0006.jpg",
+   "transcript": null,
+   "confidence": "Proven"
   }
  ],
  "nancy": [
@@ -5589,6 +5697,18 @@
    "image": null,
    "transcript": null,
    "confidence": "Weak"
+  },
+  {
+   "claim": "Context, not naming Ferris: Charles Smith Jr. describes his father Capt. Charles Smith's Stamford militia company as \"on the lines & exposed to perpetual incursions\", called out \"every day or two\" and skirmishing with Refugees who came after cattle.",
+   "title": "Revolutionary War pension file S.15983, Charles Smith, Conn.",
+   "date": "1832",
+   "repository": "NARA",
+   "citation": "National Archives Catalog, NAID 196649828; pp. 4-5",
+   "url": "https://catalog.archives.gov/id/196649828",
+   "access": "free",
+   "image": "evidence/196649828-0004.jpg",
+   "transcript": null,
+   "confidence": "Likely"
   }
  ],
  "georgew": [
@@ -5651,6 +5771,66 @@
    "image": null,
    "transcript": null,
    "confidence": "Weak"
+  },
+  {
+   "claim": "Company descriptive book: age 29, 5 ft 9 in, light complexion, dark eyes, brown hair, born New York City, carpenter; enlisted 15 Dec 1861.",
+   "title": "Compiled service record, George W. Robertson, 3rd Missouri Cavalry",
+   "date": "1861",
+   "repository": "NARA",
+   "citation": "National Archives Catalog, NAID 35276952; image 28",
+   "url": "https://catalog.archives.gov/id/35276952",
+   "access": "free",
+   "image": "evidence/35276952-0028.jpg",
+   "transcript": null,
+   "confidence": "Proven"
+  },
+  {
+   "claim": "April 1862: Sgt., Co. K, \"Absent in pursuit of a deserter and taken sick with Typhoid Fever at home, from 21st, at Beverly, Ills.\" Recruiting at Jacksonport and Batesville, Ark., Nov 1863–May 1864; promoted from 1st Sgt. Co. K to 2nd Lt. Co. I at Little Rock, 20 Sep 1864.",
+   "title": "Compiled service record, George W. Robertson, 3rd Missouri Cavalry",
+   "date": "1862-1864",
+   "repository": "NARA",
+   "citation": "National Archives Catalog, NAID 35276952; image 29 (returns card)",
+   "url": "https://catalog.archives.gov/id/35276952",
+   "access": "free",
+   "image": "evidence/35276952-0029.jpg",
+   "transcript": "\"Absent in pursuit of a deserter and taken sick with Typhoid Fever at home, from 21st, at Beverly, Ills.\"",
+   "confidence": "Proven"
+  },
+  {
+   "claim": "Commissioned 2nd lieutenant by the Governor of Missouri in place of Wm. H. Clymer, accepted 19 Sep 1864.",
+   "title": "Compiled service record, George W. Robertson, 3rd Missouri Cavalry",
+   "date": "1864",
+   "repository": "NARA",
+   "citation": "National Archives Catalog, NAID 35276952; image 23",
+   "url": "https://catalog.archives.gov/id/35276952",
+   "access": "free",
+   "image": "evidence/35276952-0023.jpg",
+   "transcript": null,
+   "confidence": "Proven"
+  },
+  {
+   "claim": "Pension index: invalid application 569,291 filed 8 Apr 1886, certificate 436,362; died 31 Mar 1911; widow's application 963,414 filed 23 Apr 1911, certificate 726,402.",
+   "title": "Organization Index to Pension Files (T289), Missouri, 3rd Mo. Cav.",
+   "date": "1886-1911",
+   "repository": "NARA",
+   "citation": "National Archives Catalog, NAID 412351745; image 500",
+   "url": "https://catalog.archives.gov/id/412351745",
+   "access": "free",
+   "image": null,
+   "transcript": null,
+   "confidence": "Proven"
+  },
+  {
+   "claim": "The only Iowa George W. Robertson in the federal service index is a private in Co. E, 38th Iowa Infantry, with nothing tying him to ours. No Iowa officer of the name appears, so the obituary's Iowa captaincy is unsupported.",
+   "title": "Index card, George W. Robertson, 38th Iowa Infantry",
+   "date": "1862-1865",
+   "repository": "NARA",
+   "citation": "National Archives Catalog, NAID 85937162; image 1",
+   "url": "https://catalog.archives.gov/id/85937162",
+   "access": "free",
+   "image": "evidence/85937162-0001.jpg",
+   "transcript": null,
+   "confidence": "Proven"
   }
  ],
  "nathanielb": [
@@ -5761,6 +5941,30 @@
    "image": null,
    "transcript": null,
    "confidence": "Weak"
+  },
+  {
+   "claim": "Service index card: N. B. Robertson, Co. E, 78th Illinois Infantry; private at enlistment, sergeant at discharge.",
+   "title": "Index card, Nathaniel B. Robertson, 78th Illinois Infantry",
+   "date": "1862-1864",
+   "repository": "NARA",
+   "citation": "National Archives Catalog, NAID 49829175; image 1",
+   "url": "https://catalog.archives.gov/id/49829175",
+   "access": "free",
+   "image": "evidence/49829175-0001.jpg",
+   "transcript": null,
+   "confidence": "Proven"
+  },
+  {
+   "claim": "Pension index: invalid application 169,710 filed 23 Oct 1871, certificate 120,801; widow Anna's application 356,076, certificate 239,612. The pension file itself is not online.",
+   "title": "Organization Index to Pension Files (T289), Illinois, 78th Ill. Inf.",
+   "date": "1871-1887",
+   "repository": "NARA",
+   "citation": "National Archives Catalog, NAID 411490250; image 906",
+   "url": "https://catalog.archives.gov/id/411490250",
+   "access": "free",
+   "image": null,
+   "transcript": null,
+   "confidence": "Proven"
   }
  ],
  "roseline": [
@@ -8603,6 +8807,54 @@
    "image": null,
    "transcript": null,
    "confidence": "Weak"
+  },
+  {
+   "claim": "Parke Co., Ind., 20 May 1833: he has moved to Parke \"where he has two children living\" and \"has no home and is compelled to live wherever he can find subsistence and shelter for his body\".",
+   "title": "Revolutionary War pension file S.16774, Jesse Duncan, N.C.",
+   "date": "1833",
+   "repository": "NARA",
+   "citation": "National Archives Catalog, NAID 54468207; pp. 70-71",
+   "url": "https://catalog.archives.gov/id/54468207",
+   "access": "free",
+   "image": "evidence/54468207-0070.jpg",
+   "transcript": "\"compelled to live wherever he can find subsistence and shelter for his body\"",
+   "confidence": "Proven"
+  },
+  {
+   "claim": "Russell Co., Va., 29 Dec 1835: transfer of his pension to Virginia, \"having children as well in Virginia as in Indiana\".",
+   "title": "Revolutionary War pension file S.16774, Jesse Duncan, N.C.",
+   "date": "1835",
+   "repository": "NARA",
+   "citation": "National Archives Catalog, NAID 54468207; p. 25",
+   "url": "https://catalog.archives.gov/id/54468207",
+   "access": "free",
+   "image": "evidence/54468207-0025.jpg",
+   "transcript": null,
+   "confidence": "Proven"
+  },
+  {
+   "claim": "Floyd Co., Ky., 13 Apr 1839: transfer to Kentucky because \"he has grand Children In Kentucky with whome he wishes to live\".",
+   "title": "Revolutionary War pension file S.16774, Jesse Duncan, N.C.",
+   "date": "1839",
+   "repository": "NARA",
+   "citation": "National Archives Catalog, NAID 54468207; pp. 12-13",
+   "url": "https://catalog.archives.gov/id/54468207",
+   "access": "free",
+   "image": "evidence/54468207-0012.jpg",
+   "transcript": null,
+   "confidence": "Proven"
+  },
+  {
+   "claim": "Cincinnati, 3 Mar 1831: Saml. F. Hunt writes that \"An old soldier who calls himself Jesse Duncan\" asked his help to get on the pension list (one of his earlier, failed attempts).",
+   "title": "Revolutionary War pension file S.16774, Jesse Duncan, N.C.",
+   "date": "1831",
+   "repository": "NARA",
+   "citation": "National Archives Catalog, NAID 54468207; pp. 59-60",
+   "url": "https://catalog.archives.gov/id/54468207",
+   "access": "free",
+   "image": "evidence/54468207-0059.jpg",
+   "transcript": null,
+   "confidence": "Proven"
   }
  ],
  "c_hannahpaschell": [
@@ -8920,6 +9172,42 @@
    "access": "login",
    "image": "evidence/c9-pike-il-death-1910-matilda-neece-father-garett-williams-mother-charity-beemer.jpg",
    "transcript": "Garett Williams",
+   "confidence": "Proven"
+  },
+  {
+   "claim": "Son Philip B. Williams's enlistment paper, in his own hand: \"born in Carroll County in the State of Virginia aged Thirty one years\", a farmer; enlisted at Hartford, Mo., 29 Aug 1862. This matches the 1888 sketch that names his parents Garet and Charity.",
+   "title": "Compiled service record, Philip B. Williams, Co. D, 27th Missouri Infantry",
+   "date": "1862",
+   "repository": "NARA",
+   "citation": "National Archives Catalog, NAID 517995686; image 25",
+   "url": "https://catalog.archives.gov/id/517995686",
+   "access": "free",
+   "image": "evidence/517995686-0025.jpg",
+   "transcript": "\"I, Phillip B Williams born in Carroll County in the State of Virginia aged Thirty one years\"",
+   "confidence": "Proven"
+  },
+  {
+   "claim": "Philip B. Williams \"Sick at Paint Rock Hospital\", 6 May 1864, and on the roll of convalescents at Huntsville, Ala., 30 Jun 1864: the sketch's claim that he fought at Atlanta is doubtful.",
+   "title": "Compiled service record, Philip B. Williams, Co. D, 27th Missouri Infantry",
+   "date": "1864",
+   "repository": "NARA",
+   "citation": "National Archives Catalog, NAID 517995686; images 11, 3",
+   "url": "https://catalog.archives.gov/id/517995686",
+   "access": "free",
+   "image": "evidence/517995686-0011.jpg",
+   "transcript": null,
+   "confidence": "Proven"
+  },
+  {
+   "claim": "Philip B. Williams, Co. D, 27th Mo. Inf.: invalid application 580,322 filed 17 Jul 1886, certificate 412,742. No widow's claim recorded.",
+   "title": "Organization Index to Pension Files (T289), Missouri, 27th Mo. Inf.",
+   "date": "1886",
+   "repository": "NARA",
+   "citation": "National Archives Catalog, NAID 412282599; image 919",
+   "url": "https://catalog.archives.gov/id/412282599",
+   "access": "free",
+   "image": null,
+   "transcript": null,
    "confidence": "Proven"
   }
  ],
@@ -10539,6 +10827,30 @@
    "image": "evidence/c1-pike1880-p606-david-hollis.jpg",
    "transcript": "son of A. L. and Sarah (Payne) Hollis",
    "confidence": "Proven"
+  },
+  {
+   "claim": "Lead, not proven: John Hollis, born \"in or near the city of London\", came to America about age 14, lived in Rowan Co. NC, moved to Rutherford Co. TN in 1808 and died there 27 Aug 1832 in his 95th year. His son William applied. A David Hollis born c.1769 in Rowan Co. may be his son; no record yet links either to A. L. Hollis.",
+   "title": "Revolutionary War pension file S.46642, John Hollis, N.C.",
+   "date": "1832",
+   "repository": "NARA",
+   "citation": "National Archives Catalog, NAID 54906205; pp. 7, 9, 10",
+   "url": "https://catalog.archives.gov/id/54906205",
+   "access": "free",
+   "image": "evidence/54906205-0010.jpg",
+   "transcript": "\"born in England, in or near the city of London\"",
+   "confidence": "Weak"
+  },
+  {
+   "claim": "William Hollis on his father: \"he had become so obnoxious to the tories, on account of his zeal in the cause of liberty, that when at home, he was in constant fear of being murdered in his own house by them.\"",
+   "title": "Revolutionary War pension file S.46642, John Hollis, N.C.",
+   "date": "1832",
+   "repository": "NARA",
+   "citation": "National Archives Catalog, NAID 54906205; p. 9",
+   "url": "https://catalog.archives.gov/id/54906205",
+   "access": "free",
+   "image": "evidence/54906205-0009.jpg",
+   "transcript": null,
+   "confidence": "Weak"
   }
  ],
  "c_sarahpayne": [
@@ -10835,6 +11147,30 @@
    "image": "evidence/f1-collins-perry1905-capt-freeman-woodruff-sketch.jpg",
    "transcript": "\"leaving his machine in the field he started for the front\"",
    "confidence": "Likely"
+  },
+  {
+   "claim": "Pension index: 1st Lt., Co. B, 78th Ill. Inf.; invalid application 1,074,178 filed 27 Nov 1891, certificate 798,547; widow's application 896,903, certificate 653,343.",
+   "title": "Organization Index to Pension Files (T289), Illinois, 78th Ill. Inf.",
+   "date": "1891",
+   "repository": "NARA",
+   "citation": "National Archives Catalog, NAID 411490250; image 615",
+   "url": "https://catalog.archives.gov/id/411490250",
+   "access": "free",
+   "image": "evidence/411490250-0615.jpg",
+   "transcript": null,
+   "confidence": "Proven"
+  },
+  {
+   "claim": "Service index card: Freeman Woodruff, Co. B, 78th Illinois Infantry, \"Sgt | 1 Lt\".",
+   "title": "Index card, Freeman Woodruff, 78th Illinois Infantry",
+   "date": "1862-1865",
+   "repository": "NARA",
+   "citation": "National Archives Catalog, NAID 50070109; image 1",
+   "url": "https://catalog.archives.gov/id/50070109",
+   "access": "free",
+   "image": "evidence/50070109-0001.jpg",
+   "transcript": null,
+   "confidence": "Proven"
   }
  ],
  "f_frances": [
