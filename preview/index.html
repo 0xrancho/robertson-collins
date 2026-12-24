@@ -1,0 +1,624 @@
+<!DOCTYPE html>
+<html lang="en">
+<head><meta name="robots" content="noindex">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>The Robertson-Collins Family Heritage Archive</title>
+<meta name="claude:search" content="A family history archive with an interactive family tree. Click a person to see their dates, the records behind each fact with a confidence rating, and their story. It looks like a printed heritage book with a clickable tree. Also called a genealogy site or ancestry tree.">
+<link rel="stylesheet" href="family-chart.css">
+<style>
+/* VOICE: careful archivist — calm, exact, every link labelled by how sure we are.
+   IDEA: a pedigree chart on a research desk: cream paper, iron-gall ink, an archivist's red pencil.
+   COLOUR: "paper and ink" palette (design/critique-2026-12-08.md §3); every text pair passes WCAG AA in light and dark.
+   TYPE: Libre Caslon for headings, names and story text; Source Sans 3 for everything else. */
+:root{color-scheme:light dark;
+ --paper:light-dark(#f7f3ea,#17140f);--desk:light-dark(#ece4d3,#1f1b15);--card:light-dark(#fffdf8,#2a251d);
+ --ink:light-dark(#221c15,#eee6d7);--soft:light-dark(#5e5345,#b8ab97);--line:light-dark(#6f6455,#a39883);
+ --rule:color-mix(in srgb,var(--ink) 16%,transparent);
+ --accent:light-dark(#8f3a1a,#e59a6c);--on-accent:light-dark(#ffffff,#17140f);
+ --male:light-dark(#34536e,#8fb0cf);--female:light-dark(#8a3a4c,#d99aa8);
+ --proven:light-dark(#1f6a48,#7fcca6);--likely:light-dark(#2b5d8f,#8db8e8);--weak:light-dark(#7d5600,#e0b45c);--on-chip:light-dark(#ffffff,#17140f);
+ --drawer-w:min(560px,100vw)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--paper);color:var(--ink);font:16px/1.55 "Source Sans 3",system-ui,sans-serif;overflow-x:clip}
+#page{transition:margin-right .32s ease}
+.band{padding:clamp(24px,4vw,56px) max(5vw,16px);max-width:1340px;margin:0 auto}
+h1,h2,h3{font-family:"Libre Caslon Text",Georgia,serif;font-weight:700;line-height:1.08;text-wrap:balance;margin:0}
+h1{font-size:clamp(32px,4.4vw,50px);line-height:1.05}h2{font-size:24px;margin-bottom:6px}h3{font-size:20px;margin-bottom:8px}
+a{color:var(--accent)}
+.lede{max-width:70ch;color:var(--ink);font-size:17px;line-height:1.6;margin:14px 0 0}
+header .lede:first-of-type::first-letter{font:700 3.1em/0.8 "Libre Caslon Text",Georgia,serif;float:left;margin:7px 9px 0 0;color:var(--accent)}
+.caption{color:var(--soft);font-size:14px;margin:8px 0 0}
+button{font:inherit}
+:focus-visible{outline:3px solid var(--accent);outline-offset:2px}
+/* header: two columns on wide screens; the index card fills the right half */
+.index-card{background:var(--card);border:1px solid var(--rule);border-top:3px solid var(--accent);padding:16px 18px;font-size:15px;margin-top:22px}
+.index-card h2{font-size:17px;margin:0 0 8px}
+.index-card ul{list-style:none;margin:0 0 12px;padding:0}
+.index-card li{border-top:1px solid var(--rule)}
+.index-card li:first-child{border-top:0}
+.linebtn{display:block;width:100%;text-align:left;background:none;border:0;color:var(--ink);padding:8px 0;cursor:pointer;min-height:44px}
+.linebtn b{font:700 15.5px/1.3 "Libre Caslon Text",Georgia,serif;color:var(--accent)}
+.linebtn span{display:block;color:var(--soft);font-size:13.5px}
+.linebtn:hover b{text-decoration:underline}
+.index-card .note{color:var(--soft);font-size:14px;margin:10px 0 0}
+.keylist{list-style:none;margin:0;padding:0;font-size:14px}
+.keylist li{margin:6px 0;border:0}
+@media (min-width:960px){
+ header.band{display:grid;grid-template-columns:minmax(0,62ch) minmax(260px,1fr);column-gap:56px;align-items:start}
+ header.band h1{grid-column:1/-1}
+ header.band .intro{grid-column:1}
+ .index-card{grid-column:2;grid-row:2;position:sticky;top:24px}
+}
+.chip{display:inline-block;font-size:12px;font-weight:700;border-radius:999px;padding:2px 9px;color:var(--on-chip);margin-right:6px;line-height:1.4}
+.chip.Proven{background:var(--proven)}.chip.Likely{background:var(--likely)}.chip.Weak{background:var(--weak)}
+</style>
+<link rel="stylesheet" href="brand/brand.css">
+</head>
+<body>
+<div id="page">
+<header class="band">
+<nav class="sitenav" aria-label="Site"><a href="./" aria-current="page">Family tree</a><a href="stories/">Stories</a><a href="timeline.html">Timeline</a><a href="people/">Name index</a></nav>
+<div class="book">
+<div class="leaf leaf-l">
+<h1><span class="kicker" aria-hidden="true">A family archive · begun from one book, 1895</span>The Robertson-Collins <em>Family Heritage Archive</em></h1>
+<div class="intro">
+<div class="hand" aria-hidden="true">to leave a Record of my life</div>
+<p class="lede">Most of what is here began with one book. In 1895 Ira C. Bridges (1825–1912) sat down "to leave a Record of my life" and wrote it out by hand. His parents came from Tennessee in a two-wheel ox cart. He was born in a log house in Morgan County, Illinois. He lived through the deep snow of 1831–32, the Black Hawk War and the falling of the stars on 13 November 1833. His grandfather James Vance helped lay out Macomb and named the county. And he recorded the great-uncle who "Surved in the Revolutionary ware." He kept a diary through the last day of 1898. His 253 pages named the people, places and stories that every record search since has followed. He mentions a second book, which is still out there somewhere.</p>
+<p class="lede">This archive follows every line up from Freeman Robertson (1909–1989): the Bridges and Vance families through Ira, Lydia Hiatt's Quaker family, and the Robertson, Predmore, Garoutte, Conrey and Ferris families on Floyd's side, back as far as the records go. It now also follows the family of Carol Collins, who married Freeman's son Bud in 1959: the Collinses of Nebo, the Thorntons and Smiths, the Neeses and Williamses, back to a North Carolina Continental soldier, Jesse Duncan. Along the way the records turned up a few surprises, among them a Wake County militiaman of 1776 who lost his rifle "in making his Escape from the Tories".</p>
+</div>
+<span class="folio" aria-hidden="true">1</span>
+</div>
+<div class="leaf leaf-r">
+<figure class="journal"><a href="brand/ira-journal-p1.jpg"><img src="brand/ira-journal-p1.jpg" width="900" height="1040" alt="The first page of Ira C. Bridges's handwritten journal, headed Industry Ill, February 1st 1895"></a>
+<figcaption>Page 1 of 253, in Ira's hand: “Industry Ill Febr 1st 1895. I Ira C Bridges feeling desirous to leave a Record of my life …”</figcaption></figure>
+<div class="howsure">
+ <h2>How sure we are</h2>
+ <ul class="keylist">
+  <li><span class="chip Proven">Proven</span> an original record shows it</li>
+  <li><span class="chip Likely">Likely</span> the records point that way, nothing against it</li>
+  <li><span class="chip Weak">Weak</span> only a family tree or a guess</li>
+ </ul>
+ <p class="note">Routes A–F mark the six lines being tested for an ancestor who served in the Revolution.</p>
+</div>
+<aside class="index-card" aria-labelledby="ixh">
+ <h2 id="ixh">On this page</h2>
+ <ul>
+  <li><button class="linebtn" type="button" data-go="freeman"><b>Freeman G. Robertson</b><span>1909–1989. Every line starts with him.</span></button></li>
+  <li><button class="linebtn" type="button" data-go="ira"><b>Bridges and Vance</b><span>Through Ira, who wrote the journal</span></button></li>
+  <li><button class="linebtn" type="button" data-go="lydia"><b>Hiatt and Manlove</b><span>Lydia Hiatt's Quaker family</span></button></li>
+  <li><button class="linebtn" type="button" data-go="johnb"><b>Robertson and Conrey</b><span>New York City to Beverly, Illinois</span></button></li>
+  <li><button class="linebtn" type="button" data-go="joseph"><b>Predmore and Garoutte</b><span>New Jersey and Ohio</span></button></li>
+  <li><button class="linebtn" type="button" data-go="jferris"><b>Ferris</b><span>Greenwich, Connecticut</span></button></li>
+  <li><button class="linebtn" type="button" data-go="c_carol"><b>Collins and Duncan</b><span>Carol Collins's family, Pike County, Illinois</span></button></li>
+  <li><button class="linebtn" type="button" data-go="muriel"><b>Frazier and Daugherty</b><span>Bud's mother's family, Adams County, Illinois</span></button></li>
+  <li><button class="linebtn" type="button" data-go="c_wjthornton"><b>Thornton and Smith</b><span>Nebo's mayor and a Huguenot tradition</span></button></li>
+ </ul>
+</aside>
+<span class="folio" aria-hidden="true">2</span>
+</div>
+</div>
+</header>
+
+<main>
+<section class="band" id="explore" style="max-width:none;padding-top:8px">
+<h2>Explore the tree</h2>
+<p class="lede" style="margin-bottom:12px">Click a person to centre the tree on them. Their dates and records appear in the panel, and their story and every source open from there.</p>
+<div class="xsearch" role="search">
+ <label for="xq">Find a person</label>
+ <div class="xqbox"><input id="xq" type="search" placeholder="Type a name, a town or a year" autocomplete="off" spellcheck="false" role="combobox" aria-autocomplete="list" aria-expanded="false" aria-controls="xqres">
+ <ul id="xqres" role="listbox" aria-label="Matching people" hidden></ul></div>
+</div>
+<nav class="xjump" id="xjump" aria-label="Jump to a person"></nav>
+<div class="xwrap">
+  <div id="FamilyChart" class="f3 xchart"></div>
+  <aside class="xinfo" id="xinfo" aria-live="polite"></aside>
+</div>
+<p class="caption"><span class="hov">Hover a card to light the line back to the person in focus. Ctrl + scroll to zoom; once zoomed in, drag to look around.</span><span class="tch">Tap a person to centre the tree on them. Pinch to zoom; once zoomed in, drag to look around.</span></p>
+</section>
+</main>
+<style>
+.caption .tch{display:none}
+@media (hover:none){.caption .hov{display:none}.caption .tch{display:inline}}
+.xwrap{display:grid;grid-template-columns:minmax(0,1fr) 320px;gap:14px}
+.xchart{height:clamp(520px,72vh,820px);background:var(--desk);border:1px solid var(--rule);border-radius:6px;color:var(--ink);overflow:hidden;font-family:"Source Sans 3",system-ui,sans-serif;
+ --male-color:var(--male);--female-color:var(--female);--genderless-color:var(--line);--background-color:var(--desk);--text-color:var(--ink)}
+.xinfo{background:var(--card);border:1px solid var(--rule);border-radius:6px;padding:16px 18px;font-size:14.5px;line-height:1.5;max-height:clamp(520px,72vh,820px);overflow:auto}
+.xinfo h3{margin:0 0 2px;font-size:21px}.xinfo .rel{color:var(--soft);font-size:13px;font-weight:600;letter-spacing:.04em;text-transform:uppercase;margin:0 0 6px}
+.xinfo .d{font-weight:600;margin:0 0 10px}
+.xinfo ul{margin:6px 0 0;padding-left:1.1em}.xinfo li{margin:3px 0}
+.xinfo summary{cursor:pointer;font-weight:700;min-height:32px}
+.xinfo .btnrow{margin:4px 0 12px}
+.xinfo .qh{margin-top:12px;border-top:1px solid var(--rule);padding-top:8px}
+.xinfo .qh h4{margin:4px 0 2px;font-size:13px;letter-spacing:.08em;text-transform:uppercase;color:var(--soft)}
+.xinfo .qh li{margin:7px 0}
+.xinfo .qh a.chip{text-decoration:none;cursor:pointer}
+.xinfo .qh a.chip:hover,.xinfo .qh a.chip:focus-visible{text-decoration:underline}
+.story .fn{font:700 11px/1 "Source Sans 3",system-ui,sans-serif;vertical-align:.55em;margin-left:2px;text-decoration:none;white-space:nowrap;color:var(--accent)}
+.story .fn .g{font-size:9.5px;letter-spacing:.08em;text-transform:uppercase;margin-left:2px}
+.story .fn:hover .n,.story .fn:focus-visible .n{text-decoration:underline}
+.tag{display:inline-block;font-weight:700;font-size:12px;color:var(--on-accent);background:var(--accent);border-radius:999px;padding:2px 9px;margin:0 6px 8px 0}
+.btnrow{display:flex;flex-wrap:wrap;gap:8px;margin-top:14px}
+.pbtn{font-weight:700;font-size:14.5px;border:1.5px solid var(--accent);border-radius:999px;padding:9px 16px;min-height:44px;background:var(--card);color:var(--ink);cursor:pointer}
+.pbtn:hover{background:var(--accent);color:var(--on-accent)}
+/* person cards: paper slips with ink text, a coloured top rule for sex, no avatar */
+#FamilyChart .person-icon{display:none!important}
+#FamilyChart div.card-inner{background:var(--card)!important;color:var(--ink)!important;height:124px;overflow:hidden;
+ border:1px solid var(--line);border-top:4px solid var(--line);border-radius:3px;box-shadow:0 1px 2px rgb(0 0 0/.08)}
+#FamilyChart div.card-male div.card-inner{border-top-color:var(--male)}
+#FamilyChart div.card-female div.card-inner{border-top-color:var(--female)}
+#FamilyChart .card-label{justify-content:flex-start!important;padding:7px 10px 6px!important;width:100%}
+#FamilyChart .card-label>div{display:-webkit-box;-webkit-box-orient:vertical;-webkit-line-clamp:2;overflow:hidden;line-height:1.22;font-size:14px}
+#FamilyChart .card-label>div:first-child{font:700 15px/1.2 "Libre Caslon Text",Georgia,serif;margin-bottom:2px}
+#FamilyChart .card-label>div:nth-child(3){color:var(--soft);font-size:13px;margin-top:2px}
+#FamilyChart .card-main div.card-inner{box-shadow:0 0 0 2.5px var(--accent),0 2px 6px rgb(0 0 0/.15)}
+#FamilyChart div.card-inner.f3-path-to-main{outline:3px solid var(--accent);outline-offset:1px}
+#FamilyChart .card:focus{outline:none}
+#FamilyChart .card:focus-visible div.card-inner{outline:3px solid var(--ink);outline-offset:3px}
+#FamilyChart .card{cursor:pointer}
+#FamilyChart path.link{stroke:var(--line)!important;stroke-width:1.4}
+#FamilyChart path.link.f3-path-to-main{stroke:var(--accent)!important;stroke-width:3.5}
+/* search box: above the jump row */
+.xsearch{display:flex;flex-wrap:wrap;align-items:center;gap:8px 12px;margin:0 0 12px}
+.xsearch label{font-weight:700;font-size:15px}
+.xqbox{position:relative;flex:1 1 280px;max-width:520px}
+.xqbox input{width:100%;box-sizing:border-box;font:inherit;font-size:17px;padding:10px 14px;min-height:46px;border:1.5px solid color-mix(in srgb,var(--ink) 35%,transparent);border-radius:8px;background:var(--card);color:var(--ink)}
+.xqbox input:focus{outline:3px solid var(--accent);outline-offset:1px}
+#xqres{position:absolute;z-index:30;left:0;right:0;top:calc(100% + 4px);margin:0;padding:4px;list-style:none;background:var(--card);border:1px solid var(--rule);border-radius:8px;box-shadow:0 6px 20px rgb(0 0 0/.18);max-height:min(60vh,420px);overflow:auto}
+#xqres li{padding:8px 10px;border-radius:6px;cursor:pointer;line-height:1.3}
+#xqres li[aria-selected=true],#xqres li:hover{background:color-mix(in srgb,var(--accent) 16%,var(--card))}
+#xqres li b{display:block;font-size:16px}
+#xqres li span{display:block;font-size:13.5px;color:var(--soft)}
+#xqres li.none{cursor:default;color:var(--soft)}
+/* jump row: grouped, above the canvas */
+.xjump{display:flex;flex-wrap:wrap;align-items:center;gap:8px;margin:0 0 12px}
+.xjump>*{flex:none}
+.xjump .jlab{font-size:12.5px;font-weight:700;letter-spacing:.06em;text-transform:uppercase;color:var(--soft);margin-left:6px}
+.xjump .jlab:first-child{margin-left:0}
+.xjump button{font-size:14px;border:1px solid color-mix(in srgb,var(--ink) 25%,transparent);background:var(--card);color:var(--ink);border-radius:999px;padding:8px 14px;min-height:40px;cursor:pointer;white-space:nowrap}
+.xjump button[aria-pressed=true]{background:var(--ink);color:var(--paper);border-color:var(--ink)}
+@media(max-width:860px){
+ .xwrap{grid-template-columns:minmax(0,1fr)}
+ .xinfo{order:-1;max-height:none}
+ .xchart{height:62vh;min-height:420px}
+ .xjump{flex-wrap:nowrap;overflow-x:auto;padding-bottom:4px;scrollbar-width:thin}
+}
+</style>
+<style>
+.evdrawer{position:fixed;top:0;right:0;height:100dvh;width:var(--drawer-w);background:var(--paper);color:var(--ink);box-shadow:-12px 0 40px rgb(0 0 0/.28);
+ transform:translateX(105%);visibility:hidden;transition:transform .32s ease,visibility 0s linear .32s;z-index:50;display:flex;flex-direction:column}
+.evdrawer.open{transform:none;visibility:visible;transition:transform .32s ease}
+.evhead{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:2px 12px;padding:14px 20px 0;border-bottom:1px solid var(--rule)}
+.evwho{grid-column:1;margin:4px 0 2px;font-size:13px;font-weight:700;letter-spacing:.05em;text-transform:uppercase;color:var(--soft)}
+.evwho b{color:var(--ink)}
+.evhead h2{grid-column:1;font-size:clamp(19px,2vw,22px);line-height:1.2;margin:0}
+.evdates{grid-column:1;margin:4px 0 0;color:var(--soft);font-size:14px}
+.evlinks{grid-column:1;margin:6px 0 0;font-size:14px;color:var(--soft)}.evlinks a{margin-right:10px}
+.sitenav{display:flex;flex-wrap:wrap;gap:6px 18px;margin:0 0 14px;font-size:15px;font-weight:600}.sitenav a{text-decoration:none}.sitenav a:hover{text-decoration:underline}
+.evx{grid-column:2;grid-row:1/span 3;align-self:start;font-size:22px;line-height:1;border:0;background:var(--card);color:var(--ink);border-radius:999px;width:44px;height:44px;cursor:pointer}
+.evtabs{grid-column:1/-1;display:flex;gap:4px;margin-top:8px}
+.evtabs button{font-weight:600;font-size:15px;border:0;background:none;color:var(--soft);padding:10px 12px;border-bottom:3px solid transparent;min-height:44px;cursor:pointer}
+.evtabs button[aria-selected=true]{color:var(--ink);border-bottom-color:var(--accent)}
+.evtabs button[hidden]{display:none}
+a.pbtn{display:inline-flex;align-items:center;text-decoration:none}
+.evbody{overflow:auto;padding:6px 20px 40px;flex:1}
+.evsub{color:var(--soft);font-size:14px;margin:14px 0 4px}
+.ev{border-bottom:1px solid var(--rule);padding:16px 0}
+.ev h3{font-size:17px;margin:4px 0 4px;line-height:1.25}
+.ev .meta{color:var(--soft);font-size:13.5px;margin:0 0 6px}
+.ev p{margin:6px 0;font-size:14.5px}
+.ev blockquote{margin:8px 0;padding:6px 12px;border-left:3px solid var(--accent);font-style:italic;font-size:14.5px;background:var(--card)}
+.cite{font:12.5px/1.45 ui-monospace,Menlo,monospace;color:var(--soft);overflow-wrap:anywhere}
+.ev .acc{font-size:13.5px;font-weight:600}
+.lock{font-size:11px;font-weight:700;letter-spacing:.08em;text-transform:uppercase;border:1px solid var(--soft);color:var(--soft);border-radius:3px;padding:0 4px;margin-right:6px}
+.ev img{display:block;width:100%;max-height:420px;object-fit:contain;border-radius:4px;margin-top:8px;border:1px solid var(--rule);background:var(--desk)}
+.story p{font:17px/1.65 "Libre Caslon Text",Georgia,serif;margin:14px 0}
+.srcs{border-top:1px solid var(--rule);margin-top:22px;padding-top:12px}
+.srcs h3{font:700 12.5px/1.3 "Source Sans 3",sans-serif;letter-spacing:.08em;text-transform:uppercase;color:var(--soft);margin:0 0 6px}
+.srcs ol{margin:0;padding-left:1.4em;font-size:13.5px;color:var(--soft)}.srcs li{margin:3px 0}
+.srcs p{font-size:13.5px;color:var(--soft)}
+.evscrim{position:fixed;inset:0;background:rgb(0 0 0/.35);opacity:0;pointer-events:none;transition:opacity .3s;z-index:49}
+.evscrim.open{opacity:1;pointer-events:auto}
+@media (min-width:1100px){
+ :root{--drawer-w:min(560px,42vw)}
+ .evscrim{display:none}
+ .evdrawer{box-shadow:-1px 0 0 var(--rule),-8px 0 24px rgb(0 0 0/.08)}
+ body.drawer-open #page{margin-right:var(--drawer-w)}
+ body.drawer-open .xwrap{grid-template-columns:minmax(0,1fr)}
+ body.drawer-open .xinfo{display:none}
+}
+@media(max-width:600px){.evhead h2{font-size:19px}.evdates{display:none}.evwho{font-size:12px}}
+@media (prefers-reduced-motion:reduce){.evdrawer,.evscrim,#page{transition:none}}
+</style>
+<footer class="band" style="padding-top:0">
+<p class="lede" style="font-size:14px;color:var(--soft)"><b>How sure we are:</b> <b>Proven</b> means an original record shows it. <b>Likely</b> means the records point that way with nothing against it. <b>Weak</b> means only a family tree or a guess. Open any person's <b>Evidence</b> to see the records.</p>
+<p class="caption"><span id="nrec"></span>Updated 22 Dec 2026.</p>
+</footer>
+</div>
+<div class="evscrim" id="evscrim"></div>
+<aside class="evdrawer" id="evdrawer" role="dialog" aria-modal="true" aria-labelledby="evtitle" aria-hidden="true" inert>
+ <div class="evhead">
+  <p class="evwho" id="evwho"></p>
+  <h2 id="evtitle">Evidence</h2>
+  <p class="evdates" id="evdates"></p>
+  <p class="evlinks" id="evlinks"></p>
+  <button class="evx" id="evx" type="button" aria-label="Close">×</button>
+  <div class="evtabs" role="tablist" aria-label="Story or evidence">
+   <button type="button" role="tab" id="tabst" aria-controls="evbody">Story</button>
+   <button type="button" role="tab" id="tabev" aria-controls="evbody">Evidence</button>
+  </div>
+ </div>
+ <div class="evbody" id="evbody" role="tabpanel"></div>
+</aside>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/d3/7.9.0/d3.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/family-chart@0.9.0/dist/family-chart.min.js"></script>
+<script>
+{
+// id, first, last, gender, dates, status, records[], parents[], spouses[], route
+const ROUTE={A:'#2160b0',B:'#7a3fa6',C:'#18805a',D:'#b5541c',E:'#a8326e',F:'#0f7c8c',G:'#6b5d1a',H:'#1f6f3f',I:'#5a3e8a'};
+const people=[
+["richard", "Richard", "Bridgers", "M", "b. ? · d. ?", "Likely Thomas's father", ["Granville NC tax list, 1759", "Johnston/Wake deeds 1765; gifts to Thomas and James 1768–69"], [], []],
+["thomas", "Thomas", "Bridges", "M", "b. by 1743 · d. by 1790, Wilkes Co. GA", "Route D — Wake militia 1776", ["Wake Regiment, Feb 1776: rifle lost \"in making his Escape from the Tories\" (NC Army Accounts)", "Supplied a gun 1779 and corn 1780 to the army", "Wilkes Co. GA estate 1790; settled 1800, heirs unnamed", "Link to Richard: Likely · link to Shadrack: Weak"], ["richard"], ["susannah"], "D"],
+["susannah", "Susannah", "Bridges", "F", "b. ? · d. 1815–1823", "Thomas's widow", ["Estate administration 1790; sued Humphrey Tompkins 1815", "Own estate contested 1823 (heirs not named)"], [], ["thomas"]],
+["benjamin", "Benjamin", "Bridges", "M", "b. c.1754 · d. by 1834, Caldwell Co. KY", "Route A — \"my fathers unkle\" (Ira)", ["Pension S35199: 3rd NC Continentals, Brandywine, Germantown", "NC Continental account no. 198; NC grant 1793, Smith Co. TN", "Brother of Shadrack: unproven"], ["thomas", "susannah"], [], "A"],
+["shadrack", "Shadrack", "Bridges", "M", "b. c.1766 NC · d. 1844–45, Macoupin Co. IL", "Ira's grandfather", ["Wilkes GA poll tax 1787; Jackson Co. TN grants 1814–27", "Macoupin probate index 1844 (will; executor Joel Hubbard)", "Son of Thomas: Weak"], ["thomas", "susannah"], ["winnifred"]],
+["winnifred", "Winnifred", "Wiggins", "F", "b. ? · d. by 1835?", "Shadrack's wife (trees)", ["Name from family trees only"], [], ["shadrack"]],
+["allen", "Allen J.", "Bridges", "M", "b. 29 Dec 1756, Wake NC · d. 2 Aug 1846, Greene Co. IL", "Route C — pension W8159", ["Pension W8159; served with his father", "Oglethorpe GA 1798; Smith Co. TN 1820–27; son Stephen (1827)", "Brother of Shadrack: unproven"], ["thomas", "susannah"], [], "C"],
+["fleming", "Fleming", "Bridges", "M", "b. c.1807–12 GA · d. 1881, Kane IL", "Likely Allen's son", ["Father of G. W. (G. W.'s death certificate, 1925)", "Beside Allen in 1830 Greene Co. census; adjoining land 1835–37"], ["allen"], []],
+["gw", "Green Wood", "Bridges", "M", "b. 1838 · d. 1925, Kane IL", "Wrote to Ira, 1896", ["\"not one of Buck Bridges boys\" (Ira's diary, 18 Apr 1896)", "Civil War: Co. E 33rd and Co. C 122nd Illinois Infantry; pensioned 1880, certificate 515,419 (federal index)"], ["fleming"], []],
+["john", "John", "Bridges", "M", "b. 1797 NC · d. 1844, McDonough Co. IL", "Ira's father", ["Ira's journal 1895; Ira's obituary 1912", "Will 17 May 1844 (abstract) names Margaret and Ira"], ["shadrack", "winnifred"], ["margaretv"]],
+["middy", "Middy", "Hubbard", "F", "b. c.1806 TN", "Shadrack's daughter — proven", ["1850 Macoupin census, wife of Joel Hubbard; a preacher"], ["shadrack", "winnifred"], []],
+["archibald", "Archibald W.", "Bridges", "M", "b. c.1802 NC · d. 1862, Greene Co. IL", "Likely Shadrack's son", ["1824 note with John and Shadrach; m. Dorlisca Eldred"], ["shadrack", "winnifred"], []],
+["elizabeth", "Elizabeth", "Carr", "F", "b. c.1799 NC", "Likely Shadrack's daughter", ["1850 census beside the Hubbards; son Archibald Carr"], ["shadrack", "winnifred"], []],
+["wineford", "Wineford", "Eldred", "F", "b. c.1813 TN", "Likely Shadrack's daughter", ["m. Silas Eldred, Greene Co., 1830"], ["shadrack", "winnifred"], []],
+["samuel", "Samuel", "Vance Sr.", "M", "b. ? · d. ?", "Route B", ["Son Samuel's pension 1834: ran the Otter Point storehouses", "No will or estate exists (Harford MD, Bucks PA)", "Father of James: Weak"], [], [], "B"],
+["jamesv", "James", "Vance Sr.", "M", "b. c.1764 · d. 1835, McDonough Co. IL", "Ira's grandfather", ["\"my maternal grandfather, James Vance\" (Ira, 1907)", "Will 24 Jul 1835 names wife and 7 children", "Commissioner and JP, 1830"], ["samuel"], ["reno"]],
+["reno", "Margaret", "Reno", "F", "b. ? · d. ?", "James's wife (Likely)", ["\"Wife Margaret\" in will, 1835; maiden name from trees"], [], ["jamesv"]],
+["margaretv", "Margaret", "Vance", "F", "b. ? · d. ?", "Ira's mother", ["Ira's journal 1895; history 1907", "Not named in her father's 1835 will (her husband witnessed it)"], ["jamesv", "reno"], ["john"]],
+["ira", "Ira C.", "Bridges", "M", "b. 20 Aug 1825 · d. 12 Sep 1912, Industry IL", "Wrote the journal", ["Obituary, Macomb Daily Journal, 13 Sep 1912", "Journal 1895–98 (253 pages); a second book exists", "Reminiscences, McDonough County history, 1907"], ["john", "margaretv"], ["lydia"]],
+["lydia", "Lydia Leticia", "Hiatt", "F", "b. 5 Feb 1833 NC · d. 10 Aug 1903", "Ira's wife", ["1850 census, Schuyler Co. IL, age 17", "m. Ira 20 Feb 1853"], ["isaach", "sarahm"], ["ira"]],
+["george", "George W.", "Bridges", "M", "", "Ira's son", ["Alderman 1895; plasterer with Ira"], ["ira", "lydia"], []],
+["grant", "Grant", "Bridges", "M", "", "Ira's son", ["Galesburg in 1912"], ["ira", "lydia"], []],
+["newton", "Isaac Newton", "Bridges", "M", "b. 4 Mar 1860", "Ira's son", ["To California 1889; Modesto in 1912"], ["ira", "lydia"], []],
+["sudieb", "Sudie", "Bridges", "F", "d. 23 Nov 1893", "Ira's daughter", ["m. William Evans; died 1893 (diary)"], ["ira", "lydia"], []],
+["minnie", "Minnie Mae", "Bridges", "F", "b. 1862 · d. 1935", "Freeman's grandmother", ["FamilySearch KGP8-B27 (tree)"], ["ira", "lydia"], ["zach"]],
+["zach", "Zachary Taylor", "Allison", "M", "b. 20 Sep 1855, McDonough Co. IL · d. 10 May 1941, Adams Co. IL", "Minnie's husband; druggist", ["Illinois death certificate 1941 (informant Mrs. Floyd Robertson): parents John Allison and Marie Provine; druggist; buried Amherst, Va.", "Son of John Allison and \"Manah J.\" Provine (History of McDonough County, 1885)", "Named throughout Ira's diary; ran a drugstore in Industry, 1895", "Census indexes: Industry 1900; Nueces Co. TX 1910–20; Amherst Co. VA 1930–40"], ["jallison", "mprovine"], ["minnie"]],
+["sudie", "Sudie Bernice", "Allison", "F", "b. 1889 · d. 1987", "Freeman's mother", ["FamilySearch 2ZS7-LS7 (tree)"], ["zach", "minnie"], ["floyd"]],
+["floyd", "Floyd Randolph", "Robertson", "M", "b. Apr 1887 · d. 1974", "Freeman's father", ["1900 census, Beverly twp (son of Willis)"], ["willis", "julia"], ["sudie"]],
+["freeman", "Freeman Gailard", "Robertson", "M", "b. 2 Dec 1909 · d. 26 Jan 1989", "Start here", ["Census 1910, 1920 (son of Floyd)", "Muriel's obituaries, 2015"], ["floyd", "sudie"], ["muriel"]],
+["muriel", "Muriel E.", "Frazier", "F", "b. 25 Mar 1914 · d. 2 Jul 2015", "Freeman's wife; Bud's mother", ["Her obituaries, 2015"], ["f_grover", "f_jennie"], ["freeman"]],
+["willis", "Willis Grant", "Robertson", "M", "b. 1867 · d. 1907", "", ["Marriage register 1886, Pittsfield (father James)", "1870, 1880, 1900 census"], ["jamesc", "emma"], ["julia"]],
+["julia", "Julia A.", "Predmore", "F", "b. ? · d. ?", "", ["Marriage register 1886 (parents named)"], ["joseph", "garoutte"], ["willis"]],
+["jamesc", "James C.", "Robertson", "M", "b. Oct 1828/29 New York City · d. Apr 1913 at son Homer's, Fowler IL", "Farmer, Beverly section 20", ["Census 1850–1910 (\"James C.\", not \"K.\")", "1872 atlas: born New York City, came to Adams Co. 1835", "Died at home near Quincy; buried Louisville NE (Plattsmouth Journal, 7 Apr 1913)", "Son of John B.: Likely (stronger)"], ["johnb", "cath"], ["emma"]],
+["emma", "Emma Matilda", "Richardson", "F", "b. 10 Apr 1836 IL · d. Apr 1907 Louisville NE", "", ["Maiden name, marriage register 1886", "Daughter of James Richardson Sr. (1905 county history)", "Died visiting her daughters; Glendale Cemetery, Louisville NE (Plattsmouth Journal, 25 Apr 1907)"], ["richardson"], ["jamesc"]],
+["joseph", "Joseph", "Predmore", "M", "b. c.1827 New Jersey · d. 20 Nov 1898", "Julia's father — proven", ["Marriage register 1886; 1870 and 1880 census (Julia, daughter)", "Son of Ephraim: Likely (1850 Clermont Co. OH household)"], ["ephraim", "marybrown"], ["garoutte"]],
+["garoutte", "Sarah Ann", "Garoutte", "F", "b. 1829 New Jersey · d. 1915", "Julia's mother — proven", ["1870, 1880 census (Julia, daughter)", "Grandfather Michael's estate, Clinton Co. OH: receipt 22 Feb 1856 signed by Joseph and Sarah Ann Predmore", "Daughter of John Wesley Garoutte: Likely (strong)"], ["jwgaroutte"], ["joseph"]],
+["ephraim", "Ephraim", "Predmore", "M", "b. 1786 NJ · d. 1859", "Likely Joseph's father", ["1850 census, Clermont Co. OH (Joseph, 23, in household)", "Taxpayer, Jackson twp, Clermont Co. OH, 1837", "Named with Jeremiah Predmore in a Freehold NJ deed, 1826"], ["benpredmore"], ["marybrown"]],
+["marybrown", "Mary", "Brown", "F", "b. c.1791 NJ", "Ephraim's wife (trees)", ["1850 census (Mary, 59, NJ)", "Maiden name Brown: trees only"], [], ["ephraim"]],
+["benpredmore", "Benjamin", "Predmore", "M", "fl. 1776–1812, Waretown NJ", "Weak: Ephraim's father per trees", ["A Benjamin Predmore bought Burlington Co. land, May 1776 (Salter 1890); son Benjamin of Waretown", "Benjamin and wife Azuba sold land 1812", "No Revolutionary service found under any spelling (Stryker 1872)"], [], []],
+["jwgaroutte", "John Wesley", "Garoutte", "M", "d. before 1853", "Sarah Ann's father", ["\"Children of my son John Wesley Garouth deceased\" (father's will, 1853)"], ["michaeljr"], []],
+["michaeljr", "Michael", "Garoutte Jr.", "M", "b. 1784 · d. 1853, Clinton Co. OH", "Proven: father of John Wesley", ["Will 1853, Clinton Co. OH (Will Record pp. 54–55)", "Son of Michael Sr. and Sophia Smith: Likely (1985 family history, not yet read in full)"], ["michaelsr"], []],
+["michaelsr", "Michael Antoine", "Garoutte Sr.", "M", "b. 1750 · d. 1829, Pleasant Mills NJ", "Route E — claimed Revolutionary sea service", ["Claimed service as lieutenant, brig Enterprise and sloop Race Horse; pension refused 1822", "Enterprise very likely Rufus Gardner's NJ privateer brig Enterprize (1779–80), whose prizes were sold at Pleasant Mills", "Missing proof: a crew or prize-share list naming him (NJ State Archives)"], [], [], "E"],
+["johnb", "John B.", "Robertson", "M", "b. 10 Jun 1790 NY · d. 24 Sep 1882, Beverly IL", "Postmaster of Beverly, 1837–1876", ["m. Catharine Conrey 1815; 11 children (1879 history)", "NYC: shoemaker, clothier on Chatham St, cartman (directories 1821–33)", "To Adams Co. 1834 by Erie Canal; third house in the township", "Postmaster 29 Dec 1837–1850 and 11 Jan 1851–1876 (federal ledger): Proven", "\"Barnett\" middle name: trees only"], ["ufather", "crasbridge"], ["cath"]],
+["cath", "Catharine", "Conrey", "F", "b. c.1798 NY · d. 26 Mar 1885", "", ["m. John B. Robertson 1815 (1879 history)", "Daughter's death certificate, 1911 (maiden name Conrey)", "John B. lived in Abraham Conrey's house, 73 Henry St, 1822–25"], ["abraham", "deborah"], ["johnb"]],
+["richardson", "James", "Richardson Sr.", "M", "b. 25 Aug 1803 NYC", "Beverly pioneer, 1835", ["1879 county history: b. NYC; m. Charlotte Wood (b. England) 1825", "Parents not yet found"], [], []],
+["jamessr", "James", "Robertson", "M", "d. autumn 1799, New York City", "Labourer; John B.'s grandfather (will)", ["Will 1799: Roosevelt–Chestnut St houses to \"my grandsons William and John Robertson\" and grandson James (Proven)", "Wife Alice; son Daniel, stone mason"], [], ["alice"]],
+["alice", "Alice", "Robertson", "F", "living 1799", "James's wife", ["Life rents under James's 1799 will", "Maiden name unknown"], [], ["jamessr"]],
+["daniel", "Daniel", "Robertson", "M", "living 1799, New York", "Stone mason; James's son (John B.'s uncle?)", ["Named in his father James's 1799 will", "Stonecutter, 240 Greenwich St, 1798–99"], ["jamessr"], []],
+["ufather", "William", "Robertson", "M", "m. 1787 · d. 1792–94, New York", "Mariner; probable father of John B. (Likely)", ["Will 1792: estate to wife Catherine, then \"my Children equally\"; executor James Robertson", "m. Catharine Rasbridge, Trinity Church, 1787; son William b. 1789"], ["jamessr"], ["crasbridge"]],
+["crasbridge", "Catharine", "Rasbridge", "F", "m. 1787 · later Moore?", "William's wife; probable mother of John B.", ["m. William Robertson, Trinity Church, 24 Sep 1787", "Probably remarried Thomas Moore, mariner (inference)"], ["trasbridge", "crasbridgesr"], ["ufather", "tmoore"]],
+["wship", "William", "Robertson", "M", "b. c.1787–88 NY · living 1850, NYC", "Ship carpenter; probable brother of John B.", ["1812: co-owned a Roosevelt St lot with \"John Robertson, Shoemaker\" (mortgage)", "1820 split the lot with John B.; 1823 bought his half", "1850 census: 62, ship carpenter, b. New York"], ["ufather", "crasbridge"], ["arob"]],
+["arob", "Ann", "Stout", "F", "b. c.1790–91 NY · living 1850", "William the shipwright's wife", ["m. William Robertson 25 Dec 1816, Reformed Dutch Church (Likely)", "\"Ann his wife\" in the 1820 deed; Ann, 59, in 1850"], [], ["wship"]],
+["abraham", "Abraham", "Conrey", "M", "fl. 1796–1840, NYC and Genoa NY", "NYC shoemaker; Likely Catharine's father", ["m. Deborah Ferris 5 Jun 1796 (NY Weekly Museum)", "\"one of the children and heirs at law of William Conrey\" (Liber 137, 1819)", "John B. Robertson lived at his house, 1822–25"], ["wconrey"], ["deborah"]],
+["deborah", "Deborah", "Ferris", "F", "b. 1778 Connecticut · d. Nov 1849, Cayuga Co. NY", "Catharine's mother (Likely)", ["\"Abraham Conrey, of this city, and Deborah Feris, of Stonage\" married 5 Jun 1796", "Daughter of James Ferris of Greenwich CT: Weak–Likely"], ["jferris"], ["abraham"]],
+["jferris", "James", "Ferris", "M", "d. by Mar 1780, Greenwich CT", "Route F — Revolutionary service on record", ["A James Ferris: private, 5th CT Regt (Capt. Hobby's Greenwich co.), May–Oct 1775", "Sergeant, Capt. Charles Smith's militia co. (of Stanwich), Dec 1776–Jan 1777", "Father of Deborah: Weak–Likely (unsigned slip in Mead's History of Greenwich, 1911)", "Greenwich had at least three James Ferrises in 1776; which rolls are his is not proven", "Lead: SAR application index lists a James Ferris d. 1780, spouse Mary (2 applications, not read)"], [], [], "F"],
+["wconrey", "William", "Conrey", "M", "b. c.1732, Middletown NJ? · d. Apr 1817, New York City, aged 84", "Proven: Abraham's father", ["Likely son of John Conrey of Middletown NJ (will 1774)", "Marriage licence with Mary Johnson, 9 Sep 1767", "Cartman, Rutgers / Oak St, from 1798", "Obituary, April 1817: \"an old and respectable inhabitant of this city, aged 84\"", "No Revolutionary service found"], ["jconrey"], ["mjohnson"]],
+["isaach", "Isaac", "Hiatt", "M", "b. 4 Sep 1801 NC · d. c.1846–50 IL", "Lydia's father (Likely)", ["Siblings' death records; Stokes NC 1835; Schuyler IL 1840"], ["enos", "lsullen"], ["sarahm"]],
+["sarahm", "Sarah", "Manlove", "F", "b. c.1806 NC · d. 18 Feb 1892", "Lydia's mother (Likely, strong)", ["1850 census: Lydia in her household", "Died at Ira's house (diary)"], ["wmanlove", "nancy"], ["isaach"]],
+["lewis", "Lewis", "Hiatt", "M", "d. 3 Jun 1895", "Lydia's brother (Likely)", ["\"L. S. Hiatt Died today\" (Ira's diary)"], ["isaach", "sarahm"], []],
+["enos", "Enos", "Hiatt", "M", "b. 1774 Guilford NC · d. 1846 IA", "", ["Deed from Isaac Sr., 26 Mar 1803"], ["isaacsr", "martha"], ["lsullen"]],
+["lsullen", "Lydia", "Sullen", "F", "b. ? · d. ?", "Parents unknown", ["Marriage bond 1799 (index only)"], [], ["enos"]],
+["wmanlove", "William", "Manlove", "M", "b. c.1730 DE · d. by Aug 1809, Guilford NC", "No Revolutionary service found", ["Pension S.41813 is a different William (b. c.1748, Ohio): Proven", "Guilford estate 1809 (Nancy, executrix)", "1757 French and Indian War muster, Kent Co. DE"], [], ["nancy"]],
+["nancy", "Nancy", "Manlove", "F", "b. 1775 or earlier", "", ["Executrix 1809; census 1820, 1830"], [], ["wmanlove"]],
+["isaacsr", "Isaac", "Hiatt Sr.", "M", "b. c.1751 VA · d. 1824–26 Guilford NC", "No service found (tax lists lost)", ["Deed 1776: \"Isaac Hiatt and Martha his Wife\""], ["whiatt", "alice"], ["martha"]],
+["martha", "Martha", "Hiatt", "F", "b. 1750s", "Maiden name unknown", ["Deed 1776"], [], ["isaacsr"]],
+["whiatt", "William", "Hiatt", "M", "b. 1696 England? · d. 1767, Frederick Co. VA", "", ["Will 1763, proved 1767, names son Isaac"], [], ["alice"]],
+["alice", "Alice", "(Lowden?)", "F", "b. c.1728?", "Isaac's mother? (Weak)", ["\"Olies\", wife in will 1763"], [], ["whiatt", "jamessr"]],
+["georgew", "George W.", "Robertson", "M", "b. 11 Oct 1833 NYC · d. 31 Mar 1911 Lamar CO", "Civil War: 2nd Lt., 3rd Missouri Cavalry", ["Missouri service card: Sgt., Co. K, enlisted at Beverly 1861; promoted 2nd Lt. (Proven)", "Federal service record: born New York City, a carpenter; 2nd Lt., Co. I, 20 Sep 1864 (Proven)", "The obituary's Iowa captaincy: no Iowa officer of the name in the federal index", "1911 obituary transcription: born NYC; died Lamar CO; funeral at brother Henry's, Winfield KS (secondary)", "Son of John B.: Likely (17 in his 1850 household)"], ["johnb", "cath"], []],
+["nathanielb", "Nathaniel B.", "Robertson", "M", "b. c.1825 New York City · d. Apr 1887 Winfield KS", "Civil War: Sgt., Co. E, 78th Illinois Infantry", ["Illinois muster roll, 1900 AG report, 1879 history: sergeant, discharged Nashville 16 Jun 1864 (Proven)", "Pensioner at Winfield KS, 1883: \"injury to abdomen\" (identity Likely)", "Pension certificate 120,801 (1871); widow Anna pensioned, certificate 239,612 (federal index)", "Son of John B.: Likely (in his 1850 household)"], ["johnb", "cath"], []],
+["roseline", "Roseline M.", "Robertson", "F", "b. c.1816–20? · d. after 1892", "m. Samuel M. Bartlett, Quincy, 1838", ["\"A daughter of John B. and Catherine Robertson\" (1892 Portrait, p.510): Proven", "Five of six children living 1892, named", "Death 1898: compiled genealogy snippet only (Weak)"], ["johnb", "cath"], ["sbartlett"]],
+["sbartlett", "Samuel M.", "Bartlett", "M", "b. Springfield MA · d. 1867 Quincy IL", "Cabinet-maker and undertaker, Quincy", ["Son of Pliny and Lucy (Morgan) Bartlett; to Quincy 1836 (1892 Portrait): Proven", "City Sexton 25 years; Sixth Ward alderman one term", "Captain, Sixth Ward company, 1861: Likely (1919 history, OCR)"], [], ["roseline"]],
+["henryk", "Henry K.", "Robertson", "M", "b. c.1836/37 IL · d. after 1911", "Farmer, Beverly section 20 (1879)", ["In John B.'s 1850 household: son Likely", "1879 history: Beverly section 20", "Brother George's 1911 funeral held from his Winfield KS house (obituary transcription)"], ["johnb", "cath"], []],
+["wwrobertson", "William W.", "Robertson", "M", "b. Feb 1822 · d. Jan 1912", "Farmer, Beverly", ["\"William, 29\" in John B.'s 1850 household: son Likely", "m. Mary E. Richardson, sister of Emma Matilda (1919 history)", "Birth and death dates: compiled genealogy snippet only (Weak)"], ["johnb", "cath"], []],
+["abramc", "Abraham C. \"Abram\"", "Robertson", "M", "b. c.1819 New York City · d. 1909?", "Merchant, Beverly", ["Head of the 1850 household that included James C. (census): son of John B. Likely", "1872 atlas: born New York City, came to Adams Co. 1835", "Dates 14 Oct 1819 – 3 May 1909: compiled genealogy snippet only (Weak)"], ["johnb", "cath"], []],
+["carrie", "Carrie (Catharine B.)", "Robertson", "F", "b. c. Jan 1860 · d. Aug 1952 Louisville NE", "Mrs. John Thomas, Louisville NE, from 1880", ["Sister of H. B. Robertson and Mrs. J. O. Ward (Plattsmouth Journal, 1918): Proven", "Obituary 1952: aged 92, \"Louisville's oldest citizen\"", "Catharine, 11, in 1870; Carrie in 1880 (census)"], ["jamesc", "emma"], []],
+["homerb", "Homer B.", "Robertson", "M", "b. c.1863–65 IL · d. Nov 1953 Fowler IL", "Of Fowler, Adams Co. IL", ["Obituary 1953: \"88, of Fowler, Ill.\", brother of Mrs. J. O. Ward and Mrs. Carrie Thomas: Proven", "Father James C. lived with him in 1910 (census) and died at his Fowler home, 1913 (secondary)", "Homer, 7, in James's 1870 household"], ["jamesc", "emma"], []],
+["mward", "Mary?", "Robertson", "F", "b. c.1873/74 · d. Mar 1952 Louisville NE", "Mrs. J. O. Ward, Cass Co. NE", ["Sister of H. B. Robertson and Mrs. Thomas (Plattsmouth Journal, 1918, 1953): Proven", "Died aged 78 at son Jack Ward's; buried Glendale beside her husband (1952)", "First name Mary: Likely (youngest in the 1880 household); no notice gives it"], ["jamesc", "emma"], []],
+["jallison", "John", "Allison", "M", "b. 31 Jan 1819, Washington Co. PA · d. ?", "Zack's father (Proven)", ["b. Washington Co. PA 31 Jan 1819; m. \"Manah J. Provine\" 30 Dec 1847 (History of McDonough County, 1885)", "Nine children incl. Zachary T. (1885 history); 1870 census, Scotland twp: John 50, Maria 40, Zachary 14", "Named as Zack's father on his 1941 death certificate", "Death 29 Dec 1899, Mesa AZ: FamilySearch tree only"], ["jallisonsr"], ["mprovine"]],
+["mprovine", "Maria J.", "Provine", "F", "b. c.1830, Indiana · d. 17 Jun 1897?", "Zack's mother (Proven)", ["\"Manah J. Provine\" (1885 county history); \"Marie Provine\" (Zack's 1941 death certificate)", "m. John Allison 30 Dec 1847; 1870 census: Maria, 40, born Indiana", "Ira's journal: \"Mrs John Allison Died\", 17 Jun 1897 (identity inferred)", "Parents Alexander Provine and Sarah Walker: Likely (Maxwell 1916; tree)"], [], ["jallison"]],
+["jallisonsr", "John", "Allison Sr.", "M", "b. c.1781, Pennsylvania · d. 1852 or 1859, McDonough Co. IL", "Son of Col. James Allison (proven, 1835 deed)", ["Came to Industry twp May 1835; to sec. 31, Scotland twp, Dec 1835 (1885 county history)", "1850 census, McDonough Co.: 69, farmer, born Pennsylvania; wife Jane, 61, born Maryland", "\"a son of James Allison\", a Washington Co. PA judge (1885 history, p.731)", "The 1885 history gives his death as 29 Dec 1852 (p.731) and 1859 (p.715)"], ["colallison", "mbradford"], ["janeallison"]],
+["janeallison", "Jane", "Allison", "F", "b. c.1789, Maryland · living 1850", "John Sr.'s wife in 1850; maiden name unknown", ["1850 census, McDonough Co.: Jane, 61, born Maryland, in John Allison's household", "Whether she was the mother of John (b. 1819) is not shown", "The tree's \"Sarah Jane Lutton d. 1849\" is unsupported"], [], ["jallisonsr"]],
+["colallison", "James", "Allison", "M", "b. c.1743 · d. 24 Jul 1820, Washington Co. PA", "Route G — sub-lieutenant, Washington Co. PA militia 1782–83", ["Sub-lieutenant of Washington County, 30 Mar 1782 (Crumrine civil list)", "State account: paid men for summoning officers \"to march against the Sanduskies\"; sub-lieutenant 9 Jul 1782–1 Apr 1783 (Pa. Archives)", "Legislator after the war; associate judge from 1791; elder of McMillan's Chartiers church", "Will 18 Jul 1820: land \"to my son John Allison\"; wife Mary", "Son John proven: 1835 deed sells land \"devised\" to him by this will"], [], ["mbradford"], "G"],
+["mbradford", "Mary", "Bradford", "F", "m. 1769? · living 1820", "Col. James Allison's wife", ["Wife Mary named in his will, 18 Jul 1820 (Proven)", "\"a daughter of James Bradford\", sister of David Bradford of the Whiskey Insurrection (Crumrine 1882): Likely", "Beers (1893) calls her Jane; marriage 1769, Cecil Co. MD from WikiTree only"], [], ["colallison"]],
+["trasbridge", "Thomas", "Rasbridge", "M", "b. c.1740 · bur. 9 Apr 1807, New York City", "Tavern-keeper; Likely Catharine's father", ["Father of Eleanor (bapt. 1778) and Ann (bapt. 1781), Trinity Church; wife Catharine", "Bondsman for a marriage licence, 13 Oct 1778, in occupied New York", "Tavern and boarding-house, 72 Congress St (1794); tavern, 78 Pine St (1799–1801)", "Took administration of son Thomas Jr., mariner, 1794", "No Revolutionary service or Loyalist claim found"], [], ["crasbridgesr"]],
+["crasbridgesr", "Catharine", "Rasbridge", "F", "living 1781", "Thomas's wife; Likely Catharine's mother", ["Mother of Eleanor (b. 1778) and Ann (b. 1781), Trinity baptisms", "A Catharine Rasbridge was an assault victim in a NYC court case, 1797–1801 — probably her (inference; OCR only)"], [], ["trasbridge"]],
+["jconrey", "John", "Conrey", "M", "will 28 Jun 1774 · proved 27 Apr 1784, Middletown NJ", "Yeoman of Middletown NJ; Likely William's father", ["Will names sons William, Peter and Jonathan; daughters Ann and Mary; daughter Sarah by \"last wife, Ann\"", "Grandson \"John Conrey, son of Jonathan\"; Peter Conrey administrator", "That his son William is William the cartman: Likely"], [], []],
+["mjohnson", "Mary", "Johnson", "F", "m. 1767, New York", "William Conrey's wife (Likely)", ["Marriage licence, William Conrey and Mary Johnson, 9 Sep 1767", "Find a Grave names William's wife as Mary"], [], ["wconrey"]],
+["tmoore", "Thomas", "Moore", "M", "fl. 1798–1801 · d. by 1805?, New York City", "Mariner; Catharine's probable second husband (Likely — inference)", ["\"Moore, Thomas, mariner, Gibbs'-alley\", directories 1798 and 1801", "Executor of James Robertson's will, 1799", "Gone from the 1805 directory; \"Moore widow Catherine, 22 Chesnut\" in 1813 and 1815", "No Moore–Robertson marriage record found"], [], ["crasbridge"]],
+["c_bud", "Gailard F. \"Bud\"", "Robertson", "M", "b. 7 Jun 1936, Quincy IL · d. 26 Jun 2023, Springfield IL", "Freeman's son; Carol's husband", ["Obituary, Airsman-Hires Funeral Home, 2023", "U.S. Navy at 17, four years (Korean conflict)", "m. Carole Louise Collins 14 Jun 1959, Pittsfield"], ["freeman", "muriel"], ["c_carol"]],
+["c_carol", "Carole Louise", "Collins", "F", "b. 8 Jan 1939, Pleasant Hill IL · d. 17 Apr 2023, Pawnee IL", "Bud's wife", ["Obituary, Jacksonville Journal-Courier, 18 Apr 2023 (parents Verne Archie and Leota Louise Thornton Collins)", "1950 census, Nebo (Carole L., 11, daughter)", "Teacher 60 years; K–12 music at Triopia"], ["c_archie", "c_leota"], ["c_bud"]],
+["c_mike", "Mike V.", "Collins", "M", "b. 6 Mar 1946, Pittsfield IL · d. 14 Jan 2021, Decatur IL", "Carol's brother", ["Obituary, State Journal-Register, 19–21 Jan 2021 (\"the son of Archie and Leota Collins\"; survived by \"sister, Carole\")", "1950 census, Nebo (Michael V., 4)", "U.S. Air Force (Turkey; Offutt AFB, Omaha)", "Aide to Congressman Paul Findley; Illinois state agencies 1975–2002", "Buried Nebo Cemetery"], ["c_archie", "c_leota"], []],
+["c_archie", "Verne Archie", "Collins", "M", "b. 26 May 1905, Pleasant Hill twp, Pike Co. IL · d. 3 Dec 1997, Pittsfield IL", "Carol's father — proven", ["Illinois birth index 1905: father Sherman Collins, 42; mother Minnie Neese Collins, 34", "1950 census, Nebo: superintendent, community high school", "\"Archie, superintendent of Nebo schools\" (father's obituary, 1950)", "Carol's obituary names \"Verne Archie\" as her father"], ["c_sherman", "c_minnie"], ["c_leota"]],
+["c_leota", "Leota Louise", "Thornton", "F", "b. 15 Apr 1914, Nebo IL · d. 23 Feb 2006, Pittsfield IL", "Carol's mother — proven", ["Obituary, Airsman-Hires, 2006: daughter of State Representative William J. and Ida Mae Smith Thornton", "m. Verne Archie Collins 1 Jun 1932, Carrollton IL", "Sang in the Nebo Quartet in the 1950s; school secretary at Nebo"], ["c_wjthornton", "c_idasmith"], ["c_archie"]],
+["c_sherman", "Sherman Louis", "Collins", "M", "b. 23 Aug 1864, near Pittsfield IL · d. 26 Apr 1950, Pleasant Hill IL", "Carol's grandfather — proven", ["Pike Co. marriage register 1893, p.311 (image): parents John Collins and Polly Ann Daniels", "Obituary (Genealogy Trails): \"Uncle Sherman\"; children Bertha Ator and Archie", "Census 1910–1930 with Minnie and Archie"], ["c_johncollins", "c_pollyann"], ["c_minnie"]],
+["c_minnie", "Minnie I.", "Neese", "F", "b. c.1871, Illinois · d. 1951 (tree)", "Carol's grandmother — proven", ["Pike Co. marriage register 1893 (image): parents Washington Neese and Matilda Williams; her second marriage", "1880 census, Spring Creek twp (image): Minnie I., 8, daughter", "Death year 1951 from a family tree only"], ["c_washington", "c_matilda"], ["c_sherman"]],
+["c_vinza", "Vinza", "Hack", "M", "b. c.1890 · d. before 1950", "Minnie's son by her first marriage; Sherman's stepson", ["1910 census, Martinsburg twp (Vinza H., 20, in Sherman's household)", "Sherman's obituary: step-son \"he cared and shared with as his own son\" (predeceased)"], ["c_minnie"], []],
+["c_bertha", "Bertha", "Collins", "F", "b. 16 May 1893 · d. 3 Mar 1986", "Carol's aunt (Archie's sister)", ["Floyd Ator's obituary: \"Bertha Collins, daughter of Sherman and Minnie Neese Collins\"", "m. Floyd Ator 26 Jun 1912", "1919 farm directory: Floyd and Bertha renting 240 acres, Hardin twp", "1950 census (image): widow, 56, grocery store clerk, Pleasant Hill twp", "Crescent Heights Cemetery list, Pleasant Hill", "Arrests: family memory only; no court or jail record found"], ["c_sherman", "c_minnie"], ["c_floydator"]],
+["c_floydator", "Floyd", "Ator", "M", "b. 23 Sep 1894 · d. 2 Jul 1944, Ross twp, Pike Co. IL", "Bertha's husband", ["Obituary (Genealogy Trails): drowned at King's Dump, a Sny slough, aged 49", "Coroner's certificate: d. 2 Jul 1944, accidental drowning; informant his wife Bertha", "Son of John K. Ator and Mina Elliott", "1919 farm directory: tenant of 240 acres, Hardin twp"], [], ["c_bertha"]],
+["c_bernard", "Bernard LaVon", "Ator", "M", "b. 14 Apr 1930, Pleasant Hill IL · d. 20 Sep 2023, Pearl IL", "Bertha's son; Carol's first cousin", ["Obituary, Niebur Funeral Homes, 2023 (parents Floyd and Bertha Collins Ator)"], ["c_floydator", "c_bertha"], []],
+["c_johncollins", "John", "Collins", "M", "b. 17 Mar 1827, Indiana · d. 4 Mar 1907", "Sherman's father — proven", ["Marriage licence 7 Jul 1851, m. 10 Jul 1851 Polly Ann Daniels, Pike Co. IL (image)", "1880 census, Hardin twp (image): \"Amie, 75, mother\" in his household", "Buried Burbridge Cemetery, Martinsburg (Find a Grave index)"], ["c_barnett", "c_amy"], ["c_pollyann"]],
+["c_pollyann", "Polly Ann", "Daniels", "F", "b. c.1830 · d. before Apr 1866", "Sherman's mother — proven", ["Marriage licence 1851, Pike Co. IL (image)", "Named as Sherman's mother in his 1887 and 1893 marriage records", "Parents unknown; John Daniels bought land from Barnett and Amy, 9 Jun 1852 (deed image), no kinship stated (Weak)"], [], ["c_johncollins"]],
+["c_barnett", "Barnett", "Collins", "M", "b. c.1800, Virginia · d. 1870–1880, Pike Co. IL", "John's father — Likely (strong)", ["m. Amy Duncan 7 Oct 1822, Pike Co. OH (register image)", "1830 census, Rush Co. IN: \"Barnel Collens\" (image)", "Early settler of Spring Creek twp, Pike Co. IL (1880 county history)", "John and Polly Ann sold him 40 acres, 13 Aug 1851 (deed)", "Parents unknown; the Daniel Cresap Collins claim is rejected"], [], ["c_amy"]],
+["c_amy", "Amy", "Duncan", "F", "b. c.1803–05, Virginia · d. after 1880", "John's mother — proven", ["m. Barnet Collins 7 Oct 1822, Pike Co. OH (register image)", "1880 census (image): \"Amie, 75, mother\" in John Collins's household; father born N.C.", "Named \"Amy\" in her father's 1825 declaration and \"Amey Collins\" in the 1848 clerk's certificate"], ["c_jesseduncan", "c_hannahpaschell"], ["c_barnett"]],
+["c_jesseduncan", "Jesse", "Duncan", "M", "b. 10 Mar 1754 · d. 9 Feb 1848, Parke Co. IN", "Route H — 7th North Carolina (Continental), 1778–79", ["Pension S.16774: enlisted Caswell Co. NC 1778; Briar Creek and Stono", "Rush Co. IN declaration 1825 names seven children incl. Amy (image)", "Parke Co. clerk 1848: five children incl. \"Amey Collins\" (image)", "Father of Amy: Proven by convergent evidence"], [], ["c_hannahpaschell"], "H"],
+["c_hannahpaschell", "Hannah", "Paschell", "F", "m. 14 Jul 1780 · d. before 1848", "Jesse Duncan's wife (Likely Amy's mother)", ["Caswell Co. NC marriage bond 1780 (image): \"Hannah Paschell daughter of William Paschell\"", "Jesse \"left no Widow\" (1848)", "No record names Amy's mother"], ["c_williampaschell"], ["c_jesseduncan"]],
+["c_williampaschell", "William", "Paschell", "M", "fl. 1780 Caswell Co. NC · living 1818, Russell Co. VA", "Hannah's father (Likely)", ["Named as Hannah's father in the 1780 marriage bond (image)", "An \"aged and infirm\" William Paskel swore to Jesse's service, Russell Co. VA, 1818"], [], []],
+["c_washington", "Washington", "Neese", "M", "b. 7 Jan 1833, Indiana · d. 29 Oct 1916, Pike Co. IL", "Minnie's father — proven", ["1893 marriage register (image): Minnie's father", "1850 census Owen Co. IN (image): 19, in Henry Neese's household", "1860 census Putnam Co. IN and 1880 census Spring Creek twp (images)", "Buried Green Pond Cemetery, Pearl"], ["c_henryneese", "c_barbaraneese"], ["c_matilda"]],
+["c_matilda", "Matilda", "Williams", "F", "b. 9 Nov 1840, Virginia · d. 28 Apr 1910, Nebo, Pike Co. IL", "Minnie's mother — proven", ["1893 marriage register (image): maiden name Williams", "1860 and 1880 censuses (images): born Virginia", "Death record 1910 (image): father Garett Williams, mother Charity Beemer — proven"], ["c_garet", "c_charity"], ["c_washington"]],
+["c_henryneese", "Henry", "Neese", "M", "b. c.1802–05, Tennessee · d. after 1860", "Likely Washington's father", ["1850 census, Jackson twp, Owen Co. IN (image): Washington, 19, among his children", "1860 census, Washington twp, Putnam Co. IN (image)", "No record states the relationship"], ["c_johnbneese", "c_maryneese"], ["c_barbaraneese"]],
+["c_barbaraneese", "Barbara", "Fry (?)", "F", "b. c.1806–08, Tennessee · d. after 1860", "Henry's wife; Likely Washington's mother; maiden name Fry: Weak (tree)", ["1850 census (\"Barby\", 42, TN) and 1860 census (Barbara, 54) (images)", "Maiden name Fry rests on a FamilySearch tree only"], [], ["c_henryneese"]],
+["c_johnbneese", "John B.", "Neese", "M", "b. c.1773–80, Virginia · d. after 1860", "Likely Henry's father (circumstantial)", ["1850 census Owen Co. IN (image): John Nees, 77, b. Virginia", "1860 census Putnam Co. IN (image): \"Jno B. Neese Sr\", 80", "m. Mary Wagoner 25 May 1798, Greene Co. TN (printed index)"], [], ["c_maryneese"]],
+["c_maryneese", "Mary", "Wagoner", "F", "b. c.1773–80, Virginia or Pennsylvania · d. after 1860", "John B.'s wife (Likely)", ["m. John Neese 25 May 1798, Greene Co. TN (printed index)", "1850 census (77, Virginia); 1860 census (80, Pennsylvania)"], [], ["c_johnbneese"]],
+["c_garet", "Garet", "Williams", "M", "b. Virginia · d. 1864, Pike Co. IL", "Matilda's father — proven (1910 death record)", ["Matilda's death record, Pike Co. 1910 (image): \"father Garett Williams\", born Virginia", "Sketch of his son Philip B. Williams, Mo. county history 1888, p.1125 (image)", "Virginia → Putnam Co. IN 1852 → Pike Co. IL 1863; died 1864; estate not found"], ["c_samuelwilliams", "c_annawilliams"], ["c_charity"]],
+["c_charity", "Charity", "Beamer", "F", "b. Virginia", "Garet's wife; Matilda's mother — proven (1910 death record)", ["Matilda's death record, Pike Co. 1910 (image): mother's maiden name Charity Beemer, born Virginia", "\"son of Garet and Charity (Beamer) Williams\" (1888 sketch, image)", "Her parents unproven (Beamer/Lundy lead is Weak)"], [], ["c_garet"]],
+["c_samuelwilliams", "Samuel", "Williams Sr.", "M", "b. c.1777, North Carolina · d. Virginia", "Garet's father (Likely)", ["1888 sketch: Garet's father Samuel \"was born in Wales\" — contradicted by the census", "1850 census, Carroll Co. VA (image): 73, farmer, born N.C."], [], ["c_annawilliams"]],
+["c_annawilliams", "Anna", "Williams", "F", "b. c.1778, Virginia", "Samuel's wife (Likely); maiden name unknown", ["1850 census, Carroll Co. VA (image): Anna, 72", "\"Newman\" maiden name is tree-only (Weak)"], [], ["c_samuelwilliams"]],
+["c_wjthornton", "William Jefferson", "Thornton", "M", "b. 11 Jan 1878, Patriot, Gallia Co. OH · d. 5 May 1951, Pittsfield IL", "Carol's grandfather — proven; Illinois state representative", ["Leota's obituary: \"daughter of the late State Representative William J. ... Thornton\"", "m. Ida Smith 22 Sep 1901 (Who's Who in Chicago and Illinois, 1950)", "Cashier, Bank of Nebo (Dr. R. R. Pollock's bank), 1903–05", "Postmaster 1910–17 and 1922–33; Senate confirmed him 1921, 1925, 1929; resigned by early 1934", "Lost Congress to Henry T. Rainey 1930 and 1932 (official returns, images); lost 1936 primary", "Won Illinois House seat 1948 (28,507 to 27,800½); topped the poll 1950", "Mayor of Nebo (Who's Who in U.S. Politics, 1950; years not found)"], ["c_benthornton", "c_sarahjasper"], ["c_idasmith"]],
+["c_idasmith", "Ida Mae", "Smith", "F", "b. 30 Mar 1880/1881, Spring Creek twp, Pike Co. IL · d. 25 Feb 1961, Pittsfield IL", "Carol's grandmother — proven", ["Obituary, Journal Courier, 26 Feb 1961 (image): daughter of Sam and Emma Hollis Smith", "Samuel H. Smith's obituary names \"Ida May Thornton\"", "m. W. J. Thornton 22 Sep 1901, Pike Co. (index)"], ["c_samhsmith", "c_barbarahollis"], ["c_wjthornton"]],
+["c_benthornton", "Benjamin Franklin", "Thornton", "M", "b. c.1855–57, Ohio · d. 1920 (tree)", "W. J.'s father — proven (his own statements)", ["Who's Who in Chicago and Illinois and in U.S. Politics (both 1950): parents Benjamin F. and Sarah E. (Jasper)", "SS Numident of W. J. Thornton (index)", "Appalachian Childhood (2010) family memoir names the same couple", "1860 census Walnut twp, Gallia Co. (image): Benjamin, 4, with widow Mary Thornton"], ["c_wjtthornton", "c_marydevol"], ["c_sarahjasper"]],
+["c_sarahjasper", "Sarah Elizabeth", "Jasper", "F", "b. c.1861, Ohio · d. 1914 (tree)", "W. J.'s mother — proven (his own statements)", ["Who's Who in Chicago and Illinois and in U.S. Politics (both 1950): 'Sarah E. (Jasper)'", "SS Numident of W. J. Thornton (index)", "1880 census, Harrison twp, Gallia Co. (index)", "Her parents: tree only"], [], ["c_benthornton"]],
+["c_wjtthornton", "William James Taylor", "Thornton", "M", "b. 1818 (tree) · d. by 1860 (tree: 1857)", "Likely Benjamin's father", ["m. \"Mary Devold\" Aug 1840, Morgan Co. OH (index)", "Absent from the 1860 household of his widow Mary (image)"], [], ["c_marydevol"]],
+["c_marydevol", "Mary", "Devol", "F", "b. c.1822, Ohio · d. 1911 (tree)", "Likely Benjamin's mother; daughter of Presbury Devol: Weak", ["1860 census, Walnut twp, Gallia Co. (image): Mary, 38, widow-headed household; sons Arphasad, Purley, Jefferson, Benjamin", "m. William J. T. Thornton 1840 (index)", "Presbury Devol as her father: tree, naming pattern and a 1948 compiled genealogy only (Weak)"], ["c_presbury"], ["c_wjtthornton"]],
+["c_presbury", "Presbury", "Devol", "M", "b. 21 Oct 1770, Tiverton RI · d. 27 Jan 1862, Rokeby, Morgan Co. OH", "Weak: Mary Devol's father (tree + circumstantial)", ["1886 History of Morgan Co.: died aged 92; voted for Washington and every president through Lincoln", "Davol-Dee Genealogy (1954) #199: son of Stephen; m. (1) 1800 Patience Brownell", "1948 Manchester genealogy: Polly Manchester m. Presbury Devol", "No Morgan Co. probate: will, bond and final-record indexes read"], ["c_stephendevol", "c_rosecook"], []],
+["c_stephendevol", "Stephen", "Devol", "M", "b. 25 Jul 1745, Tiverton RI · d. 23 Oct 1803, Waterford OH", "RI militia and boat wright, 1777–79 (compiled); on Carol's tree only through a Weak link", ["Davol-Dee Genealogy #124: ship and boat wright at Tiverton, return 15 Oct 1779; Capt. Durfee's co., Col. John Cook's regt.", "Built the brig St. Clair at Marietta, 1800 (Devol, Long, 1942)", "Father of Presbury: Likely (two compiled genealogies)"], ["c_jonathandevol", "c_priscillaallen"], ["c_rosecook"]],
+["c_rosecook", "Rose (Rosanna)", "Cook", "F", "d. 10 Nov 1835", "Stephen's second wife (Likely)", ["m. Stephen Devol 11 Apr 1770; daughter of William and Rose (Jennings) Cook (Davol-Dee #124)", "Mother of Presbury (Davol-Dee #199)"], [], ["c_stephendevol"]],
+["c_jonathandevol", "Jonathan", "Devol", "M", "b. 1711, Dartmouth MA · d. 1782", "Stephen's father (Likely, compiled); Weak chain to Carol", ["Devol, Long (1942) pp.2–3: Tiverton town sergeant 1747, representative 1763, town treasurer 1775"], ["c_josephdevol", "c_marysoule"], ["c_priscillaallen"]],
+["c_priscillaallen", "Priscilla", "Allen", "F", "", "Jonathan's wife (Likely, compiled)", ["Devol, Long (1942): mother of Stephen"], [], ["c_jonathandevol"]],
+["c_josephdevol", "Joseph", "Devol", "M", "", "Jonathan's father (Likely, compiled); Weak chain to Carol", ["Devol, Long (1942) p.2: m. Mary Soule"], ["c_jonathandevolsr", "c_hannahaudley"], ["c_marysoule"]],
+["c_marysoule", "Mary", "Soule", "F", "", "Joseph Devol's wife; Mayflower line (Likely, compiled)", ["Her mother Deborah's will (1708/9) names \"Mary Soule Devel\" (Devol, Long, pp.63–64)", "Daughter of George Soule Jr. of Dartmouth"], ["c_georgesoulejr", "c_deborahsoule"], ["c_josephdevol"]],
+["c_jonathandevolsr", "Jonathan", "Devol", "M", "d. by 1709", "Joseph's father (Likely, compiled)", ["Devol, Long (1942) p.2: of Newport and Dartmouth; will proved 1709"], ["c_williamdevol"], ["c_hannahaudley"]],
+["c_hannahaudley", "Hannah", "Audley", "F", "", "Jonathan's wife (Likely, compiled)", ["Devol, Long (1942) p.2"], [], ["c_jonathandevolsr"]],
+["c_williamdevol", "William", "Devol", "M", "d. 1680", "Immigrant (Likely, compiled)", ["Devol, Long (1942) p.1: Duxbury 1640, Braintree 1643, Rehoboth 1645, freeman of Newport 1653"], [], []],
+["c_georgesoulejr", "George", "Soule Jr.", "M", "", "Mary Soule's father, of Dartmouth (Likely, compiled)", ["Devol, Long (1942) pp.62–64: son of George Soule of the Mayflower"], ["c_georgesoule", "c_marybeckett"], ["c_deborahsoule"]],
+["c_deborahsoule", "Deborah", "Soule", "F", "will 1708/9", "George Jr.'s wife; maiden name unknown (Likely, compiled)", ["Her will names \"Mary Soule Devel\" (Devol, Long, pp.63–64)"], [], ["c_georgesoulejr"]],
+["c_georgesoule", "George", "Soule", "M", "", "Mayflower passenger, 1620 (Likely, compiled); Weak chain to Carol", ["Devol, Long (1942) pp.62–64", "Mayflower Society Soule volume (2005) lists his descendant Stephen Devol (snippet)"], [], ["c_marybeckett"]],
+["c_marybeckett", "Mary", "Beckett", "F", "", "George Soule's wife; came on the Anne, 1623 (Likely, compiled)", ["Devol, Long (1942) pp.62–64"], [], ["c_georgesoule"]],
+["c_samhsmith", "Samuel Henry", "Smith", "M", "b. 12 Nov 1854, Spring Creek twp, Pike Co. IL · d. 6 Sep 1932", "Ida Mae's father — proven", ["Obituary (Genealogy Trails): son of William and Mary Allison Smith; daughter Ida May Thornton", "Illinois death record 1932 (index): father William E. Smith, mother Mary C. Allison", "1880 county history p.608 (image): son of William E. Smith"], ["c_wesmith", "c_pollyallison"], ["c_barbarahollis"]],
+["c_barbarahollis", "Barbara Emma", "Hollis", "F", "b. 1858, Spring Creek twp · d. 9 Jul 1946", "Ida Mae's mother — proven", ["m. Samuel H. Smith 25 Dec 1875 (his obituary; index says 1876)", "1880 county history p.606 (image): daughter Barbara E. of David Hollis"], ["c_davidhollis", "c_maryleggett"], ["c_samhsmith"]],
+["c_wesmith", "William Eaton", "Smith", "M", "b. 14 Dec 1819, Columbia Co. NY · d. 22 Dec 1888, Nebo IL", "Samuel H.'s father — proven", ["1880 History of Pike County p.608 (image): parents Amasa and Sarah (Sikes) Smith; came from Oswego Co. NY 1836", "m. Polly Allison 3 Jan 1841", "Lumber dealer and undertaker at Nebo"], ["c_amasa", "c_sarahsikes"], ["c_pollyallison"]],
+["c_pollyallison", "Mary \"Polly\"", "Allison", "F", "b. Jan 1821, Pike Co. OH · d. 1897", "Samuel H.'s mother — proven", ["Pike Co. probate, 19 Apr 1841 (image): \"Mary Smith, late Mary Allison\", heir of her deceased father", "1880 county history p.608 (image): \"Polly Allison, daughter of Benj. Allison, deceased\"", "Samuel H. Smith's obituary: \"William and Mary Allison Smith\"", "Her mother unproven (Charlotte Adkins: tree only)"], ["c_benallisonjr"], ["c_wesmith"]],
+["c_benallisonjr", "Benjamin", "Allison", "M", "b. c.1784 · d. 1838 (tree), estate in probate by Oct 1839, Pike Co. IL", "Polly's father — proven (1841 probate)", ["Pike Co. probate 1839–41 (image): heirs Sarah, Mary (Smith), Rachel; minors Adam, Daniel, Henry, Charles, Benjamin, Louisa", "Nathan Allison executor, so he left a will (not found)", "1880 county history pp.603–604, 608: Ohio → Indiana 1824 → Pike Co. IL 1834", "Pike Co. OH guardianship bond, 1 Mar 1824 (image)", "Son of Benjamin Allison (d. Gallia 1807): Likely — bought at that estate's 1807 sale"], ["c_benallison", "c_rachelallison"], []],
+["c_benallison", "Benjamin", "Allison", "M", "b. c.1750 (tree) · d. by Aug 1807, Gallipolis twp, Gallia Co. OH", "Route I — Orange Co. NY militia (Hathorn's regt.)", ["\"Ellison Benjamin\", 4th Orange Co. regiment roll (NY in the Revolution, 1904, image)", "1790 census, Warwick, Orange Co. NY (image)", "Ohio DAR roster: Capt. Richard Bailey's co.; Warwick → Greenbrier VA 1792 → Gallia OH; nine children incl. Benjamin (image)", "Gallia Co. estate 1807–08: no will; Daniel and Rachel Allison administrators; sale bill (image)"], [], ["c_rachelallison"], "I"],
+["c_rachelallison", "Rachel", "Carter (?)", "F", "", "Benjamin's widow (Likely); co-administrator 1807–08; maiden name Carter: tree only", ["Ohio DAR roster: \"Mar Rachel\" (no surname) (image)", "Gallia Co. court, Sept. 1808: \"Daniel Allison and Rachel Allison administrator and administratrix\"", "\"The widow Allison\" bought at the 1807 estate sale (image)"], [], ["c_benallison"]],
+["c_amasa", "Amasa", "Smith", "M", "b. c.1796, Columbia Co. NY · d. 1861 (tree)", "William E.'s father — proven", ["1880 county history p.608 (image): parents of William E. Smith", "1820 census, Austerlitz, Columbia Co. NY (image): Likely the same man", "Son of Samuel and Abigail (Wright) Smith: Likely (strong) — Peck 1908, DAR 1937", "Guardian of Benjamin Allison's five minor sons, Pike Co. IL, 1841 (probate image)"], ["c_samuelsmith", "c_abigailwright"], ["c_sarahsikes"]],
+["c_sarahsikes", "Sarah", "Sikes", "F", "b. 1802 (tree) · d. 1840, Pike Co. IL (tree)", "William E.'s mother — proven", ["1880 county history p.608 (image): \"Amasa and Sarah (Sikes) Smith\"", "Her parents unknown"], [], ["c_amasa"]],
+["c_samuelsmith", "Samuel", "Smith", "M", "d. 17 Apr 1827, Henderson, Jefferson Co. NY", "Amasa's father — Likely (strong), two compilations", ["Peck, History of Rochester (1908) pp.1036, 1039 (images): m. Abigail Wright; 12 children incl. Amasa", "DAR 1937 Henderson Bible copy (image): \"Amasa, who moved to the west\"", "\"Served in the Continental army\": uncited, unproven", "\"b. 1743 Taunton\": unsupported; no Jefferson Co. probate found"], ["c_jasielsmith", "c_hannahgachet"], ["c_abigailwright"]],
+["c_abigailwright", "Abigail", "Wright", "F", "", "Samuel's wife (Likely, compiled)", ["Peck 1908 p.1036: daughter of John Wright"], [], ["c_samuelsmith"]],
+["c_jasielsmith", "Jasiel", "Smith", "M", "fl. c.1730, Taunton MA", "Likely Samuel's father (two compiled sources)", ["Lothrop, Nicholas White Family (1902) p.26 (image): Isaac \"son of Jaziel and Hannah (Gushee) Smith\"", "Peck 1908 calls him \"Silas\" (inference: same man)", "Wife Hannah = Henri Gachet's daughter Hannah Smith: Likely (strong)", "No probate in the Bristol Co. index 1687–1881"], [], ["c_hannahgachet"]],
+["c_hannahgachet", "Hannah", "Gachet", "F", "fl. c.1730; living Mar 1738, Taunton MA", "Henri's daughter Hannah Smith — proven; Jasiel's wife — Likely (strong)", ["Father's will, 8 Mar 1737/8 (image): \"my daughter Hannah Smith\", £25", "Lothrop 1902: \"Hannah (Gushee) Smith\", wife of Jaziel; Peck 1908: \"Hannah Gazine\"", "No record yet names Jasiel as the husband of Henri's daughter"], ["c_henrigachet", "c_sarahhaskins"], ["c_jasielsmith"]],
+["c_henrigachet", "Henri", "Gachet", "M", "b. c.1675–76 · m. 2 Sep 1697, Taunton MA · will 8 Mar 1737/8, proved 18 Apr 1738", "Huguenot of La Rochelle; daughter Hannah Smith proven; link to Carol Likely", ["Taunton vital records 2:196 (image): \"Henry (Gaishet) and Sarah Haskins, Sept. 2, 1697\"", "Will, Bristol Co. Probate 9:59–61 (image): aged 62; wife Sarah, son Daniel, \"my daughter Hannah Smith\"", "NEHGR 1847 p.344 (image): Huguenot from La Rochelle; seven daughters, one m. a Smith", "Bristol Co. court, Jan 1699/1700: sued over the barque Goodspeed (image)"], [], ["c_sarahhaskins"]],
+["c_sarahhaskins", "Sarah", "Haskins", "F", "m. 2 Sep 1697, Taunton MA", "Henri's wife; Weak link to Carol", ["Taunton vital records 2:196 (image)", "NEHGR 1847: \"Sarah Hoskins, a native of England\""], [], ["c_henrigachet"]],
+["c_davidhollis", "William David", "Hollis", "M", "b. 6 Apr 1824, Gibson Co. TN · d. 1886", "Barbara's father — proven", ["1880 History of Pike County p.606 (image): son of A. L. and Sarah (Payne) Hollis; daughter Barbara E.", "County treasurer; Spring Creek justice of the peace 20 years", "1870 census, Spring Creek twp (index)"], ["c_alhollis", "c_sarahpayne"], ["c_maryleggett"]],
+["c_maryleggett", "Mary Caroline", "Leggett", "F", "b. 1827, Missouri · d. 1868", "Barbara's mother — proven", ["1880 county history p.606 (image): \"married in 1846 to Mary C. Leggett\"; Mrs. H. d. 1868", "Her parents: tree only"], [], ["c_davidhollis"]],
+["c_alhollis", "Abraham Lewis", "Hollis", "M", "b. 1804, Madison Co. KY (tree) · d. 1870 (tree)", "David's father — proven", ["1880 county history p.606 (image): \"son of A. L. and Sarah (Payne) Hollis\"; to Illinois 1830, Pike Co. 1845"], [], ["c_sarahpayne"]],
+["c_sarahpayne", "Sarah", "Payne", "F", "b. c.1796, N.C. (tree) · d. 1855 (tree)", "David's mother — proven", ["1880 county history p.606 (image)", "Family claim she was a grand-niece of Thomas Paine: Not supported"], [], ["c_alhollis"]],
+["f_grover", "Grover Lee", "Frazier", "M", "b. 16 Dec 1890, Ursa twp, Adams Co. IL · d. 25 Feb 1959, Adams Co. IL", "Muriel's father — proven", ["Muriel's obituary: born to Grover L. and Jennie Daugherty Frazier", "m. Jennie P. Daugherty 3 Jan 1912, Mendon (parents T. J. Frazier and Mary Belle Woodruff)", "Farmer at Ursa, partner with his father (1919 county history)", "1920 census Ursa: Jennie, Kenneth, Muriel, Melvin, Thomas", "Second wife Bessie (1940 census)"], ["f_thomasj", "f_belle"], ["f_jennie"]],
+["f_jennie", "Jennie P.", "Daugherty", "F", "b. 18 Oct 1890, Illinois · d. 13 Jun 1923, Ursa twp, Adams Co. IL", "Muriel's mother — proven", ["Death certificate 1923: father Geo Daugherty (b. Penn.), mother Julia Furry; tuberculosis of the bowels", "1900 census Mendon, age 10, in George and Julia Daugherty's household", "Buried New Providence Cemetery, Ursa"], ["f_georged", "f_julia"], ["f_grover"]],
+["f_thomasj", "Thomas Jefferson", "Frazier", "M", "b. 25 Jun 1857, Ursa twp, Adams Co. IL · d. 23 Mar 1930, Ursa twp", "Muriel's grandfather — proven", ["Death certificate 1930: father Lemuel Frazier (Ky.), mother Eva Ahalt (Md.)", "Stock farmer on 240 acres, the old Michael Daugherty farm, sec. 29 Ursa; built a 44 x 80 ft barn in 1904", "Photographed with his family in the 1905 county history"], ["f_lemuel", "f_eva"], ["f_belle"]],
+["f_belle", "Arabella \"Belle\"", "Woodruff", "F", "b. 3 Feb 1859, Ursa, Adams Co. IL · d. 22 Apr 1939, Ellington twp, Adams Co. IL", "Muriel's grandmother — proven", ["Death certificate 1939: father Freeman Woodruff, mother Francis Harrison", "m. Thomas J. Frazier 15 Jun 1881, Ursa", "Lived in son Grover's household in 1930"], ["f_freeman", "f_frances"], ["f_thomasj"]],
+["f_lemuel", "Lemuel G.", "Frazier", "M", "b. 18 Feb 1811, near Cynthiana, Harrison Co. KY · d. 5 Oct 1880, Ursa twp, Adams Co. IL", "Muriel's great-grandfather — proven", ["Came to Adams County with his father in 1827, aged 16", "Farm in sec. 29 Ursa; county coroner; helped build the first Christian church at Ursa", "m. (1) Mary Roberts 1843; (2) Eva M. Ahalt 19 Aug 1853"], ["f_george", "f_lucretia"], ["f_eva"]],
+["f_eva", "Eva M.", "Ahalt", "F", "b. 10 Sep 1829, Frederick Co. (Middletown) MD · d. Dec 1902, Ursa twp", "Muriel's great-grandmother — likely", ["Daughter of Isaac and Margaret (Remsberg) Ahalt (1905 and 1919 county histories)", "Mother of nine, including Thomas J.", "Death date given as 7 Dec (1905) and 9 Dec 1902 (1919)"], [], ["f_lemuel"]],
+["f_george", "George", "Frazier", "M", "b. c.1777, Pennsylvania · d. after 1850, Adams Co. IL", "Muriel's 2nd-great-grandfather — likely", ["Pioneer of Ursa township, arrived April 1827 from Cynthiana, Kentucky", "m. Polly (Lucretia) Blackburn, Harrison Co. KY, 1805", "1850 census Quincy: age 73, born Pa., with daughter Polly A. and Thomas Jasper"], [], ["f_lucretia"]],
+["f_lucretia", "Polly Lucretia", "Blackburn", "F", "d. Adams Co. IL (date not found)", "Muriel's 2nd-great-grandmother — likely", ["Named as Lemuel's mother in the 1905 and 1919 county histories", "Marriage index: Polly Blackburn m. George Frazier, Harrison Co. KY, 1805, p. 414"], [], ["f_george"]],
+["f_freeman", "Freeman", "Woodruff", "M", "b. 22 Jul 1822, Butler Co. OH · d. 14 Jan 1905, Ursa, Adams Co. IL", "Muriel's great-grandfather — proven; Civil War officer", ["Co. B, 78th Illinois Infantry: 1st sergeant Aug 1862, 2nd lieutenant Apr 1863, 1st lieutenant Mar 1864, mustered out 7 Jun 1865", "Left his threshing machine in the field to enlist (1905 county history)", "Pensioned 1891, certificate 798,547; widow Frances pensioned, certificate 653,343 (federal index)", "Son of Timothy Woodruff and Abigail Seward; came to Adams Co. 1838"], [], ["f_frances"]],
+["f_frances", "Frances", "Harrison", "F", "b. 29 Dec 1825", "Muriel's great-grandmother — likely", ["Daughter of John and Frances (Butler) Harrison of Ohio (1905 county history)", "m. Freeman Woodruff 28 Dec 1844"], [], ["f_freeman"]],
+["f_georged", "George Henry", "Daugherty", "M", "b. 24 Jun 1858, Philadelphia PA · d. 21 Feb 1926, Mendon twp, Adams Co. IL", "Muriel's grandfather — proven", ["Death certificate 1926: parents born in Ireland", "1860 census Mendon, age 2, born Pa., with John and Jane Dougherty (both born Ireland)", "m. Julia M. Furry 22 Feb 1882; retired farmer"], ["f_johnd", "f_janeaiken"], ["f_julia"]],
+["f_julia", "Julia May", "Furry", "F", "b. 9 Jan 1859, Mendon IL · d. 15 Feb 1936, Quincy IL", "Muriel's grandmother — proven", ["Death certificate 1936: parents Henry Furry and Susan Wright", "Named as Jennie's mother on Jennie's death certificate"], ["f_henryfurry", "f_susanwright"], ["f_georged"]],
+["f_johnd", "John", "Dougherty", "M", "b. 25 Dec 1816, Ireland · d. 26 Dec 1894, Adams Co. IL", "Muriel's great-grandfather — likely; Irish immigrant", ["Born in Ireland (1860 and 1880 censuses)", "Lived in Pennsylvania c.1855–58; Mendon twp by 1860", "Death notice, Quincy Weekly Whig, 3 Jan 1895 (index): m. Jane Aiken 10 May 1854"], [], ["f_janeaiken"]],
+["f_janeaiken", "Jane", "Aiken", "F", "b. c.1830, Ireland", "Muriel's great-grandmother — likely; Irish immigrant", ["Born in Ireland (1860, 1880 censuses)", "Surname given as Aiken, Aikens and Rikins; George's 1926 death certificate says Green"], [], ["f_johnd"]],
+["f_henryfurry", "Henry", "Furry", "M", "b. Pennsylvania · d. 22 Feb 1888, Mendon IL", "Muriel's great-grandfather — likely", ["Farmer, Mendon township (1879 county directory)", "Buried Mendon Cemetery"], [], ["f_susanwright"]],
+["f_susanwright", "Susan", "Wright", "F", "b. Illinois", "Muriel's great-grandmother — likely", ["Named as mother on daughter Julia's 1936 death certificate and on the 1882 marriage record"], [], ["f_henryfurry"]],
+["f_melvin", "Melvin Eugene", "Frazier", "M", "b. 1 Apr 1916, Illinois · d. 11 Feb 2008, Adams Co. IL", "Muriel's brother", ["Predeceased Muriel (her 2015 obituary)", "Social Security Death Index; buried New Providence Cemetery"], ["f_grover", "f_jennie"], []],
+["f_kenneth", "Kenneth Eldred", "Frazier", "M", "b. c.1913, Illinois · d. before 2015", "Muriel's brother", ["Predeceased Muriel (her 2015 obituary)", "1920 census, age 7; WWII draft registration, Ursa, 1940"], ["f_grover", "f_jennie"], []],
+["f_thomasg", "Thomas George", "Frazier", "M", "b. c.1918, Illinois · d. before 2015", "Muriel's brother", ["Predeceased Muriel (her 2015 obituary)", "1920 census, age 1; WWII draft registration, Ursa, 1940"], ["f_grover", "f_jennie"], []],
+["f_enid", "Enid E.", "Frazier", "F", "b. 13 Sep 1920, Ursa twp, Adams Co. IL · d. 1 Sep 2016, Quincy IL", "Muriel's sister; teacher 34 years", ["Obituary, Hansen-Spear Funeral Home, 2016: daughter of Grover and Jennie Daugherty Frazier", "Raised by her father and grandparents Thomas J. and Belle Frazier after her mother's death", "m. James E. Humphrey of Ursa, 16 Jan 1943, Chicago", "1930 census, Ursa (Enid, 9); 1940 census (Enid, 19)"], ["f_grover", "f_jennie"], []]
+];
+let QH={}, NOTES={}; // Quick history (qh.json) and story footnote markers (story-notes.json), written by build-index.py
+const byId={}; const data=people.map(([id,f,l,g,dates,status,rec,parents,spouses,route])=>{
+ const o={id,data:{"first name":f,"last name":l,gender:g,dates,status,route:route||'',rec},rels:{parents:[...parents],spouses:[...spouses],children:[]}}; byId[id]=o; return o;});
+for(const o of data){for(const p of o.rels.parents){if(byId[p]&&!byId[p].rels.children.includes(o.id))byId[p].rels.children.push(o.id)}
+ for(const s of o.rels.spouses){if(byId[s]&&!byId[s].rels.spouses.includes(o.id))byId[s].rels.spouses.push(o.id)}}
+const esc=s=>String(s??'').replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
+const nm=id=>byId[id].data["first name"]+' '+byId[id].data["last name"];
+// How each direct ancestor relates to the start person, from the parent links (closest path wins).
+const ROOT='freeman';
+const REL={}; {const q=[[ROOT,0]]; const seen={[ROOT]:0};
+ while(q.length){const [id,n]=q.shift(); for(const p of (byId[id]?byId[id].rels.parents:[])) if(byId[p]&&!(p in seen)){seen[p]=n+1; q.push([p,n+1]);}}
+ for(const [id,n] of Object.entries(seen)){ if(!n) continue; const m=byId[id].data.gender==='F';
+  const base=n===1?(m?'mother':'father'):(m?'grandmother':'grandfather');
+  const pre=n<=2?'':n===3?'great-':n===4?'great-great-':(n-2)+(['th','st','nd','rd'][(n-2)%10>3||[11,12,13].includes(n-2)?0:(n-2)%10]||'th')+' great-';
+  REL[id]=nm(ROOT).trim()+"'s "+pre+base; }}
+const relOf=id=>REL[id]||(id===ROOT?'Start here':'');
+const info=document.getElementById('xinfo');
+const wide=()=>matchMedia('(min-width:1100px)').matches;
+function show(id,opts={}){const o=byId[id]; if(!o)return; const d=o.data;
+ const ps=o.rels.parents.filter(p=>byId[p]).map(nm).join(' and ');
+ const rel=REL[id];
+ info.innerHTML=`${d.route?`<span class="tag">Route ${esc(d.route)}</span>`:''}<h3>${esc(nm(id))}</h3>`+(rel?`<p class="rel">${esc(rel)}</p>`:'')+
+  `<p class="d">${esc(d.dates||'Dates unknown')}</p>`+
+  `<div class="btnrow">${ST[id]?`<button class="pbtn" type="button" id="stopen">Story →</button>`:''}<button class="pbtn" type="button" id="evopen">Evidence${EV[id]?` (${EV[id].length})`:''} →</button></div>`+
+  `${d.status?`<p>${esc(d.status)}</p>`:''}`+(ps?`<p><b>Parents:</b> ${esc(ps)}</p>`:'')+
+  ((QH[id]||[]).length?`<section class="qh" aria-label="Quick history"><h4>Quick history</h4><ul>${QH[id].map(([t,g,n])=>`<li>${esc(t)}${g?` <a class="chip ${esc(g)}" href="${recUrl(id,n)||''}${n?'':'#evidence'}" title="${n?`See record ${n}, the one behind this line`:'See all the records'}">${esc(g)}</a>`:''}</li>`).join('')}</ul></section>`:'');
+ current=id; document.getElementById('evopen').addEventListener('click',()=>openDrawer(id,'ev')); if(ST[id]) document.getElementById('stopen').addEventListener('click',()=>openDrawer(id,'story'));
+ jump.querySelectorAll('button').forEach(b=>b.setAttribute('aria-pressed',String(b.dataset.id===id)));
+ if(drawer.classList.contains('open')) render(id,mode==='story'&&ST[id]?'story':'ev');
+ if(!opts.noHash) setHash();
+ if(opts.reveal&&matchMedia('(max-width:860px)').matches&&info.getBoundingClientRect().top<0) info.scrollIntoView({block:'start',behavior:'smooth'});}
+let EV={}, ST={}, AP={}, mode='ev', current=ROOT;
+const drawer=document.getElementById('evdrawer'), scrim=document.getElementById('evscrim'), evbody=document.getElementById('evbody'), page=document.getElementById('page');
+const tabst=document.getElementById('tabst'), tabev=document.getElementById('tabev');
+function head(id,title){const o=byId[id];
+ document.getElementById('evwho').innerHTML=`<b>${esc(nm(id))}</b>${relOf(id)?' · '+esc(relOf(id)):''}`;
+ document.getElementById('evtitle').textContent=title;
+ document.getElementById('evdates').textContent=o.data.dates||'';
+ const ap=AP[id]||[]; document.getElementById('evlinks').innerHTML=`<a href="people/${encodeURIComponent(id)}.html">Full page</a>`+(ap.length?` Appears in: `+ap.map(c=>`<a href="stories/${c.slug}.html">${esc(c.title)}</a>`).join(''):'');
+ tabst.hidden=!ST[id]; tabev.textContent='Evidence'+(EV[id]?` (${EV[id].length})`:'');
+ tabst.setAttribute('aria-selected',String(mode==='story')); tabev.setAttribute('aria-selected',String(mode==='ev'));
+ tabst.tabIndex=mode==='story'?0:-1; tabev.tabIndex=mode==='ev'?0:-1;}
+// The full Name Index record; #ev-<n> opens it at record n (the numbers follow the page's oldest-first list).
+function recUrl(id,n){ return 'people/'+encodeURIComponent(id)+'.html'+(n?'#ev-'+n:''); }
+function render(id,m){ if(m==='story'&&ST[id]) renderStory(id); else renderEv(id); evbody.scrollTop=0; setHash(); }
+// A footnote marker at the end of each annotated sentence; it opens the Name Index page at the record behind it.
+function notedPara(id,pi,x){ const ns=(NOTES[id]||[]).filter(m=>m[0]===pi).sort((a,b)=>a[1]-b[1]||a[2]-b[2]); let out='',at=0;
+ for(const [,off,n,rec,g] of ns){ out+=esc(x.slice(at,off))+`<a class="fn${g?' g-'+esc(g):''}" href="${recUrl(id,rec)}" title="Record ${rec}${g?', rated '+esc(g):''}: open it on the full record page"><span class="n">${n}</span>${g?`<span class="g">${esc(g)}</span>`:''}</a>`; at=off; }
+ return out+esc(x.slice(at)); }
+function renderStory(id){const t=ST[id]; mode='story'; head(id,t.title||('The story of '+nm(id)));
+ evbody.innerHTML=`<div class="story">${t.paras.map((x,pi)=>`<p>${notedPara(id,pi,x)}</p>`).join('')}</div>`+
+  `<div class="srcs"><p>Told from the records. Every sentence traces to a source. A small number opens the record behind that sentence on the person's full page.</p>`+
+  (t.sources&&t.sources.length?`<h3>Sources</h3><ol>${t.sources.map(s=>`<li>${esc(s)}</li>`).join('')}</ol>`:'')+
+  `<div class="btnrow"><button class="pbtn" type="button" id="st2ev">Evidence${EV[id]?` (${EV[id].length})`:''} →</button></div></div>`;
+ document.getElementById('st2ev').addEventListener('click',()=>{render(id,'ev'); tabev.focus();});}
+const ACC={free:'Open to anyone.',login:'Needs a free FamilySearch (or archive) account to view online. A saved copy is shown below.',offline:'Not online. Held at the archive named above.','tree-only':'Comes from family trees only. No record found yet.'};
+function renderEv(id){mode='ev'; const list=(EV[id]||[]).slice().sort((a,b)=>String(a.date||'9999').localeCompare(String(b.date||'9999')));
+ head(id,'Evidence');
+ evbody.innerHTML=(list.length?`<p class="evsub">${list.length} record${list.length>1?'s':''}, oldest first. <span class="chip Proven">Proven</span><span class="chip Likely">Likely</span><span class="chip Weak">Weak</span> say how sure we are.</p>`:'')+
+  (list.length?list.map(e=>`<article class="ev">${e.confidence?`<span class="chip ${esc(e.confidence)}">${esc(e.confidence)}</span>`:''}<h3>${esc(e.title)}</h3>`+
+  `<p class="meta">${esc([e.date,e.repository].filter(Boolean).join(' · '))}</p>${e.claim?`<p>${esc(e.claim)}</p>`:''}`+
+  (e.transcript?`<blockquote>${esc(e.transcript)}</blockquote>`:'')+
+  (e.citation?`<p class="cite">${esc(e.citation)}</p>`:'')+
+  `<p class="acc">${e.access==='login'?'<span class="lock">Login</span>':''}${esc(e.access==='offline'&&e.image?'Not online. A photo of the original is shown below.':e.access==='login'&&!e.image?'Needs a free FamilySearch (or archive) account to view online. No saved copy yet.':(ACC[e.access]||''))}${e.url?` <a href="${esc(e.url)}" target="_blank" rel="noopener">Open the source ↗</a>`:''}</p>`+
+  (e.image?`<a href="${esc(e.image)}" target="_blank" rel="noopener" title="Open the saved copy full size"><img loading="lazy" src="${esc(e.image)}" alt="Saved image: ${esc(e.title)}"></a>`:'')+
+  `</article>`).join(''):'<p class="evsub">No records are attached to this person yet.</p>');}
+let lastFocus=null;
+function openDrawer(id,m){ if(!drawer.classList.contains('open')) lastFocus=document.activeElement;
+ render(id,m); drawer.inert=false; drawer.classList.add('open'); drawer.setAttribute('aria-hidden','false');
+ if(wide()){ drawer.setAttribute('aria-modal','false'); document.body.classList.add('drawer-open'); refitSoon(); }
+ else { drawer.setAttribute('aria-modal','true'); scrim.classList.add('open'); page.inert=true; }
+ document.getElementById('evx').focus(); setHash();}
+function closeEv(){ drawer.classList.remove('open'); scrim.classList.remove('open'); drawer.setAttribute('aria-hidden','true'); drawer.inert=true; page.inert=false;
+ if(document.body.classList.contains('drawer-open')){ document.body.classList.remove('drawer-open'); refitSoon(); }
+ setHash(); if(lastFocus&&lastFocus.isConnected&&lastFocus.focus) lastFocus.focus(); else focusCard(current);}
+document.getElementById('evx').addEventListener('click',closeEv); scrim.addEventListener('click',closeEv);
+tabst.addEventListener('click',()=>render(current,'story')); tabev.addEventListener('click',()=>render(current,'ev'));
+document.querySelector('.evtabs').addEventListener('keydown',e=>{ if(e.key!=='ArrowLeft'&&e.key!=='ArrowRight') return; if(tabst.hidden) return;
+ const to=mode==='story'?'ev':'story'; render(current,to); (to==='story'?tabst:tabev).focus(); });
+document.addEventListener('keydown',e=>{if(e.key==='Escape'&&drawer.classList.contains('open'))closeEv();});
+// Links: #p=<id>, or #p=<id>/story, #p=<id>/evidence when the drawer is open.
+let hashLock=false;
+function setHash(){ if(hashLock) return; const h='#p='+current+(drawer.classList.contains('open')?'/'+(mode==='story'?'story':'evidence'):'');
+ if(location.hash!==h){ const samePerson=(location.hash.match(/^#p=([^/]+)/)||[])[1]===current; history[samePerson||!location.hash?'replaceState':'pushState'](null,'',h);} }
+function readHash(){ const m=location.hash.match(/^#p=([^/]+)(?:\/(story|evidence))?$/); return m&&byId[m[1]]?{id:m[1],m:m[2]}:null; }
+function applyHash(){ const h=readHash(); if(!h) return; hashLock=true;
+ if(h.id!==current) focus(h.id,{noHash:true});
+ if(h.m) openDrawer(h.id,h.m==='story'?'story':'ev'); else if(drawer.classList.contains('open')) closeEv();
+ hashLock=false; }
+addEventListener('popstate',applyHash);
+let loaded=0;
+const afterLoad=()=>{ if(++loaded<4) return; show(current,{noHash:true}); const h=readHash(); if(h) applyHash();
+ const n=Object.values(EV).reduce((a,l)=>a+l.length,0); if(n) document.getElementById('nrec').textContent=n+' records · '; };
+fetch('evidence.json').then(r=>r.ok?r.json():{}).then(j=>{EV=j||{};}).catch(()=>{}).finally(afterLoad);
+fetch('appears.json').then(r=>r.ok?r.json():{}).then(j=>{AP=j||{}; if(document.getElementById('evdrawer').classList.contains('open')) head(current,document.getElementById('evtitle').textContent);}).catch(()=>{});
+fetch('qh.json').then(r=>r.ok?r.json():{}).then(j=>{QH=j||{};}).catch(()=>{}).finally(afterLoad);
+fetch('story-notes.json').then(r=>r.ok?r.json():{}).then(j=>{NOTES=j||{};}).catch(()=>{}).finally(afterLoad);
+fetch('stories.json').then(r=>r.ok?r.json():{}).then(j=>{ST=j||{};}).catch(()=>{}).finally(afterLoad);
+const jump=document.getElementById('xjump');
+let chart=null;
+function focus(id,opts={}){ if(!chart)return; chart.updateMainId(id); chart.updateTree({}); show(id,opts); }
+[['People'],['freeman','Freeman'],['ira','Ira'],['lydia','Lydia Hiatt'],['johnb','John B. Robertson'],['jamessr','James Robertson (d. 1799)'],['carrie','Carrie Thomas'],
+ ['Civil War'],['georgew','George W.'],['nathanielb','Nathaniel B.'],
+ ['Revolutionary routes'],['benjamin','Benjamin (A)'],['samuel','Samuel Vance (B)'],['allen','Allen (C)'],['thomas','Thomas (D)'],['michaelsr','Garoutte (E)'],['jferris','James Ferris (F)'],['colallison','Col. James Allison (G)'],['c_jesseduncan','Jesse Duncan (H)'],['c_benallison','Benjamin Allison (I)'],
+ ['Collins'],['c_carol','Carol Collins'],['c_archie','Archie Collins'],['c_wjthornton','The Mayor (W. J. Thornton)'],['c_bertha','Aunt Bertha'],['Frazier'],['muriel','Muriel Frazier'],['f_grover','Grover Frazier'],['f_freeman','Lt. Freeman Woodruff']].forEach(([id,label])=>{
+ if(!label){ const s=document.createElement('span'); s.className='jlab'; s.textContent=id; jump.appendChild(s); return; }
+ if(!byId[id]) return;
+ const b=document.createElement('button'); b.type='button'; b.textContent=label; b.dataset.id=id; b.setAttribute('aria-pressed','false'); b.addEventListener('click',()=>focus(id)); jump.appendChild(b);});
+// Search: every word typed must appear in the person's name, dates, role or records; name matches rank first.
+(()=>{ const q=document.getElementById('xq'), res=document.getElementById('xqres');
+ const norm=t=>String(t||'').normalize('NFD').replace(/[̀-ͯ]/g,'').toLowerCase();
+ const IDX=data.map(o=>{const d=o.data; const name=norm(nm(o.id));
+  const alt=norm(o.rels.spouses.filter(x=>byId[x]).map(x=>byId[x].data["last name"]).join(' ')); // married surnames
+  return {id:o.id,name,alt,toks:(name+' '+alt).split(/[^a-z0-9]+/).filter(Boolean),rest:norm([d.dates,d.status,(d.rec||[]).join(' ')].join(' '))};});
+ // close spellings: one letter off for words of 4+ letters, two off for 7+
+ const near=(a,b)=>{const k=a.length>=7?2:a.length>=4?1:0; if(!k||Math.abs(a.length-b.length)>k) return false;
+  let prev=[...Array(b.length+1).keys()]; for(let i=1;i<=a.length;i++){const cur=[i]; let lo=i;
+   for(let j=1;j<=b.length;j++){cur[j]=Math.min(prev[j]+1,cur[j-1]+1,prev[j-1]+(a[i-1]===b[j-1]?0:1)); lo=Math.min(lo,cur[j]);}
+   if(lo>k) return false; prev=cur;} return prev[b.length]<=k;};
+ let hits=[], sel=-1;
+ const close=()=>{res.hidden=true; q.setAttribute('aria-expanded','false'); q.removeAttribute('aria-activedescendant'); sel=-1;};
+ const mark=i=>{sel=i; [...res.children].forEach((li,k)=>li.setAttribute('aria-selected',String(k===i)));
+  if(i>=0){q.setAttribute('aria-activedescendant','xq'+i); res.children[i].scrollIntoView({block:'nearest'});} else q.removeAttribute('aria-activedescendant');};
+ const pick=id=>{ close(); q.value=''; focus(id,{reveal:true}); };
+ function run(){ const words=norm(q.value).split(/[\s,]+/).filter(Boolean); if(!words.length){close(); return;}
+  hits=IDX.map(x=>{ let sc=0; for(const w of words){ if(x.name.includes(w)) sc+=x.toks.some(p=>p.startsWith(w))?3:2; else if(x.alt.includes(w)) sc+=1.5; else if(x.rest.includes(w)) sc+=1; else if(x.name.split(/[^a-z0-9]+/).some(t=>near(w,t))) sc+=1.4; else if(x.alt.split(' ').some(t=>near(w,t))) sc+=1; else return null; } return {id:x.id,sc}; })
+   .filter(Boolean).sort((a,b)=>b.sc-a.sc||nm(a.id).localeCompare(nm(b.id))).slice(0,15);
+  res.innerHTML=hits.length?hits.map((h,i)=>{const d=byId[h.id].data; const sub=[d.dates,REL[h.id]||d.status].filter(Boolean).join(' · ');
+   return `<li id="xq${i}" role="option" aria-selected="false" data-id="${esc(h.id)}"><b>${esc(nm(h.id))}</b>${sub?`<span>${esc(sub)}</span>`:''}</li>`;}).join('')
+   :'<li class="none" role="option" aria-disabled="true">No one on the tree matches that yet.</li>';
+  res.hidden=false; q.setAttribute('aria-expanded','true'); mark(hits.length?0:-1); }
+ q.addEventListener('input',run); q.addEventListener('focus',()=>{ if(q.value.trim()) run(); });
+ q.addEventListener('keydown',e=>{ if(res.hidden&&e.key!=='Escape') { if(e.key==='ArrowDown') run(); else return; }
+  if(e.key==='ArrowDown'){e.preventDefault(); if(hits.length) mark((sel+1)%hits.length);}
+  else if(e.key==='ArrowUp'){e.preventDefault(); if(hits.length) mark((sel-1+hits.length)%hits.length);}
+  else if(e.key==='Enter'){e.preventDefault(); if(sel>=0&&hits[sel]) pick(hits[sel].id);}
+  else if(e.key==='Escape'){ if(!res.hidden){e.preventDefault(); e.stopPropagation(); close();} else q.value=''; } });
+ res.addEventListener('mousedown',e=>e.preventDefault());
+ res.addEventListener('click',e=>{const li=e.target.closest('li[data-id]'); if(li) pick(li.dataset.id);});
+ q.addEventListener('blur',()=>setTimeout(close,120));
+})();
+document.querySelectorAll('.linebtn').forEach(b=>b.addEventListener('click',()=>{ focus(b.dataset.go); document.getElementById('explore').scrollIntoView({behavior:matchMedia('(prefers-reduced-motion:reduce)').matches?'auto':'smooth'}); }));
+// Cards as keyboard buttons: Tab reaches each person, Enter or Space centres the tree on them.
+function focusCard(id){ const c=document.querySelector(`#FamilyChart .card[data-id="${CSS.escape(id)}"]`); if(c) c.focus({preventScroll:true}); }
+function wireCards(){ document.querySelectorAll('#FamilyChart .card').forEach(c=>{ if(c.dataset.kb) { c.setAttribute('aria-label',label(c)); return; }
+ c.dataset.kb='1'; c.tabIndex=0; c.setAttribute('role','button'); c.setAttribute('aria-label',label(c));
+ c.addEventListener('keydown',e=>{ if(e.key==='Enter'||e.key===' '){ e.preventDefault(); const id=c.dataset.id; c.click(); [60,400,1000].forEach(ms=>setTimeout(()=>{ if(!document.activeElement||!document.activeElement.closest('#FamilyChart')) focusCard(id); },ms)); } }); }); }
+const label=c=>{ const id=c.dataset.id; const o=byId[id]; return o?nm(id)+(o.data.dates?', '+o.data.dates:'')+(REL[id]?', '+REL[id]:''):c.textContent.replace(/\s+/g,' ').trim(); };
+let refitSoon=()=>{};
+try{
+ if(!window.f3||!window.d3) throw new Error('libraries not loaded');
+ const small=matchMedia('(max-width:600px)').matches;
+ chart=f3.createChart('#FamilyChart',data).setTransitionTime(900).setCardXSpacing(260).setCardYSpacing(150).setShowSiblingsOfMain(true).setAncestryDepth(small?1:3).setProgenyDepth(small?1:2).setSingleParentEmptyCard(false);
+ const card=chart.setCardHtml().setCardDisplay([["first name","last name"],["dates"],["status"]]).setMiniTree(true).setOnHoverPathToMain();
+ card.setOnCardClick((e,d)=>{ show(d.data.id,{reveal:true}); card.onCardClickDefault(e,d); if(window.__refit) window.__refit(); });
+ chart.updateMainId(ROOT); chart.updateTree({initial:true}); show(ROOT,{noHash:true});
+ let wt=0; new MutationObserver(()=>{ clearTimeout(wt); wt=setTimeout(wireCards,60); }).observe(document.querySelector('#FamilyChart'),{childList:true,subtree:true});
+ wireCards();
+ refitSoon=()=>setTimeout(()=>chart.updateTree({tree_position:'fit'}),360);
+ // Lock the frame: the tree re-fits itself on every click. Zoom only by pinch / Ctrl+scroll; drag only while zoomed in.
+ const canvas=document.querySelector('#FamilyChart #f3Canvas'); const zoom=canvas&&canvas.__zoomObj;
+ if(zoom){
+  let fit=d3.zoomTransform(canvas);
+  const zoomedIn=()=>d3.zoomTransform(canvas).k>fit.k*1.03;
+  const setTouch=()=>{canvas.style.touchAction=zoomedIn()?'none':'pan-y';};
+  const MINK=small?0.78:0.52; let prog=false;
+  const closeIn=()=>{ if(!(fit.k<MINK)) return; const m=document.querySelector('#FamilyChart .card-main'); const cc=m&&m.closest('.card_cont'); if(!cc) return;
+   const g=(cc.style.transform.match(/translate\(([-\d.]+)px,\s*([-\d.]+)px\)/)||[]); const x=+g[1]||0, y=+g[2]||0; const r=canvas.getBoundingClientRect();
+   prog=true; d3.select(canvas).transition().duration(400).call(zoom.transform,d3.zoomIdentity.translate(r.width/2-x*MINK,r.height/2-y*MINK).scale(MINK)); };
+  const refit=()=>setTimeout(()=>{fit=d3.zoomTransform(canvas); setTouch(); closeIn();},1200);
+  let user=false;
+  zoom.filter(e=>{ const ok=(()=>{
+   if(e.type==='dblclick') return false;
+   if(e.type==='wheel') return e.ctrlKey;
+   if(e.type==='touchstart'||e.type==='touchmove') return (e.touches&&e.touches.length>=2)||zoomedIn();
+   if(e.type==='mousedown') return zoomedIn()&&!e.button;
+   return true; })(); if(ok) user=true; return ok; });
+  zoom.scaleExtent([0.05,3]);
+  zoom.on('end.lock',(e)=>{ if(prog){ prog=false; setTouch(); return; } if(!user){ fit=d3.zoomTransform(canvas); setTouch(); return; } user=false; if(d3.zoomTransform(canvas).k<=fit.k*1.03){ d3.select(canvas).transition().duration(250).call(zoom.transform,fit); } setTouch(); });
+  const _up=chart.updateTree.bind(chart); chart.updateTree=(o)=>{const r=_up(o); refit(); return r;};
+  refit(); window.__refit=refit;
+  addEventListener('resize',()=>{ chart.updateTree({tree_position:'fit'}); });
+ }
+}catch(err){ document.getElementById('FamilyChart').innerHTML='<p style="padding:20px">The interactive tree could not load here ('+esc(err.message)+').</p>'; show(ROOT,{noHash:true}); }
+}
+</script>
+</body>
+</html>
