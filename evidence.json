@@ -229,6 +229,18 @@
    "image": "evidence/wilkes-ga-tax-1787-p53-shadrach-bridges-capt-gilbert-dist-end-crop.jpg",
    "transcript": null,
    "confidence": "Weak"
+  },
+  {
+   "claim": "The Wake Regiment's February 1776 expedition 'against the Insurgents', in whose account Thomas's lost-rifle claim stands, was Col. John Hinton's Moore's Creek campaign: about a month in the field, ending with the Battle of Moore's Creek Bridge on 27 February 1776. No record places Thomas at the bridge itself, and that he is our Thomas is Likely, not proven.",
+   "title": "\"Hinton, John\", Dictionary of North Carolina Biography (NCpedia)",
+   "date": "1776",
+   "repository": "NCpedia (State Library of North Carolina)",
+   "citation": "Mary H. D. Kerr, \"Hinton, John\" (1988), NCpedia; with NC Revolutionary Army Accounts vol. '1-6' pp. 289-294 (account no. 152)",
+   "url": "https://www.ncpedia.org/biography/hinton-john",
+   "access": "open",
+   "image": "evidence/raa-vol1-6-p293-294-bridgers-thomas-rifle-lost-escaping-tories-coljohnhinton.jpg",
+   "transcript": "After a campaign of about a month's duration, the Battle of Moore's Creek Bridge was fought on 27 Feb. 1776.",
+   "confidence": "Likely"
   }
  ],
  "susannah": [
@@ -412,6 +424,54 @@
    "access": "login",
    "image": null,
    "transcript": null,
+   "confidence": "Weak"
+  },
+  {
+   "claim": "The state's printed roster of its Continental soldiers lists Benjamin Bridges, private, in Captain Turner's company of the 3rd North Carolina Regiment, enlisted 20 April 1776 for two and a half years and discharged in October 1778. Name, company and regiment match his pension declaration; the length of service does not (he swore to three and a half years).",
+   "title": "Roster of the North Carolina troops in the Continental Army, 3d Regiment",
+   "date": "1776-1778",
+   "repository": "The State Records of North Carolina, vol. 16 (1899)",
+   "citation": "Walter Clark, ed., The State Records of North Carolina, vol. 16, p. 1011 (archive.org state-records-north-carolina_1782-1783_16, leaf n1022); DocSouth CSR creator csr11892",
+   "url": "https://docsouth.unc.edu/csr/index.php/creators/csr11892",
+   "access": "open",
+   "image": "evidence/state-records-nc-v16-p1011-3rd-regt-bridges-benjn-turners.jpg",
+   "transcript": "Bridges, Benjn., pt. | Turner's. | 20 Apl., 76. | 2½ yrs. | Dischd. Octo., 1778.",
+   "confidence": "Proven"
+  },
+  {
+   "claim": "His sworn detail checks out: the same roster records Captain Jacob Turner of the 3rd Regiment 'Killed 4th Octo., 1777', and the State Records date the battle of Germantown to 4 October 1777 (Brandywine to 11 September 1777). Benjamin said in 1818 that his captain was killed at Germantown.",
+   "title": "Roster of the North Carolina troops in the Continental Army, 3rd Regiment (Turner, Jacob, Capt.); memorandum on the NC Continental regiments",
+   "date": "1777",
+   "repository": "The State Records of North Carolina, vols. 15-16",
+   "citation": "State Records of NC vol. 16 p. 1169 (archive.org leaf n1180); vol. 15 p. 765 (DocSouth csr15-0721)",
+   "url": "https://docsouth.unc.edu/csr/index.php/document/csr15-0721",
+   "access": "open",
+   "image": "evidence/state-records-nc-v16-p1169-3rd-regt-turner-jacob-capt-killed-4oct1777.jpg",
+   "transcript": "Turner, Jacob, Capt | | 16 Apl., '76 | | Killed 4th Octo., 1777.",
+   "confidence": "Proven"
+  },
+  {
+   "claim": "The 1835 federal pension roll lists Benjamin Bridges, private, North Carolina line, placed on the roll 30 June 1818 from 25 May 1818 (the same dates as his pension card), under Callaway County, Kentucky: 'Died December 17, 1824.' This gives the death date his own file lacks. The roll's age, 80, does not fit his sworn 66 in 1820.",
+   "title": "The Pension Roll of 1835, Kentucky: Statement of Callaway county (act of 18 March 1818)",
+   "date": "1835",
+   "repository": "Report from the Secretary of War, Senate Doc. 514, 23rd Cong., 1st sess. (reprinted 1959 as Kentucky Pension Roll of 1835)",
+   "citation": "Kentucky Pension Roll of 1835, p. 25 [514], archive.org kentuckypensionr00unit, leaf n34",
+   "url": "https://archive.org/details/kentuckypensionr00unit/page/n34/mode/1up",
+   "access": "open",
+   "image": "evidence/kentucky-pension-roll-1835-callaway-co-benjamin-bridges-died-17dec1824.jpg",
+   "transcript": "Benjamin Bridges | Private | 96 00 | 661 86 | N. Carolina line | June 30, 1818 | May 25, 1818 | 80 | Died December 17, 1824.",
+   "confidence": "Proven"
+  },
+  {
+   "claim": "In 1926 an inquirer from Georgia asked the Pension Bureau for the record of 'Benjamin Bridges of N.C. & Ga.', so someone then connected this soldier with Georgia, where a Benjamin Bridges held land in Wilkes County in 1785. It is an outsider's belief, not a record, and it does not name his family.",
+   "title": "Pension file S35199, letter of 5 May 1926 to the Commissioner of Pensions",
+   "date": "1926",
+   "repository": "NARA",
+   "citation": "NAID 54045972 (M804 roll 333), imgs 11-12",
+   "url": "https://catalog.archives.gov/id/54045972",
+   "access": "open",
+   "image": "evidence/s35199-1926-inquiry-benjamin-bridges-of-nc-and-ga-naid54045972-img11.jpg",
+   "transcript": "also Benjamin Bridges of N.C. & Ga.",
    "confidence": "Weak"
   }
  ],
@@ -1600,6 +1660,16 @@
    "access": "tree-only",
    "image": null,
    "transcript": null,
+   "confidence": "Weak"
+  },
+  {
+   "claim": "Muster roll of Capt. William Edmonston's company of Mounted Volunteer Rangers, enrolled at Macomb, McDonough Co., 20 Jun 1831, discharged at Fort Butler 4 Jul 1831: private no. 4 'thomas Bridges', no. 5 'James Vance'. Which James Vance is not shown: James Sr. was about 67 and his son James Jr. about 24 (married 25 Aug 1831). Weak for James Sr.",
+   "title": "Whitney, The Black Hawk War 1831–1832, vol. I (1970), pp.110–111, Capt. William Edmonston's company",
+   "date": "20 Jun–4 Jul 1831",
+   "repository": "Internet Archive",
+   "citation": "Collections of the Illinois State Historical Library vol. 35 (1970), archive.org blackhawkwar183135whit, leaves 144–145; image sources/veterans/whitney1970-v35-p110-edmonston-company-1831.jpg",
+   "url": "https://archive.org/details/blackhawkwar183135whit",
+   "access": "free",
    "confidence": "Weak"
   }
  ],
@@ -8135,6 +8205,54 @@
    "image": null,
    "transcript": "A. V. Collins, principal of Nebo high school",
    "confidence": "Likely"
+  },
+  {
+   "claim": "WWII draft registration, 16 Oct 1940: Vern Archie Collins, born 26 May 1905 in Pike Co., living at Hillview, Greene Co.; employer Hillview School Dist No. 94; person who will always know his address: his wife, Mrs. Leota Louise Collins, Hillview; about 5 ft 8 in, 192 lb, blue eyes, gray hair, light complexion; signed 'V. A. Collins'.",
+   "title": "WWII draft registration card, Vern Archie Collins (serial 513, order 2080)",
+   "date": "1940-10-16",
+   "repository": "National Archives at St. Louis (NARA Catalog)",
+   "citation": "RG 147, Draft Registration Cards for Illinois, file unit 'Collins, Thomas J. - Columbus, Edward', NAID 695437677, images 124-125; Greene County Selective Service Board, Carrollton",
+   "url": "https://catalog.archives.gov/id/695437677",
+   "access": "open",
+   "image": "evidence/c10-1940-10-16-wwii-draft-card-vern-archie-collins-front.jpg",
+   "transcript": "Hillview School Dist No. 94",
+   "confidence": "Proven"
+  },
+  {
+   "claim": "1940 census, Hillview village, Patterson twp, Greene Co.: Archie Collins, head, 34, owns home worth $600, five or more years of college, same place in 1935, teacher in a public school, 36 weeks worked in 1939, wages $1,500; wife Leota, 25, four years of high school, housework; daughter Carole, 1.",
+   "title": "1940 U.S. census, Greene Co. IL, ED 31-10, sheet 1B, lines 78-80",
+   "date": "1940-04-11",
+   "repository": "National Archives (NARA Catalog)",
+   "citation": "T627 roll 808, image 195; NAID 131892581, image 2; household 21; Archie the informant",
+   "url": "https://catalog.archives.gov/id/131892581",
+   "access": "open",
+   "image": "evidence/c10-1940-census-greene-hillview-ed31-10-collins-archie-leota-carole.jpg",
+   "transcript": "Collins, Archie ... Head ... 34 ... C-5 ... Teacher ... Public School",
+   "confidence": "Proven"
+  },
+  {
+   "claim": "Sports column: Hillview high, a school of 76 pupils with the first three years of high school, had 53 trophies; about half had come since Archie Collins became athletic chief. Collins denied a rumour that White Hall would put him on its payroll while he kept teaching at Hillview; he had furnished three of White Hall's basketball players that year and the hurdler Troy Meyer.",
+   "title": "Jacksonville Daily Journal, 12 Feb 1937, p.10 ('Fan Breezes', Ernest Savage)",
+   "date": "1937-02-12",
+   "repository": "Internet Archive",
+   "citation": "jacksonville-daily-journal-1937-02-12, leaf n9",
+   "url": "https://archive.org/details/jacksonville-daily-journal-1937-02-12",
+   "access": "open",
+   "image": "evidence/c10-jdj-1937-02-12-p10-fan-breezes-hillview-trophies-archie-collins.jpg",
+   "transcript": "about half of them have been gathered since Archie Collins became athletic chief there",
+   "confidence": "Proven"
+  },
+  {
+   "claim": "Regional tournament preview: 'Coach Collins at Nebo has a fine team' that lost by two points to Griggsville in the Winchester tourney; Nebo to play Barry in the Pittsfield regional. No first name given; identity Likely (Archie was Nebo's principal a month later).",
+   "title": "Jacksonville Daily Journal, 25 Feb 1949, p.13",
+   "date": "1949-02-25",
+   "repository": "Internet Archive",
+   "citation": "jacksonville-daily-journal-1949-02-25, leaf n12 (John Campbell, 'Pittsfield Regional Tournament Will Start Monday, February 28')",
+   "url": "https://archive.org/details/jacksonville-daily-journal-1949-02-25",
+   "access": "open",
+   "image": "evidence/c10-jdj-1949-02-25-p13-pittsfield-regional-coach-collins-nebo.jpg",
+   "transcript": "Coach Collins at Nebo has a fine team",
+   "confidence": "Likely"
   }
  ],
  "c_leota": [
@@ -8197,6 +8315,29 @@
    "image": null,
    "transcript": "Leota Louise",
    "confidence": "Likely"
+  },
+  {
+   "claim": "Named on her husband's 1940 draft card as 'Mrs. Leota Louise Collins', his wife, of Hillview, Greene Co.",
+   "title": "WWII draft registration card, Vern Archie Collins (serial 513, order 2080)",
+   "date": "1940-10-16",
+   "repository": "National Archives at St. Louis (NARA Catalog)",
+   "citation": "RG 147, Draft Registration Cards for Illinois, NAID 695437677, image 124",
+   "url": "https://catalog.archives.gov/id/695437677",
+   "access": "open",
+   "image": "evidence/c10-1940-10-16-wwii-draft-card-vern-archie-collins-front.jpg",
+   "transcript": "Mrs. Leota Louise Collins",
+   "confidence": "Proven"
+  },
+  {
+   "claim": "1940 census, Hillview village, Greene Co.: Leota Collins, wife, 25, four years of high school, keeping house, same place in 1935, with husband Archie (teacher) and daughter Carole, 1.",
+   "title": "1940 U.S. census, Greene Co. IL, ED 31-10, sheet 1B, lines 78-80",
+   "date": "1940-04-11",
+   "repository": "National Archives (NARA Catalog)",
+   "citation": "T627 roll 808, image 195; NAID 131892581, image 2",
+   "url": "https://catalog.archives.gov/id/131892581",
+   "access": "open",
+   "image": "evidence/c10-1940-census-greene-hillview-ed31-10-collins-archie-leota-carole.jpg",
+   "confidence": "Proven"
   }
  ],
  "c_sherman": [
@@ -8497,6 +8638,16 @@
    "image": null,
    "transcript": null,
    "confidence": "Proven"
+  },
+  {
+   "claim": "Bernard LaVon Ator, born 14 Apr 1930 at Pleasant Hill to Floyd and Bertha Collins Ator, died at home in Pearl 20 Sep 2023, aged 93. He was drafted into the U.S. Army and served in Korea from 1951 to 1953; worked in Pittsfield for REA, Wipco and Soyland and retired as a shift supervisor at the Pearl power plant; lifelong member of Pearl Church of Christ. Memorials to Pleasant Hill American Legion Post 1048.",
+   "title": "Obituary of Bernard LaVon Ator, Niebur Funeral Homes (military service)",
+   "date": "2023-09-21",
+   "repository": "Niebur Funeral Homes",
+   "citation": "nieburfh.com obituary, Bernard Ator; screenshot sources/veterans/obit-2023-bernard-ator-niebur.png",
+   "url": "https://www.nieburfh.com/obituary/Bernard-Ator",
+   "access": "free",
+   "confidence": "Proven"
   }
  ],
  "c_johncollins": [
@@ -8570,6 +8721,26 @@
    "access": "free",
    "image": null,
    "transcript": "William Campbell, Amy A., John W., Joseph S. and Sherman A. Collins",
+   "confidence": "Likely"
+  },
+  {
+   "claim": "Illinois muster and descriptive roll: John Collins, private, Co. K, 16th Illinois Infantry; residence Pittsfield, Pike Co.; age 37; joined 1 Feb 1864 at Pittsfield (Capt. Stewart), three years; mustered in at Quincy 19 Feb 1864; mustered out at Louisville, Ky., 8 Jul 1865. An age of 37 fits our John (b. 17 Mar 1827; 1826 in the 1906 Couch sketch). The only other John Collins of Pike Co. in the database is 20 and born in New York (68th and 27th Ill.). Identity Likely.",
+   "title": "Illinois Civil War Muster and Descriptive Rolls, John Collins, Co. K, 16th Illinois Infantry",
+   "date": "1 Feb 1864",
+   "repository": "Illinois State Archives",
+   "citation": "Illinois Civil War Muster and Descriptive Rolls database, detail record key 49972; screenshot sources/veterans/isa-civil-muster-16th-ill-co-k-john-collins.png",
+   "url": "https://apps.ilsos.gov/isaveterans/civilMusterSearch.do?key=49972",
+   "access": "free",
+   "confidence": "Likely"
+  },
+  {
+   "claim": "Federal pension index card: John Collins, Co. K, 16th Illinois Infantry; invalid application 474,046 filed 2 Mar 1883, certificate 583,665; widow's application 864,954, certificate 710,311. The numerical index card for certificate 710,311 confirms 'Collins, John, Pvt. K 16 Ill. Inf.'. A widow's claim fits John's death in 1907 leaving his second wife Ruth E.; the widow's name is not on the cards. Identity Likely.",
+   "title": "Organization Index to Pension Files (T289), Illinois, 16th Ill. Inf., Co. K, John Collins",
+   "date": "1883-1907",
+   "repository": "National Archives (NARA)",
+   "citation": "NARA T289 (series 2588825), 16th Ill. Inf. file unit NAID 411418290, frame 44; Numerical Index to Pension Files, 'Pension File Number 710311', NAID 688692624; images sources/veterans/nara-t289-16th-ill-co-k-john-collins-pension-card.png and nara-a1158-wc710311-john-collins-16th-ill.jpg",
+   "url": "https://catalog.archives.gov/id/411418290",
+   "access": "free",
    "confidence": "Likely"
   }
  ],
@@ -11478,6 +11649,16 @@
    "access": "free",
    "image": null,
    "transcript": null,
+   "confidence": "Proven"
+  },
+  {
+   "claim": "Thomas George Frazier, born 14 Aug 1918 at Ursa, son of Grover Lee and Jenny Daugherty Frazier; died at Quincy 21 Jun 2007, aged 88. Married 4 Jun 1938 at Palmyra, Mo. Driver for Ursa Elevator 1938–41; Caterpillar Tractor, Peoria, 1942–44; served in the U.S. Navy 1944–46; Moorman Mfg. Co. 1946–84, retiring as district sales manager. Member of Bear Creek American Legion Post 823, which gave military services at his burial in New Providence Cemetery, Ursa. Survived by brother Melvin and sisters Muriel Robertson and Enid Humphrey; brother Kenneth predeceased him.",
+   "title": "Obituary of Thomas G. Frazier, Hansen-Spear Funeral Home",
+   "date": "2007",
+   "repository": "Hansen-Spear Funeral Home, Quincy IL",
+   "citation": "hansenspear.com obituary obId 27615316; screenshot sources/veterans/obit-2007-thomas-g-frazier-hansenspear.png",
+   "url": "https://www.hansenspear.com/obituaries/Thomas-G-Frazier?obId=27615316",
+   "access": "free",
    "confidence": "Proven"
   }
  ],
