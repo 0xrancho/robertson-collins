@@ -8079,6 +8079,28 @@
    "image": null,
    "transcript": null,
    "confidence": "Likely"
+  },
+  {
+   "claim": "Ancestry's index of the Navy muster rolls lists \"Gailard F Robertson\" at USS Frontier (AD-25), a destroyer tender, on two rolls: one from about 1955-56, indexed \"Ad25 Frontier\", and one from 1957, indexed \"Ad 25 Frontier\". Frontier was a Pacific Fleet tender based at Long Beach. She deployed to Yokosuka from June 1955, and from 8 Oct 1956 to 25 Mar 1957 she was flagship of Commander Destroyer Flotilla Western Pacific. This is an index entry. The roll images and his rating have not been read.",
+   "title": "U.S., Navy Muster Rolls, 1949-1971 (Ancestry index), Gailard F Robertson, USS Frontier (AD-25)",
+   "date": "c. 1955-57",
+   "repository": "Ancestry (index of NARA RG 24 muster rolls)",
+   "citation": "Ancestry collection 61718, record 64991653 (image usnmr_1012-00653, place 'Ad25 Frontier', indexed year 1955-56) and record 113164314 (image 41600_316199-01120, place 'Ad 25 Frontier', indexed year 1957). The place shows on the public signed-out results page when the search keyword matches it (keyword 'Frontier' or 'AD'). Searched 25 Dec 2026. Ship history: DANFS, 'Frontier (AD-25)', Naval History and Heritage Command.",
+   "url": "https://www.ancestry.com/search/collections/61718/?name=Gailard_Robertson&name_x=1_1&keyword=Frontier&keyword_x=1",
+   "access": "login",
+   "transcript": "Gailard F Robertson | Military Muster Place: Ad25 Frontier (rec. 64991653) | Ad 25 Frontier (rec. 113164314)",
+   "confidence": "Likely"
+  },
+  {
+   "claim": "The same index lists \"Gailard F Robertson\" at \"Administrative Command, Naval Training Center Great Lakes\" on four rolls, with four more Great Lakes entries that have no place field. These fall in two periods: about 1953-54, which fits recruit training after the class of 1953, and about 1955-56, which could be a service school or a transfer through Great Lakes. The roll images have not been read.",
+   "title": "U.S., Navy Muster Rolls, 1949-1971 (Ancestry index), Gailard F Robertson, Naval Training Center Great Lakes",
+   "date": "c. 1953-56",
+   "repository": "Ancestry (index of NARA RG 24 muster rolls)",
+   "citation": "Ancestry collection 61718. Place 'Administrative Command, Naval Training Center Great Lakes' shown for records 71112315 (image usnmr_0810-00984, indexed year 1953-54), 59125530 (usnmr_1150-01271), 59153908 (usnmr_1150-01682) and 59473034 (usnmr_1151-00186) (indexed year 1955-56). Records 71131352, 59094095, 59122799 and 59142624 match the keyword but have no place field. Shown on the public results page for keyword 'Great Lakes'. Searched 25 Dec 2026.",
+   "url": "https://www.ancestry.com/search/collections/61718/?name=Gailard_Robertson&name_x=1_1&keyword=Great+Lakes&keyword_x=1",
+   "access": "login",
+   "transcript": "Gailard F Robertson | Military Muster Place: Administrative Command, Naval Training Center Great Lakes",
+   "confidence": "Likely"
   }
  ],
  "c_carol": [
