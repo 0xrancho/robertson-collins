@@ -112,18 +112,40 @@ button{font:inherit}
  <div class="xqbox"><input id="xq" type="search" placeholder="Type a name, a town or a year" autocomplete="off" spellcheck="false" role="combobox" aria-autocomplete="list" aria-expanded="false" aria-controls="xqres">
  <ul id="xqres" role="listbox" aria-label="Matching people" hidden></ul></div>
 </div>
-<nav class="xjump" id="xjump" aria-label="Jump to a person"></nav>
+<nav class="xjump" id="xjump" aria-label="Start with a person">
+ <div class="xtabs" id="xtabs"><span class="jlab" id="xtabslab">Start with</span></div>
+ <div class="xdrawer" id="xdrawer" hidden></div>
+</nav>
 <div class="xwrap">
-  <div id="FamilyChart" class="f3 xchart"></div>
+  <div class="xplat">
+   <div class="xplat-head">
+    <p class="xsheet" id="xsheet"></p>
+    <div class="xtools" role="group" aria-label="Tree view">
+     <button class="xtool xhome" id="xhome" type="button" hidden>Back to Freeman</button>
+     <button class="xtool" id="xzout" type="button" aria-label="Zoom out" title="Zoom out">−</button>
+     <button class="xtool" id="xzin" type="button" aria-label="Zoom in" title="Zoom in">+</button>
+     <button class="xtool" id="xzfit" type="button" title="Fit every card on this sheet into the frame">Whole sheet</button>
+    </div>
+   </div>
+   <div id="FamilyChart" class="f3 xchart"></div>
+   <ul class="xkey" aria-label="How to read a card">
+    <li><i class="k km"></i>blue rule: a man</li>
+    <li><i class="k kf"></i>red rule: a woman</li>
+    <li><b class="kn">12</b>records on file</li>
+    <li><b class="kv">★</b><span>served (<a href="veterans.html">veterans index</a>)</span></li>
+    <li><b class="kr">A</b>Revolutionary route</li>
+    <li><i class="k kp"></i>gilt line: the way back to the person in focus</li>
+   </ul>
+  </div>
   <aside class="xinfo" id="xinfo" aria-live="polite"></aside>
 </div>
-<p class="caption"><span class="hov">Hover a card to light the line back to the person in focus. Ctrl + scroll to zoom; once zoomed in, drag to look around.</span><span class="tch">Tap a person to centre the tree on them. Pinch to zoom; once zoomed in, drag to look around.</span></p>
+<p class="caption"><span class="hov">Hover a card to light the line back to the person in focus. Use − and +, or Ctrl + scroll, to zoom; once zoomed in, drag to look around.</span><span class="tch">Tap a person to centre the tree on them. Pinch, or use − and +, to zoom; once zoomed in, drag to look around.</span></p>
 </section>
 </main>
 <style>
 .caption .tch{display:none}
 @media (hover:none){.caption .hov{display:none}.caption .tch{display:inline}}
-.xwrap{display:grid;grid-template-columns:minmax(0,1fr) 320px;gap:14px}
+.xwrap{display:grid;grid-template-columns:minmax(0,1fr) 300px;gap:14px}
 .xchart{height:clamp(520px,72vh,820px);background:var(--desk);border:1px solid var(--rule);border-radius:6px;color:var(--ink);overflow:hidden;font-family:"Source Sans 3",system-ui,sans-serif;
  --male-color:var(--male);--female-color:var(--female);--genderless-color:var(--line);--background-color:var(--desk);--text-color:var(--ink)}
 .xinfo{background:var(--card);border:1px solid var(--rule);border-radius:6px;padding:16px 18px;font-size:14.5px;line-height:1.5;max-height:clamp(520px,72vh,820px);overflow:auto}
@@ -173,19 +195,23 @@ button{font:inherit}
 #xqres li b{display:block;font-size:16px}
 #xqres li span{display:block;font-size:13.5px;color:var(--soft)}
 #xqres li.none{cursor:default;color:var(--soft)}
-/* jump row: grouped, above the canvas */
-.xjump{display:flex;flex-wrap:wrap;align-items:center;gap:8px;margin:0 0 12px}
-.xjump>*{flex:none}
-.xjump .jlab{font-size:12.5px;font-weight:700;letter-spacing:.06em;text-transform:uppercase;color:var(--soft);margin-left:6px}
-.xjump .jlab:first-child{margin-left:0}
-.xjump button{font-size:14px;border:1px solid color-mix(in srgb,var(--ink) 25%,transparent);background:var(--card);color:var(--ink);border-radius:999px;padding:8px 14px;min-height:40px;cursor:pointer;white-space:nowrap}
-.xjump button[aria-pressed=true]{background:var(--ink);color:var(--paper);border-color:var(--ink)}
+/* "Start with": one row of index tabs; a tab opens a drawer of its people (look: brand/brand.css) */
+.xjump{margin:0 0 14px}
+.xtabs{display:flex;flex-wrap:wrap;align-items:flex-end;gap:0 6px}
+.xtabs>*{flex:none}
+.xtab{min-height:44px;padding:8px 14px;cursor:pointer;white-space:nowrap}
+.xdrawer[hidden],.xdrawer>[hidden]{display:none}
+.xdrawer ul{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(auto-fill,minmax(230px,1fr));gap:0 22px}
+.xgo{display:block;width:100%;text-align:left;min-height:48px;padding:8px 4px;cursor:pointer;background:none;border:0;color:inherit}
+.xgo b,.xgo span{display:block}
+.xplat{display:flex;flex-direction:column;min-width:0}
 @media(max-width:860px){
  .xwrap{grid-template-columns:minmax(0,1fr)}
  .xinfo{order:-1;max-height:none}
  .xchart{height:62vh;min-height:420px}
- .xjump{flex-wrap:nowrap;overflow-x:auto;padding-bottom:4px;scrollbar-width:thin}
+ .xtabs{flex-wrap:nowrap;overflow-x:auto;scrollbar-width:none}
 }
+@media(min-width:861px){ .xinfo{contain:size;max-height:none} }
 </style>
 <style>
 .evdrawer{position:fixed;top:0;right:0;height:100dvh;width:var(--drawer-w);background:var(--paper);color:var(--ink);box-shadow:-12px 0 40px rgb(0 0 0/.28);
@@ -460,14 +486,18 @@ function show(id,opts={}){const o=byId[id]; if(!o)return; const d=o.data;
  info.innerHTML=`${d.route?`<span class="tag">Route ${esc(d.route)}</span>`:''}<h3>${esc(nm(id))}</h3>`+(rel?`<p class="rel">${esc(rel)}</p>`:'')+
   `<p class="d">${esc(d.dates||'Dates unknown')}</p>`+
   `<div class="btnrow">${ST[id]?`<button class="pbtn" type="button" id="stopen">Story →</button>`:''}<button class="pbtn" type="button" id="evopen">Evidence${EV[id]?` (${EV[id].length})`:''} →</button></div>`+
-  `${d.status?`<p>${esc(d.status)}</p>`:''}`+(ps?`<p><b>Parents:</b> ${esc(ps)}</p>`:'')+
+  `${d.status?`<p>${esc(d.status)}</p>`:''}`+(ps?`<p><b>Parents:</b> ${esc(ps)}</p>`:'')+(VET.has(id)?`<p class="vet"><span aria-hidden="true">★</span> Served. <a href="veterans.html">See the veterans index</a></p>`:'')+
   ((QH[id]||[]).length?`<section class="qh" aria-label="Quick history"><h4>Quick history</h4><ul>${QH[id].map(([t,g,n])=>`<li>${esc(t)}${g?` <a class="chip ${esc(g)}" href="${recUrl(id,n)||''}${n?'':'#evidence'}" title="${n?`See record ${n}, the one behind this line`:'See all the records'}">${esc(g)}</a>`:''}</li>`).join('')}</ul></section>`:'');
  current=id; document.getElementById('evopen').addEventListener('click',()=>openDrawer(id,'ev')); if(ST[id]) document.getElementById('stopen').addEventListener('click',()=>openDrawer(id,'story'));
- jump.querySelectorAll('button').forEach(b=>b.setAttribute('aria-pressed',String(b.dataset.id===id)));
+ jump.querySelectorAll('button[data-id]').forEach(b=>b.setAttribute('aria-pressed',String(b.dataset.id===id)));
+ document.getElementById('xsheet').innerHTML=`<small>${id===ROOT?'The family of':'The family around'}</small><b>${esc(nm(id))}</b> <span id="xcount"></span>`; document.getElementById('xhome').hidden=id===ROOT; sheetCount();
  if(drawer.classList.contains('open')) render(id,mode==='story'&&ST[id]?'story':'ev');
  if(!opts.noHash) setHash();
  if(opts.reveal&&matchMedia('(max-width:860px)').matches&&info.getBoundingClientRect().top<0) info.scrollIntoView({block:'start',behavior:'smooth'});}
-let EV={}, ST={}, AP={}, mode='ev', current=ROOT;
+let EV={}, ST={}, AP={}, VET=new Set(), mode='ev', current=ROOT;
+// The line under the sheet's title: how many cards are on the sheet now, out of everyone in the archive.
+function sheetCount(){ const c=document.getElementById('xcount'); if(!c) return; const n=new Set([...document.querySelectorAll('#FamilyChart .card[data-id]')].map(x=>x.dataset.id).filter(x=>byId[x])).size;
+ c.textContent=n?`${n} on this sheet of ${data.length} in the archive`:''; }
 const drawer=document.getElementById('evdrawer'), scrim=document.getElementById('evscrim'), evbody=document.getElementById('evbody'), page=document.getElementById('page');
 const tabst=document.getElementById('tabst'), tabev=document.getElementById('tabev');
 function head(id,title){const o=byId[id];
@@ -529,23 +559,38 @@ function applyHash(){ const h=readHash(); if(!h) return; hashLock=true;
  hashLock=false; }
 addEventListener('popstate',applyHash);
 let loaded=0;
-const afterLoad=()=>{ if(++loaded<4) return; show(current,{noHash:true}); const h=readHash(); if(h) applyHash();
+const afterLoad=()=>{ if(++loaded<5) return; show(current,{noHash:true}); wireCards(); const h=readHash(); if(h) applyHash();
  const n=Object.values(EV).reduce((a,l)=>a+l.length,0); if(n) document.getElementById('nrec').textContent=n+' records · '; };
 fetch('evidence.json').then(r=>r.ok?r.json():{}).then(j=>{EV=j||{};}).catch(()=>{}).finally(afterLoad);
 fetch('appears.json').then(r=>r.ok?r.json():{}).then(j=>{AP=j||{}; if(document.getElementById('evdrawer').classList.contains('open')) head(current,document.getElementById('evtitle').textContent);}).catch(()=>{});
 fetch('qh.json').then(r=>r.ok?r.json():{}).then(j=>{QH=j||{};}).catch(()=>{}).finally(afterLoad);
 fetch('story-notes.json').then(r=>r.ok?r.json():{}).then(j=>{NOTES=j||{};}).catch(()=>{}).finally(afterLoad);
 fetch('stories.json').then(r=>r.ok?r.json():{}).then(j=>{ST=j||{};}).catch(()=>{}).finally(afterLoad);
+// Who served: everyone the Veterans index links to (the index is built from veterans.json; this page only reads the result).
+fetch('veterans.html').then(r=>r.ok?r.text():'').then(h=>{ for(const m of h.matchAll(/href="people\/([^"#]+)\.html/g)){ const id=decodeURIComponent(m[1]); if(byId[id]) VET.add(id); } }).catch(()=>{}).finally(afterLoad);
 const jump=document.getElementById('xjump');
 let chart=null;
 function focus(id,opts={}){ if(!chart)return; chart.updateMainId(id); chart.updateTree({}); show(id,opts); }
-[['People'],['freeman','Freeman'],['ira','Ira'],['lydia','Lydia Hiatt'],['johnb','John B. Robertson'],['jamessr','James Robertson (d. 1799)'],['carrie','Carrie Thomas'],
- ['Civil War'],['georgew','George W.'],['nathanielb','Nathaniel B.'],
- ['Revolutionary routes'],['benjamin','Benjamin (A)'],['samuel','Samuel Vance (B)'],['allen','Allen (C)'],['thomas','Thomas (D)'],['michaelsr','Garoutte (E)'],['jferris','James Ferris (F)'],['colallison','Col. James Allison (G)'],['c_jesseduncan','Jesse Duncan (H)'],['c_benallison','Benjamin Allison (I)'],
- ['Collins'],['c_carol','Carole Collins'],['c_archie','Archie Collins'],['c_wjthornton','The Mayor (W. J. Thornton)'],['c_bertha','Aunt Bertha'],['Frazier'],['muriel','Muriel Frazier'],['f_grover','Grover Frazier'],['f_freeman','Lt. Freeman Woodruff']].forEach(([id,label])=>{
- if(!label){ const s=document.createElement('span'); s.className='jlab'; s.textContent=id; jump.appendChild(s); return; }
- if(!byId[id]) return;
- const b=document.createElement('button'); b.type='button'; b.textContent=label; b.dataset.id=id; b.setAttribute('aria-pressed','false'); b.addEventListener('click',()=>focus(id)); jump.appendChild(b);});
+// "Start with": the people worth starting from, filed under index tabs. A tab opens a drawer of its people; one drawer is open at a time.
+const STARTS=[
+ ['Key people',[['freeman','Freeman'],['ira','Ira'],['lydia','Lydia Hiatt'],['johnb','John B. Robertson'],['jamessr','James Robertson (d. 1799)'],['carrie','Carrie Thomas']]],
+ ['Civil War',[['georgew','George W.'],['nathanielb','Nathaniel B.']]],
+ ['Revolutionary routes',[['benjamin','Benjamin (A)'],['samuel','Samuel Vance (B)'],['allen','Allen (C)'],['thomas','Thomas (D)'],['michaelsr','Garoutte (E)'],['jferris','James Ferris (F)'],['colallison','Col. James Allison (G)'],['c_jesseduncan','Jesse Duncan (H)'],['c_benallison','Benjamin Allison (I)']]],
+ ['Collins',[['c_carol','Carole Collins'],['c_archie','Archie Collins'],['c_wjthornton','The Mayor (W. J. Thornton)'],['c_bertha','Aunt Bertha']]],
+ ['Frazier',[['muriel','Muriel Frazier'],['f_grover','Grover Frazier'],['f_freeman','Lt. Freeman Woodruff']]]];
+const jtabs=document.getElementById('xtabs'), jdraw=document.getElementById('xdrawer'); let openTab=-1;
+function setTab(i){ openTab=i; jtabs.querySelectorAll('.xtab').forEach(b=>b.setAttribute('aria-expanded',String(+b.dataset.tab===i)));
+ [...jdraw.children].forEach(p=>{p.hidden=+p.dataset.tab!==i;}); jdraw.hidden=i<0; }
+STARTS.forEach(([title,list],i)=>{ list=list.filter(([id])=>byId[id]); if(!list.length) return;
+ const b=document.createElement('button'); b.type='button'; b.className='xtab'; b.dataset.tab=i; b.id='xtab'+i; b.setAttribute('aria-expanded','false'); b.setAttribute('aria-controls','xpane'+i);
+ b.innerHTML=`${esc(title)} <span class="n">${list.length}</span>`; b.addEventListener('click',()=>setTab(openTab===i?-1:i)); jtabs.appendChild(b);
+ const p=document.createElement('div'); p.id='xpane'+i; p.dataset.tab=i; p.hidden=true; p.setAttribute('role','group'); p.setAttribute('aria-labelledby','xtab'+i);
+ p.innerHTML='<ul>'+list.map(([id,label])=>{ const d=byId[id].data, full=nm(id).trim(); const sub=[label.includes(full)?'':full,d.dates].filter(Boolean).join(' · ');
+  return `<li><button class="xgo" type="button" data-id="${esc(id)}" aria-pressed="false"><b>${esc(label)}</b><span>${esc(sub)}</span></button></li>`; }).join('')+'</ul>';
+ jdraw.appendChild(p); });
+{ const a=document.createElement('a'); a.className='xall'; a.href='people/'; a.textContent=`All ${data.length} names`; jtabs.appendChild(a); }
+jdraw.addEventListener('click',e=>{ const b=e.target.closest('.xgo'); if(!b) return; focus(b.dataset.id,{reveal:true}); if(matchMedia('(max-width:860px)').matches) setTab(-1); });
+jump.addEventListener('keydown',e=>{ if(e.key==='Escape'&&openTab>=0){ const b=document.getElementById('xtab'+openTab); setTab(-1); if(b) b.focus(); } });
 // Search: every word typed must appear in the person's name, dates, role or records; name matches rank first.
 (()=>{ const q=document.getElementById('xq'), res=document.getElementById('xqres');
  const norm=t=>String(t||'').normalize('NFD').replace(/[̀-ͯ]/g,'').toLowerCase();
@@ -579,22 +624,29 @@ function focus(id,opts={}){ if(!chart)return; chart.updateMainId(id); chart.upda
  res.addEventListener('click',e=>{const li=e.target.closest('li[data-id]'); if(li) pick(li.dataset.id);});
  q.addEventListener('blur',()=>setTimeout(close,120));
 })();
+{ const h=document.getElementById('xhome'); h.textContent='Back to '+byId[ROOT].data['first name'].split(' ')[0]; h.addEventListener('click',()=>focus(ROOT)); }
 document.querySelectorAll('.linebtn').forEach(b=>b.addEventListener('click',()=>{ focus(b.dataset.go); document.getElementById('explore').scrollIntoView({behavior:matchMedia('(prefers-reduced-motion:reduce)').matches?'auto':'smooth'}); }));
 // Cards as keyboard buttons: Tab reaches each person, Enter or Space centres the tree on them.
 function focusCard(id){ const c=document.querySelector(`#FamilyChart .card[data-id="${CSS.escape(id)}"]`); if(c) c.focus({preventScroll:true}); }
-function wireCards(){ document.querySelectorAll('#FamilyChart .card').forEach(c=>{ if(c.dataset.kb) { c.setAttribute('aria-label',label(c)); return; }
+// The account column down each card's right edge: records on file, a star for service, the Revolutionary route letter.
+function dress(c){ const id=c.dataset.id, o=byId[id], inner=c.querySelector('.card-inner'); if(!o||!inner) return;
+ const n=(EV[id]||[]).length, v=VET.has(id), r=o.data.route||'', sig=n+'|'+v+'|'+r; let col=inner.querySelector('.xcol');
+ if(col&&col.dataset.sig===sig) return;
+ if(!col){ col=document.createElement('div'); col.className='xcol'; col.setAttribute('aria-hidden','true'); inner.appendChild(col); }
+ col.dataset.sig=sig; col.innerHTML=`<span class="n">${n||'–'}</span>`+(v?'<span class="v">★</span>':'')+(r?`<span class="r">${esc(r)}</span>`:''); }
+function wireCards(){ sheetCount(); document.querySelectorAll('#FamilyChart .card').forEach(c=>{ dress(c); if(c.dataset.kb) { c.setAttribute('aria-label',label(c)); return; }
  c.dataset.kb='1'; c.tabIndex=0; c.setAttribute('role','button'); c.setAttribute('aria-label',label(c));
  c.addEventListener('keydown',e=>{ if(e.key==='Enter'||e.key===' '){ e.preventDefault(); const id=c.dataset.id; c.click(); [60,400,1000].forEach(ms=>setTimeout(()=>{ if(!document.activeElement||!document.activeElement.closest('#FamilyChart')) focusCard(id); },ms)); } }); }); }
-const label=c=>{ const id=c.dataset.id; const o=byId[id]; return o?nm(id)+(o.data.dates?', '+o.data.dates:'')+(REL[id]?', '+REL[id]:''):c.textContent.replace(/\s+/g,' ').trim(); };
+const label=c=>{ const id=c.dataset.id; const o=byId[id]; return o?nm(id)+(o.data.dates?', '+o.data.dates:'')+(REL[id]?', '+REL[id]:'')+(EV[id]?', '+EV[id].length+' records':'')+(VET.has(id)?', served':''):c.textContent.replace(/\s+/g,' ').trim(); };
 let refitSoon=()=>{};
 try{
  if(!window.f3||!window.d3) throw new Error('libraries not loaded');
  const small=matchMedia('(max-width:600px)').matches;
- chart=f3.createChart('#FamilyChart',data).setTransitionTime(900).setCardXSpacing(260).setCardYSpacing(150).setShowSiblingsOfMain(true).setAncestryDepth(small?1:3).setProgenyDepth(small?1:2).setSingleParentEmptyCard(false);
- const card=chart.setCardHtml().setCardDisplay([["first name","last name"],["dates"],["status"]]).setMiniTree(true).setOnHoverPathToMain();
+ chart=f3.createChart('#FamilyChart',data).setTransitionTime(900).setCardXSpacing(222).setCardYSpacing(208).setShowSiblingsOfMain(true).setAncestryDepth(small?1:3).setProgenyDepth(small?1:2).setSingleParentEmptyCard(false);
+ const card=chart.setCardHtml().setCardDisplay([d=>esc(d.data["first name"]+' '+d.data["last name"]),d=>String(d.data.dates||'').split(' · ').map(x=>`<span class="xd">${esc(x)}</span>`).join(''),d=>esc(d.data.status||'')]).setMiniTree(true).setOnHoverPathToMain();
  card.setOnCardClick((e,d)=>{ show(d.data.id,{reveal:true}); card.onCardClickDefault(e,d); if(window.__refit) window.__refit(); });
  chart.updateMainId(ROOT); chart.updateTree({initial:true}); show(ROOT,{noHash:true});
- let wt=0; new MutationObserver(()=>{ clearTimeout(wt); wt=setTimeout(wireCards,60); }).observe(document.querySelector('#FamilyChart'),{childList:true,subtree:true});
+ let wt=0; new MutationObserver(()=>{ document.querySelectorAll('#FamilyChart .card').forEach(dress); clearTimeout(wt); wt=setTimeout(wireCards,60); }).observe(document.querySelector('#FamilyChart'),{childList:true,subtree:true});
  wireCards();
  refitSoon=()=>setTimeout(()=>chart.updateTree({tree_position:'fit'}),360);
  // Lock the frame: the tree re-fits itself on every click. Zoom only by pinch / Ctrl+scroll; drag only while zoomed in.
@@ -603,10 +655,14 @@ try{
   let fit=d3.zoomTransform(canvas);
   const zoomedIn=()=>d3.zoomTransform(canvas).k>fit.k*1.03;
   const setTouch=()=>{canvas.style.touchAction=zoomedIn()?'none':'pan-y';};
-  const MINK=small?0.78:0.52; let prog=false;
+  const MINK=small?0.78:0.5; let prog=false;
+  // When the whole sheet would be too small to read, come in to MINK: keep the person in focus in view, centre whatever fits, and leave no empty margin.
   const closeIn=()=>{ if(!(fit.k<MINK)) return; const m=document.querySelector('#FamilyChart .card-main'); const cc=m&&m.closest('.card_cont'); if(!cc) return;
-   const g=(cc.style.transform.match(/translate\(([-\d.]+)px,\s*([-\d.]+)px\)/)||[]); const x=+g[1]||0, y=+g[2]||0; const r=canvas.getBoundingClientRect();
-   prog=true; d3.select(canvas).transition().duration(400).call(zoom.transform,d3.zoomIdentity.translate(r.width/2-x*MINK,r.height/2-y*MINK).scale(MINK)); };
+   const at=c=>{ const g=(c.style.transform.match(/translate\(([-\d.]+)px,\s*([-\d.]+)px\)/)||[]); return [+g[1]||0,+g[2]||0]; };
+   const [x,y]=at(cc), all=[...document.querySelectorAll('#FamilyChart .card_cont')].map(at), r=canvas.getBoundingClientRect(), HW=114, HH=100;
+   const place=(lo,hi,c,size)=>{ lo=lo*MINK; hi=hi*MINK; return hi-lo<=size?(size-(hi-lo))/2-lo:Math.max(size-hi,Math.min(-lo,size/2-c*MINK)); };
+   const tx=place(Math.min(...all.map(p=>p[0]))-HW,Math.max(...all.map(p=>p[0]))+HW,x,r.width), ty=place(Math.min(...all.map(p=>p[1]))-HH,Math.max(...all.map(p=>p[1]))+HH,y,r.height);
+   prog=true; d3.select(canvas).transition().duration(400).call(zoom.transform,d3.zoomIdentity.translate(tx,ty).scale(MINK)); };
   const refit=()=>setTimeout(()=>{fit=d3.zoomTransform(canvas); setTouch(); closeIn();},1200);
   let user=false;
   zoom.filter(e=>{ const ok=(()=>{
@@ -619,9 +675,14 @@ try{
   zoom.on('end.lock',(e)=>{ if(prog){ prog=false; setTouch(); return; } if(!user){ fit=d3.zoomTransform(canvas); setTouch(); return; } user=false; if(d3.zoomTransform(canvas).k<=fit.k*1.03){ d3.select(canvas).transition().duration(250).call(zoom.transform,fit); } setTouch(); });
   const _up=chart.updateTree.bind(chart); chart.updateTree=(o)=>{const r=_up(o); refit(); return r;};
   refit(); window.__refit=refit;
+  // The buttons on the sheet's title bar. A zoom by button counts as the reader's own, so the frame does not snap back.
+  const step=f=>{ user=true; d3.select(canvas).transition().duration(220).call(zoom.scaleBy,f); };
+  document.getElementById('xzin').addEventListener('click',()=>step(1.3));
+  document.getElementById('xzout').addEventListener('click',()=>step(1/1.3));
+  document.getElementById('xzfit').addEventListener('click',()=>{ prog=true; d3.select(canvas).transition().duration(300).call(zoom.transform,fit); });
   addEventListener('resize',()=>{ chart.updateTree({tree_position:'fit'}); });
  }
-}catch(err){ document.getElementById('FamilyChart').innerHTML='<p style="padding:20px">The interactive tree could not load here ('+esc(err.message)+').</p>'; show(ROOT,{noHash:true}); }
+}catch(err){ document.querySelector('.xtools').hidden=true; document.getElementById('FamilyChart').innerHTML='<p style="padding:20px">The interactive tree could not load here ('+esc(err.message)+').</p>'; show(ROOT,{noHash:true}); }
 }
 </script>
 </body>
