@@ -1671,6 +1671,50 @@
    "url": "https://archive.org/details/blackhawkwar183135whit",
    "access": "free",
    "confidence": "Weak"
+  },
+  {
+   "claim": "The 1878 county history calls Riggs Pennington, not James Vance, the first justice of the peace living in the county, which contradicts Ira's claim that his grandfather was the first.",
+   "title": "Clarke, History of McDonough County (1878), p. 18",
+   "date": "1878",
+   "repository": "archive.org",
+   "citation": "S. J. Clarke, History of McDonough County, Illinois (1878), p. 18",
+   "url": "https://archive.org/details/historyofmcdonou00clark",
+   "access": "free",
+   "transcript": "\"He was the first Justice of the Peace residing in the county.\" (of Riggs Pennington)",
+   "confidence": "Proven"
+  },
+  {
+   "claim": "James Vance presented the first plat of Macomb in spring 1831; it was rejected and he entered a protest; he signed the plat filed 26 Apr 1831 as a county commissioner. The name Macomb came from the legislature's act of Dec 1830, and the county was named by the act of 25 Jan 1826.",
+   "title": "History of McDonough County (Continental Hist. Co., 1885), Macomb chapter and p. 227; Clarke 1878 p. 29",
+   "date": "1885",
+   "repository": "archive.org / ILGenWeb",
+   "citation": "1885 history, Macomb chapter (ILGenWeb transcription 1885citymacomb1) and ~p. 227; Clarke 1878 p. 29",
+   "url": "https://mcdonough.illinoisgenweb.org/1885citymacomb1.html",
+   "access": "free",
+   "transcript": null,
+   "confidence": "Proven"
+  },
+  {
+   "claim": "Old-settlers list: Martha R. Wilson came to McDonough County 'in 1827 with her father, James Vance'; Clarke puts James Vance at Carter's settlement, Industry twp, in 1826. Ira's 1907 date of 1823 conflicts.",
+   "title": "Clarke, History of McDonough County (1878), p. 65 and old-settlers list (ch. 38)",
+   "date": "1878",
+   "repository": "archive.org / ILGenWeb",
+   "citation": "Clarke 1878 p. 65; old-settlers list, ILGenWeb 1878chap38",
+   "url": "https://mcdonough.illinoisgenweb.org/1878chap38.html",
+   "access": "free",
+   "transcript": "\"in 1827 with her father, James Vance\"",
+   "confidence": "Likely"
+  },
+  {
+   "claim": "James Vance [Jr.] and Helen A. Miller: license 24 Aug, married 25 Aug 1831, the same day James Vance Sr. as JP married Thomas Bridges and Frances Miller.",
+   "title": "McDonough Co. marriage-license list, History of McDonough County (1885) pp. 222-223",
+   "date": "25 Aug 1831",
+   "repository": "archive.org / ILGenWeb",
+   "citation": "1885 history pp. 222-223; McDonough marriage index",
+   "url": "https://mcdonough.illinoisgenweb.org/marriages4b.html",
+   "access": "free",
+   "transcript": null,
+   "confidence": "Proven"
   }
  ],
  "reno": [
@@ -1806,6 +1850,29 @@
    "access": "offline",
    "image": "evidence/092.jpg",
    "transcript": "we lived with my mother the summer of 1853 in Sept of the Same year we moved in a log house I had built before whitch on the South Side of my mothers place.",
+   "confidence": "Proven"
+  },
+  {
+   "claim": "After John's death in 1844, Margaret administered his estate, which was in debt on the land; Ira says she was a great financier and the debts were paid.",
+   "title": "Ira C. Bridges journal, book 1, pp. 16-17",
+   "date": "written 1895 (events 1844-45)",
+   "repository": "Ira's journal (family-held manuscript; photos)",
+   "citation": "Book 1, p. 16 (photo 017) and p. 17 (photo 018)",
+   "url": null,
+   "access": "offline",
+   "image": "evidence/017.jpg",
+   "transcript": "my mother adminersted on fathers Estate and the Estate was Some in debt on the land",
+   "confidence": "Likely"
+  },
+  {
+   "claim": "Ira writes that after his father's death his mother administered the estate, which was in debt on the land, and that he rode 150 miles to Alton to sell a horse to raise money.",
+   "title": "Ira C. Bridges journal, book 1, p. 16",
+   "date": "written 1895 (events c.1844-45)",
+   "repository": "family manuscript",
+   "citation": "Ira C. Bridges journal, book 1, p. 16 (transcription: transcriptions/ira-journal-complete-book1.md)",
+   "url": "",
+   "access": "private",
+   "transcript": "my mother adminersted on fathers Estate and the Estate was Some in debt on the land",
    "confidence": "Proven"
   }
  ],
@@ -2025,6 +2092,18 @@
    "image": null,
    "transcript": null,
    "confidence": "Tradition"
+  },
+  {
+   "claim": "Ira's own account of his ride in the fall of 1844, after his father's death, to meet his father's family in Greene and Macoupin counties: a blind uncle near Carrollton, the Eldred, Carr and Hubbard cousins, and his grandfather Bridges, who gave him a sorrel mare.",
+   "title": "Ira C. Bridges journal, book 1, pp. 13-16",
+   "date": "written 1895 (events fall 1844)",
+   "repository": "Ira's journal (family-held manuscript; photos)",
+   "citation": "Book 1, pp. 13-16 (photos 014-017)",
+   "url": null,
+   "access": "offline",
+   "image": "evidence/015.jpg",
+   "transcript": "the next fall after my father Died I took a trip to the South part of this State (Ill) to visit my fathers people. the distance of one hundred mile. I had never Seen any of them except my unkle fathers Brother.",
+   "confidence": "Likely"
   }
  ],
  "lydia": [
@@ -2099,6 +2178,39 @@
    "image": null,
    "transcript": null,
    "confidence": "Weak"
+  },
+  {
+   "claim": "Ira writes that his wife was energetic, industrious and saving and did her part when they started married life with almost nothing.",
+   "title": "Ira C. Bridges journal, book 1, p. 91",
+   "date": "written 1895",
+   "repository": "family manuscript",
+   "citation": "Ira C. Bridges journal, book 1, p. 91",
+   "url": "",
+   "access": "private",
+   "transcript": "as my wife very Energetick industrious and Saving She did will her part",
+   "confidence": "Proven"
+  },
+  {
+   "claim": "Ira writes that Lydia's mother preferred another suitor, but Lydia preferred Ira and married him against her mother's wishes.",
+   "title": "Ira C. Bridges journal, book 1, p. 90",
+   "date": "written 1895 (events Dec 1852-Feb 1853)",
+   "repository": "family manuscript",
+   "citation": "Ira C. Bridges journal, book 1, p. 90",
+   "url": "",
+   "access": "private",
+   "transcript": "Miss H's Mother prefured him to me but Miss H. prefurd me to the other fellow",
+   "confidence": "Proven"
+  },
+  {
+   "claim": "Ira's diary, 1-4 May 1895: Lydia hires Mrs. Ealam to help clean house, works all day and hurts her back.",
+   "title": "Ira C. Bridges journal, book 1, p. 117 (diary, May 1895)",
+   "date": "2 May 1895",
+   "repository": "family manuscript",
+   "citation": "Ira C. Bridges journal, book 1, p. 117",
+   "url": "",
+   "access": "private",
+   "transcript": "Litcia hired Mrs Ealam to help clean house her jane and Leitcia all worked all day Letcia hert her back in the evening and had to quit",
+   "confidence": "Proven"
   }
  ],
  "george": [
@@ -2767,6 +2879,39 @@
    "image": null,
    "transcript": null,
    "confidence": "Likely"
+  },
+  {
+   "claim": "Muriel's obituary, read in full: born 25 Mar 1914 in Ursa to Grover L. and Jennie Daugherty Frazier; married Freemon Gailard Robertson 29 Jan 1933; Quincy High School 1932; moved to Pittsfield 1935; retired from the Brown Shoe Company in Pittsfield; First Christian Church over 70 years, taught Sunday school and got the newsletter out every week; Rebekah Lodge and Eastern Star over 50 years; loved gardening and working outdoors; died 2 Jul 2015 at Liberty Village, Pittsfield, aged 101; burial West Cemetery.",
+   "title": "Obituary of Muriel E. Robertson, Niebur Funeral Homes",
+   "date": "Jul 2015",
+   "repository": "Niebur Funeral Homes website",
+   "citation": "Muriel E. Robertson obituary, Niebur Funeral Homes, Pittsfield IL, posted 3 Jul 2015",
+   "url": "https://www.nieburfh.com/obituary/Muriel-Robertson",
+   "access": "free; page read 25 Dec 2026",
+   "transcript": "She was retired from the Brown Shoe Company in Pittsfield. Muriel loved her church and was a member of the First Christian Church in Pittsfield for over 70 years where she was very active teaching Sunday school and getting the church newsletter out every week.",
+   "confidence": "Proven"
+  },
+  {
+   "claim": "A church friend wrote on the obituary's tribute wall that Muriel was a real go-getter who did whatever needed doing.",
+   "title": "Tribute wall entry, Muriel E. Robertson obituary, Niebur Funeral Homes",
+   "date": "9 Jul 2015",
+   "repository": "Niebur Funeral Homes website",
+   "citation": "Tribute wall, Muriel E. Robertson obituary, entry of 9 Jul 2015 (writer not named here)",
+   "url": "https://www.nieburfh.com/obituary/Muriel-Robertson#tributewall",
+   "access": "free; page read 25 Dec 2026",
+   "transcript": "She always was a real go-getter and when or if it needed done, she did it!",
+   "confidence": "Proven"
+  },
+  {
+   "claim": "Family memory from a great-grandson who saw it: in her late 80s Muriel threw open the barn doors and dragged a heavy riding mower, stuck or in park, across the yard by hand.",
+   "title": "Family memory (recorded 2026-12-25)",
+   "date": "recorded 25 Dec 2026",
+   "repository": "family memory",
+   "citation": "Eyewitness memory of a great-grandson, recorded 25 Dec 2026",
+   "url": "",
+   "access": "private",
+   "transcript": "",
+   "confidence": "Tradition"
   }
  ],
  "willis": [
@@ -8506,6 +8651,29 @@
    "image": "evidence/c8-1950-census-pleasant-hill-ed75-42-sheet21-sherman-minnie-collins.jpg",
    "transcript": null,
    "confidence": "Proven"
+  },
+  {
+   "claim": "1880 census, Hardin twp, Pike Co.: Sherman, 15, in the household of his father John Collins (53, farmer, b. Ind.), with stepmother Ruth E. (49), brothers Wesley and Joseph, half-sisters Emma and Eunice, and grandmother 'Amie' Collins, 75, 'mother', b. Va.",
+   "title": "1880 U.S. census, Hardin twp, Pike Co. IL, ED 187, sheets 488B-489",
+   "date": "1880",
+   "repository": "FamilySearch",
+   "citation": "T9 roll 242; index ark 1:1:MXKW-41N (household) and 1:1:MXKW-412 (Sherman); images 742-743",
+   "url": "https://www.familysearch.org/ark:/61903/1:1:MXKW-412",
+   "access": "login",
+   "transcript": "Collins, John 53 Farmer, b. Ind. ... Sherman 15 ... Amie 75 mother, b. Va",
+   "confidence": "Proven",
+   "image": "evidence/c1-1880-hardin-pike-amie-collins-mother.jpg"
+  },
+  {
+   "claim": "A 1906 county-history sketch of Alexander Couch names John Collins (b. 17 Mar 1826) with children by his first marriage including 'Sherman A. Collins', and a second wife Ruth E. with children Eunice, Emma O. and Austin. Eunice married into the Couch family; she was Sherman's only surviving sibling in 1950.",
+   "title": "Past and Present of Pike County, Illinois (1906), sketch of Alexander Couch",
+   "date": "1906",
+   "repository": "Internet Archive",
+   "citation": "archive.org pastpresentofpik00mass (OCR read)",
+   "url": "https://archive.org/details/pastpresentofpik00mass",
+   "access": "free",
+   "transcript": "\"William Campbell, Amy A., John W., Joseph S. and Sherman A. Collins\"",
+   "confidence": "Likely"
   }
  ],
  "c_minnie": [
