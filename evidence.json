@@ -2681,6 +2681,65 @@
    "image": null,
    "transcript": "\"Herald-Whig spells his name Freeman Gailord Robertson\" (search summary)",
    "confidence": "Likely"
+  },
+  {
+   "claim": "Freeman registered for the World War II draft on 16 Oct 1940, the first registration day, at Pittsfield, Pike Co. He gave his name as Freman Gailard Robertson, age 30, born 2 Dec 1909 at Industry, Illinois; address Pipers Lane, Pittsfield; employer Brown Shoe Company, Pittsfield; contact his wife Muriel Evaline Robertson. The registrar described him as 5 ft 1 in, 138 lb, gray eyes, brown hair, light complexion. A draft registration is not military service.",
+   "title": "U.S. World War II draft registration card (young men), Freman Gailard Robertson, Pike Co. IL",
+   "date": "1940-10-16",
+   "repository": "National Archives at St. Louis, RG 147, Draft Registration Cards for Illinois (series NAID 7644727)",
+   "citation": "File unit 'Roberts, Orie - Robertson, Hugh', NAID 698484298, images 1862-1863 (44008_10_00006-01861 and -01862); serial no. 2377, order no. 2168; registrar J. R. McCarter[?], precinct 3, Pike Co.; stamped Local Board No. 1, Pike County, Pittsfield, 1 Apr 1947",
+   "url": "https://catalog.archives.gov/id/698484298",
+   "access": "free",
+   "image": "evidence/nara-wwii-draft-1940-10-16-freman-gailard-robertson-front.jpg",
+   "transcript": "Serial 2377 | Freman Gailard Robertson | Pipers Lane, Pittsfield, Pike, Illinois | age 30 | 12-2-1909 | Industry, Illinois | USA | Muriel Evaline Robertson, Wife, Piper Lane Pittsfield Pike Ill. | Brown Shoe Company, Pittsfield Pike Illinois | signed Fremon Gailard Robertson | order 2168. Back: White; 5-1; 138; gray eyes; brown hair; light; registrar for precinct 3, Pike, Illinois; October 16, 1940; Local Board No. 1 Pike County, APR 1 1947.",
+   "confidence": "Proven"
+  },
+  {
+   "claim": "His grave at Pittsfield West Cemetery has a flat double stone, 'Robertson / F. Gailard 1909 1989' with Muriel E. (1914), 'Wed Jan 29 1933'. His side carries the Masonic square and compass; hers the Eastern Star. There is no military emblem, branch or war on the stone, and no separate government marker is shown.",
+   "title": "Headstone of F. Gailard and Muriel E. Robertson, Pittsfield West Cemetery (Find a Grave photo)",
+   "date": "1989",
+   "repository": "Find a Grave",
+   "citation": "Find a Grave memorial 148594792, photo by contributor 47211190 (camera date 9 May 2014); image read",
+   "url": "https://www.findagrave.com/memorial/148594792/freeman_gailard-robertson",
+   "access": "free",
+   "image": "evidence/fag-148594792-headstone-f-gailard-muriel-robertson.jpg",
+   "transcript": "Robertson | F. Gailard 1909 [square and compass] 1989 | [clasped hands] Wed Jan 29 1933 | Muriel E. 1914 [star]",
+   "confidence": "Proven"
+  },
+  {
+   "claim": "A 1983 newspaper notice of Gailard and Muriel Robertson's 50th anniversary: married 29 Jan 1933 at Havana by Karl Diecker, justice of the peace; he was the son of Mrs. Bernice Robertson and the late Floyd Robertson; he was a semi-retired farmer, of rural Pittsfield, and they belonged to the First Christian Church. It says nothing of military service. The clipping image is kept in the research files only, because it names living relatives.",
+   "title": "Clipping: 'Gailard Robertsons-50th' (newspaper not named), dated 30 Jan 1983",
+   "date": "1983-01-30",
+   "repository": "Find a Grave (photo of a clipping)",
+   "citation": "Find a Grave memorial 148594792, photo by contributor 48539178; the clipping is hand-dated 1-30-1983; newspaper title not shown; image read",
+   "url": "https://www.findagrave.com/memorial/148594792/freeman_gailard-robertson",
+   "access": "free",
+   "transcript": "\"They were married Jan. 29, 1933, in Havana, by Karl Diecker, justice of the peace.\" ... \"Robertson is a semi-retired farmer.\"",
+   "confidence": "Likely"
+  },
+  {
+   "claim": "Muriel's obituary, read in full as transcribed on her Find a Grave memorial: she married Freeman Gailard Robertson on 29 Jan 1933 and he died 26 Jan 1989; she moved to Pittsfield in 1935 and retired from the Brown Shoe Company there; when he was alive they wintered in Arizona. It names no military service for him.",
+   "title": "Obituary of Muriel Robertson, transcribed on Find a Grave memorial 148594366",
+   "date": "2015-07-02",
+   "repository": "Find a Grave (transcribed obituary)",
+   "citation": "Find a Grave memorial 148594366, Muriel Evaline Frazier Robertson (25 Mar 1914-2 Jul 2015); obituary text read 24 Dec 2026",
+   "url": "https://www.findagrave.com/memorial/148594366/muriel_evaline-robertson",
+   "access": "free",
+   "image": null,
+   "transcript": "\"She married Freeman Gailard Robertson on January 29, 1933 and he preceded her in death on January 26, 1989.\"",
+   "confidence": "Likely"
+  },
+  {
+   "claim": "His Find a Grave memorial gives his birth as 2 Dec 1909 at Industry, McDonough Co., and his death as 26 Jan 1989 at Mesa, Maricopa Co., Arizona, with burial at Pittsfield West Cemetery. The memorial cites no source; the Mesa death fits Muriel's obituary, which says they wintered in Arizona, and Industry matches his own draft card.",
+   "title": "Find a Grave memorial 148594792, Freeman Gailard 'Shorty' Robertson Sr.",
+   "date": "2015-07-03",
+   "repository": "Find a Grave",
+   "citation": "Find a Grave memorial 148594792, created 3 Jul 2015; accessed 24 Dec 2026",
+   "url": "https://www.findagrave.com/memorial/148594792/freeman_gailard-robertson",
+   "access": "free",
+   "image": null,
+   "transcript": null,
+   "confidence": "Likely"
   }
  ],
  "muriel": [
@@ -8007,6 +8066,18 @@
    "image": "evidence/f2-1950-census-pike-ed75-32-robertson.jpg",
    "transcript": "Robertson, Gaylord — Head — W M 40 — Illinois — Farmer; Muriel E — Wife — 36; Gaylord Jr — Son — 13",
    "confidence": "Proven"
+  },
+  {
+   "claim": "\"Gailard F Robertson\" appears 16 times in the U.S. Navy muster rolls, 1949-1971 (Ancestry index). The muster dates, ship or station and service number are hidden from signed-out searchers. The name is rare and fits the obituary's four years of Navy service from 1953, but the rolls themselves have not been read.",
+   "title": "U.S., Navy Muster Rolls, 1949-1971 (Ancestry index), Gailard F Robertson",
+   "date": "c. 1953-57",
+   "repository": "Ancestry (index of NARA RG 24 muster rolls)",
+   "citation": "Ancestry collection 61718; record ids 6732203, 59094095, 59122799, 59125530, 59142624, 59153908, 59169286, 59473034, 64991653, 65263759, 71112315, 71131352, 71207625, 106184710, 106184717, 113164314; searched via the Ancestry index, 24 Dec 2026",
+   "url": "https://www.ancestry.com/search/collections/61718/?name=Gailard_Robertson&name_x=1_1",
+   "access": "login",
+   "image": null,
+   "transcript": null,
+   "confidence": "Likely"
   }
  ],
  "c_carol": [
