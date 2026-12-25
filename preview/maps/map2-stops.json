@@ -1,0 +1,221 @@
+{
+ "note": "Stops on Map 2, in order. src quotes Ira C. Bridges's journal (book 1) in his spelling.",
+ "stops": [
+  {
+   "n": 1,
+   "leg": "out, 1850",
+   "name": "Industry",
+   "lon": -90.608,
+   "lat": 40.327,
+   "key": "left on foot, 20 March 1850",
+   "src": "\"On Tuesday morning March the twentyeth 1850 ... we Started a foot\""
+  },
+  {
+   "n": 2,
+   "leg": "out, 1850",
+   "name": "St. Joseph",
+   "lon": -94.846,
+   "lat": 39.768,
+   "key": "over the Missouri; the plains, 26 April",
+   "src": "\"the town St Jo ... hunderds of wagons thare waiting to cross\"; \"on the 26 Day of aprile we left the River\""
+  },
+  {
+   "n": 3,
+   "leg": "out, 1850",
+   "name": "Fort Kearny",
+   "lon": -99.005,
+   "lat": 40.644,
+   "key": "“Old fort carny”, the last of May",
+   "src": "\"Strikeing the South plat River just be low Old fort carny ... along the last of may\""
+  },
+  {
+   "n": 4,
+   "leg": "out, 1850",
+   "name": "Ash Hollow",
+   "lon": -102.12,
+   "lat": 41.3,
+   "key": "waded and crossed the Platte",
+   "src": "\"up the plat to what was cald Ash hollow where we crost it\""
+  },
+  {
+   "n": 5,
+   "leg": "out, 1850",
+   "name": "Chimney Rock",
+   "lon": -103.348,
+   "lat": 41.704,
+   "key": "and the Courthouse Rock",
+   "src": "\"two cenerys on the plat was what was coled the courthouse rock and the chimny Rock\""
+  },
+  {
+   "n": 6,
+   "leg": "out, 1850",
+   "name": "Fort Laramie",
+   "lon": -104.556,
+   "lat": 42.203,
+   "key": "“the last foart we struck”",
+   "src": "\"come to fourt Larima three hundred miles from Carny ... that was the last foart we struck\""
+  },
+  {
+   "n": 7,
+   "leg": "out, 1850",
+   "name": "Devil’s Gate",
+   "lon": -107.21,
+   "lat": 42.447,
+   "key": "and Independence Rock",
+   "src": "\"Struck Sweat water River at what was cold Devels gate\"; \"the Indepent Rock that Stood in Sweet water valley\""
+  },
+  {
+   "n": 8,
+   "leg": "out, 1850",
+   "name": "South Pass",
+   "lon": -108.886,
+   "lat": 42.343,
+   "key": "snow on the summit, in June",
+   "src": "\"the South pase of the Rocky mountains ... when we was on the Summit it Snowed on us. this was Sometime in June\""
+  },
+  {
+   "n": 9,
+   "leg": "out, 1850",
+   "name": "Bear River",
+   "lon": -111.2,
+   "lat": 42.25,
+   "key": "and a hot spring beyond it",
+   "src": "\"we crost a little River cold Bare River ... we came to a hot Spring\""
+  },
+  {
+   "n": 10,
+   "leg": "out, 1850",
+   "name": "Raft River",
+   "lon": -113.35,
+   "lat": 42.3,
+   "key": "a salute fired, the Fourth of July",
+   "src": "\"a River cold Raft River but it was dry ... the morning was the 4th of July we selebrated by firing 2 or 3 rounds\""
+  },
+  {
+   "n": 11,
+   "leg": "out, 1850",
+   "name": "The Humboldt",
+   "lon": -118.55,
+   "lat": 39.98,
+   "key": "to its Sink; the fifty-mile desert",
+   "src": "\"we traveled On down the humbolt till it run in the ground ... the Sink\"; \"the fifty mill Desart\""
+  },
+  {
+   "n": 12,
+   "leg": "out, 1850",
+   "name": "The Sierra Nevada",
+   "lon": -119.98,
+   "lat": 38.72,
+   "key": "five miles of snow, about 1 August",
+   "src": "\"the Range of the cirenevada\"; \"we traveled over a bout five mils of Snow. that was a bout the first of August\""
+  },
+  {
+   "n": 13,
+   "leg": "out, 1850",
+   "name": "Hangtown",
+   "lon": -120.8,
+   "lat": 38.73,
+   "key": "reached 12 August 1850",
+   "src": "\"we landed in hangtown ... that being the 12 Day of august 1850\""
+  },
+  {
+   "n": 14,
+   "leg": "home, 1852",
+   "name": "San Francisco",
+   "lon": -122.42,
+   "lat": 37.78,
+   "key": "sailed on the Golden Gate, Sept. 1852",
+   "src": "\"a bout the midle of September 1852 we went down Sacramento River to Sanfracisco ... the next day the golden gate Sailed\""
+  },
+  {
+   "n": 15,
+   "leg": "home, 1852",
+   "name": "Acapulco",
+   "lon": -99.9,
+   "lat": 16.85,
+   "key": "put in for coal",
+   "src": "\"we landed at acapulco on the mexican cost to take on coal\""
+  },
+  {
+   "n": 16,
+   "leg": "home, 1852",
+   "name": "Panama",
+   "lon": -79.535,
+   "lat": 8.953,
+   "key": "landed the thirteenth day",
+   "src": "\"thus we landed on the Isthmus\"; site story: landed at Panama on the thirteenth day"
+  },
+  {
+   "n": 17,
+   "leg": "home, 1852",
+   "name": "Aspinwall",
+   "lon": -79.9,
+   "lat": 9.36,
+   "key": "took the Sierra Nevada for New York",
+   "src": "\"we are now in Aspanwale a Sea port town and here we took Shipping for New York ... the cirenevada\""
+  },
+  {
+   "n": 18,
+   "leg": "home, 1852",
+   "name": "Kingston",
+   "lon": -76.79,
+   "lat": 17.97,
+   "key": "coal, and the tail of a hurricane",
+   "src": "\"bouth boats Stopt at kingston the Island of Jamaka to take on cole ... the tail end of a herican\""
+  },
+  {
+   "n": 19,
+   "leg": "home, 1852",
+   "name": "New York",
+   "lon": -74.01,
+   "lat": 40.7,
+   "key": "the twelfth day from Aspinwall",
+   "src": "\"thus we landed in the city of New york after Sailing twelve days and knights from aspinwall\""
+  },
+  {
+   "n": 20,
+   "leg": "home, 1852",
+   "name": "Buffalo & Dunkirk",
+   "lon": -79.33,
+   "lat": 42.48,
+   "key": "the North River, then the cars",
+   "src": "\"we went up north River to Buffalow ... then we took the trane to Dunkirk On lake Erie\""
+  },
+  {
+   "n": 21,
+   "leg": "home, 1852",
+   "name": "Detroit",
+   "lon": -83.05,
+   "lat": 42.33,
+   "key": "a night and a day on Lake Erie",
+   "src": "\"we landed at Detroit Michegan a bout Sundown ... one knight and a day and a peace crossing the lake\""
+  },
+  {
+   "n": 22,
+   "leg": "home, 1852",
+   "name": "Chicago",
+   "lon": -87.63,
+   "lat": 41.88,
+   "key": "“a little bit of a durty village”",
+   "src": "\"the next morning we was in Chicago a little bit of a durty village\""
+  },
+  {
+   "n": 23,
+   "leg": "home, 1852",
+   "name": "La Salle",
+   "lon": -89.09,
+   "lat": 41.33,
+   "key": "by canal; then a river boat",
+   "src": "\"we landed at Laysell on the Illinois River ... come down to Browning and thare got off\""
+  },
+  {
+   "n": 24,
+   "leg": "home, 1852",
+   "name": "Home",
+   "lon": -90.608,
+   "lat": 40.327,
+   "key": "the last of October 1852",
+   "src": "\"this was the last of October 1852 makeing two years and Seven months cince I had left home\""
+  }
+ ]
+}

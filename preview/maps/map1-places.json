@@ -1,0 +1,125 @@
+{
+ "note": "Places on Map 1 and the record each rests on. Captions name only people who have died.",
+ "places": [
+  {
+   "name": "Macomb",
+   "lon": -90.6809,
+   "lat": 40.4592,
+   "caption": "James Vance, commissioner 1830",
+   "record": "Ira C. Bridges, Reminiscences (1907) and journal; county record: Vance elected commissioner and J.P. 1830"
+  },
+  {
+   "name": "Industry",
+   "lon": -90.6082,
+   "lat": 40.327,
+   "caption": "Ira’s journal begun, 1895",
+   "record": "Journal, p. 1, \"Industry Ill, February 1st 1895\"; obituary, Macomb Daily Journal, 13 Sep 1912"
+  },
+  {
+   "name": "Rushville",
+   "lon": -90.5665,
+   "lat": 40.12,
+   "caption": "Ira met Lydia Hiatt, 1849–50",
+   "record": "Journal (broom shop at Rushville, winter 1849–50); 1850 census, Schuyler Co. (Lydia, 17)"
+  },
+  {
+   "name": "Beardstown",
+   "lon": -90.428,
+   "lat": 40.012,
+   "caption": "the ferry, Nov. 1829",
+   "record": "Journal: the Bridges family crossed the Illinois River ferry at Beardstown, November 1829"
+  },
+  {
+   "name": "Ursa",
+   "lon": -91.3724,
+   "lat": 40.0742,
+   "caption": "George Frazier, 1827",
+   "record": "County histories 1905 and 1919: George Frazier arrived April 1827 from Cynthiana, Ky.; Lemuel Frazier, sec. 29"
+  },
+  {
+   "name": "Mendon",
+   "lon": -91.2858,
+   "lat": 40.0892,
+   "caption": "John Dougherty, by 1860",
+   "record": "1860 census, Mendon twp (John and Jane Dougherty); marriage of Grover Frazier and Jennie Daugherty, Mendon, 3 Jan 1912"
+  },
+  {
+   "name": "Quincy",
+   "lon": -91.405,
+   "lat": 39.935,
+   "caption": "the Robertsons landed, 1834",
+   "record": "Wilcox, county history 1919: by water up the Mississippi to Quincy, 1834; Bartlett sketch, 1892 Portrait"
+  },
+  {
+   "name": "Beverly",
+   "lon": -91.0053,
+   "lat": 39.7942,
+   "caption": "John B. Robertson, 1834; postmaster 1837–1876",
+   "record": "1879 county history; federal postmaster appointment ledger, Adams Co. (29 Dec 1837 to 19 Apr 1876)"
+  },
+  {
+   "name": "Pittsfield",
+   "lon": -90.8051,
+   "lat": 39.6078,
+   "caption": "where Ira’s book was found",
+   "record": "Family account of the finding of the journal (graded Tradition); obituaries of Muriel Robertson, 2015"
+  },
+  {
+   "name": "Pleasant Hill",
+   "lon": -90.8729,
+   "lat": 39.4432,
+   "caption": "Sherman Collins, d. 1950",
+   "record": "Obituary of Sherman L. Collins, 1950; 1950 census, Pleasant Hill twp"
+  },
+  {
+   "name": "Nebo",
+   "lon": -90.7881,
+   "lat": 39.4421,
+   "caption": "Smith, Thornton & Collins",
+   "record": "1880 History of Pike County p. 608 (Wm. E. Smith, lumber dealer and undertaker at Nebo); 1950 census, Nebo (Collins); W. J. Thornton, Bank of Nebo 1903–05"
+  },
+  {
+   "name": "Pearl",
+   "lon": -90.6237,
+   "lat": 39.4597,
+   "caption": "Washington Neese, d. 1916",
+   "record": "Washington Neese, d. 29 Oct 1916, buried Green Pond Cemetery, Pearl; 1880 census, Spring Creek twp"
+  },
+  {
+   "name": "Carrollton",
+   "lon": -90.4062,
+   "lat": 39.2948,
+   "caption": "a Collins wedding, 1932",
+   "record": "Verne Archie Collins m. Leota Louise Thornton, 1 Jun 1932, Carrollton (her obituary, 2006)"
+  },
+  {
+   "name": "Little Indian Creek, Morgan Co.",
+   "lon": -90.25,
+   "lat": 39.86,
+   "caption": "Ira born, 1825",
+   "record": "Journal; obituary 1912; Reminiscences 1907: born 20 Aug 1825 on Little Indian Creek, Morgan County"
+  }
+ ],
+ "roads": [
+  {
+   "year": 1829,
+   "what": "The Bridges family, Morgan County to McDonough County by the Illinois River ferry at Beardstown",
+   "record": "Ira C. Bridges, journal (1895) and Reminiscences (1907)"
+  },
+  {
+   "year": 1834,
+   "what": "The Robertsons, by water up the Mississippi to Quincy, then to Beverly township",
+   "record": "Wilcox, county history (1919); 1879 county history"
+  },
+  {
+   "year": 1850,
+   "what": "Ira leaves on foot: Industry, Brooklyn, Payson on the Quincy road, over the Mississippi to the Fabius",
+   "record": "Journal, pp. 23-24"
+  },
+  {
+   "year": 1852,
+   "what": "Ira comes home: down the Illinois to Browning, by team to Vermont, his sister’s in Eldorado township, home",
+   "record": "Journal, pp. 74-75"
+  }
+ ]
+}
