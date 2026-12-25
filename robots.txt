@@ -1,3 +1,3 @@
 User-agent: *
 Allow: /
-Sitemap: https://0xrancho.github.io/robertson-collins/sitemap.xml
+Sitemap: https://robertson.kinlore.family/sitemap.xml
