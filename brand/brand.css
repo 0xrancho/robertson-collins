@@ -337,3 +337,48 @@ html .mapplate .stops li q{display:block;font-style:italic;quotes:"“" "”"}
  html .mapplate-journey figcaption{padding:0 8px}
  html .mapplate .stops{grid-template-columns:1fr}
 }
+
+/* ---- Home: the bio on the map (Joel, 2026-12-24; Fable's concept A, after the Austin home page).
+        The title and bio sit straight on the Home Ground map, which fades into the page. The journal page, the grade key and the
+        family lines sit in the band below. The map is a drawing made for this archive; the credit line under the bio says so,
+        and map.html shows it whole. ---- */
+html header.hero{position:relative;isolation:isolate;overflow:hidden;max-width:none;margin:0;padding:14px max(5vw,18px) clamp(40px,5vw,72px);background:var(--leaf);color:var(--ink)}
+html header.hero::before{content:"";position:absolute;z-index:-2;background:url(maps/home-ground.svg) 0 0/100% auto no-repeat}
+html header.hero::after{content:"";position:absolute;z-index:-1;inset:0;pointer-events:none}
+html header.hero .sitenav{display:flex;flex-wrap:wrap;gap:4px 26px;margin:0;font:400 15.5px/1.3 var(--serif);letter-spacing:.02em}
+html header.hero .sitenav a{flex:none;color:var(--ink);padding:12px 0 8px;border-bottom:2px solid transparent;text-decoration:none}
+html header.hero .sitenav a:hover{border-bottom-color:var(--line)}
+html header.hero .sitenav a[aria-current]{border-bottom-color:var(--margin)}
+html header.hero h1{font-size:clamp(40px,6vw,84px);line-height:.98;margin:0 0 2px}
+html header.hero h1 em{display:block}
+html header.hero .hand{font-size:clamp(32px,3.4vw,46px)}
+html header.hero .lede{font-size:17px;line-height:1.7;margin:14px 0 0;max-width:62ch}
+html header.hero .lede:first-of-type::first-letter{font:400 3.6em/.8 var(--fell);color:var(--margin);float:left;margin:7px 6px 0 0}
+html .acts{display:flex;flex-wrap:wrap;gap:12px;margin:26px 0 0}
+html .btn{display:inline-flex;align-items:center;min-height:48px;padding:10px 20px;border-radius:2px;border:1px solid var(--ink);background:var(--ink);color:#fff8ea;font:400 17px/1.2 var(--fell);text-decoration:none}
+html .btn.ghost{background:rgba(251,246,233,.86);color:var(--ink)}
+html .btn:hover{background:var(--accent);border-color:var(--accent);color:#fff8ea}
+html header.hero .mapcredit{font:italic 14.5px/1.5 var(--serif);color:var(--soft);margin:18px 0 0;max-width:60ch}
+@media (min-width:960px){
+ html header.hero{min-height:min(1180px,calc(66vw*1.3 - 40px))}
+ html header.hero::before{top:-12px;right:-1.5vw;width:min(66vw,1000px);aspect-ratio:1000/1300;
+  -webkit-mask-image:linear-gradient(90deg,transparent 0,rgba(0,0,0,.28) 16%,#000 40%),linear-gradient(#000 80%,transparent 99%);-webkit-mask-composite:source-in;
+  mask-image:linear-gradient(90deg,transparent 0,rgba(0,0,0,.28) 16%,#000 40%),linear-gradient(#000 80%,transparent 99%);mask-composite:intersect}
+ html header.hero::after{background:linear-gradient(90deg,var(--leaf) 26%,rgba(244,236,217,.78) 40%,rgba(244,236,217,0) 54%)}
+ html header.hero .herotext{max-width:min(60ch,44vw);margin-top:clamp(20px,5vh,64px)}
+ html header.hero .lede{text-shadow:0 0 6px var(--leaf),0 0 14px var(--leaf)}
+}
+@media (max-width:959.9px){
+ html header.hero{padding-top:8px}
+ html header.hero::before{top:48px;left:0;width:100%;aspect-ratio:1000/1300;
+  -webkit-mask-image:linear-gradient(#000 76%,rgba(0,0,0,.16) 91%,transparent 98%);mask-image:linear-gradient(#000 76%,rgba(0,0,0,.16) 91%,transparent 98%)}
+ html header.hero .herotext{margin-top:calc(100vw*1.3*.9 + 8px)}
+ html header.hero h1{text-shadow:0 0 10px var(--leaf),0 0 22px var(--leaf),0 0 3px var(--leaf)}
+ html header.hero .sitenav{gap:0 16px;font-size:14.5px;flex-wrap:nowrap;white-space:nowrap;overflow-x:auto;scrollbar-width:none}
+}
+html .desk{background:var(--page);border-top:1px solid var(--edge);border-bottom:1px solid var(--edge);padding:clamp(28px,4vw,52px) max(5vw,18px)}
+html .desk>div{max-width:1240px;margin:0 auto;display:grid;gap:34px 48px;grid-template-columns:repeat(auto-fit,minmax(min(100%,300px),1fr));align-items:start}
+html .desk .journal img{aspect-ratio:900/760}
+html .desk .howsure,html .desk .index-card{border-top:0;padding-top:0;margin:0;grid-column:auto;grid-row:auto;position:static}
+html .desk .howsure h2,html .desk .index-card h2{font:italic 400 24px/1.1 var(--fell);margin:0 0 10px}
+html .desk .index-card ul{grid-template-columns:1fr}
